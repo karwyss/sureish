@@ -2,7 +2,7 @@
 import "../styles/global.css";
 import { SITE } from "../config/site";
 import { icon } from "../game/icons";
-import { adMode, adsReady, ADS } from "../config/ads";
+import { adMode, adsReady, publisherReady, ADS } from "../config/ads";
 import Analytics from "../components/Analytics.astro";
 import Cmp from "../components/Cmp.astro";
 import { DICT, LANGS, LANG_NAMES, langPath, type Lang } from "../i18n/dict";
@@ -51,7 +51,7 @@ const website = {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <Cmp />
-    {adsReady && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`} crossorigin="anonymous" is:inline></script>}
+    {publisherReady && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`} crossorigin="anonymous" is:inline></script>}
     <Analytics />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />

@@ -36,6 +36,8 @@ export const AD_HEIGHT: Record<AdPlacement, number> = {
   articleInline: 280,
 };
 
+/** The AdSense script is loaded as soon as the publisher id is set. Slots also need the unit id. */
+export const publisherReady = !ADS.client.includes("PLACEHOLDER");
 export const adsReady = !ADS.client.includes("PLACEHOLDER") && !ADS.unit.includes("PLACEHOLDER");
 
 export function adMode(placement: AdPlacement, dev: boolean): "live" | "placeholder" | "none" {
