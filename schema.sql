@@ -19,3 +19,24 @@ CREATE TABLE IF NOT EXISTS push_subs (
   last_sent TEXT,
   created_at TEXT NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS party_games (
+  league_id TEXT PRIMARY KEY,
+  host_id TEXT NOT NULL,
+  status TEXT NOT NULL,
+  settings TEXT NOT NULL,
+  round INTEGER NOT NULL,
+  seed INTEGER NOT NULL,
+  updated_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS party_scores (
+  league_id TEXT NOT NULL,
+  round INTEGER NOT NULL,
+  player_id TEXT NOT NULL,
+  score INTEGER NOT NULL,
+  hits INTEGER NOT NULL,
+  n INTEGER NOT NULL,
+  updated_at TEXT NOT NULL,
+  PRIMARY KEY (league_id, round, player_id)
+);

@@ -120,3 +120,9 @@ Leagues and push have no protection against abuse beyond size limits. Add a Clou
 - Scoring: a miss smaller than 2% of the slider counts as a hit (`NEAR_MISS`), a range wider than half the slider scores 0 and is not a hit (`MAX_WIDTH`), both in `src/game/scoring.ts`.
 - Whole-number questions (years, counts) move in steps of 1.
 - Ads: set `adsensePublisherId` and `adsenseUnitId` in `src/config/site.ts`, then slots show by themselves. See `docs/ADS.md`.
+
+## Party game (v4)
+
+The first person to join a party is the host. The host picks the number of questions (3 to 20), time per question (none, 10, 20, 30 or 60 seconds), the hint button on or off, and the difficulty (everyday, mixed, hard), then starts the round. Everyone gets the same questions from a shared seed, in their own language. Scores are sent when each player finishes and show up live in the round table. The host can go back to the lobby for another round.
+
+After updating, run `schema.sql` again in the D1 Console. It only adds the tables `party_games` and `party_scores`.

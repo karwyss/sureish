@@ -196,3 +196,16 @@ body:has(main.wide) .site-header > div, body:has(main.wide) .site-footer > div {
 .league-table { width: 100%; border-collapse: collapse; font: 0.95rem var(--mono); }
 .league-table th, .league-table td { text-align: left; padding: 0.4rem 0.3rem; border-bottom: 1px solid var(--ink); }
 .league-table .num { text-align: right; }
+
+/* Party game: lobby, settings, timer */
+.party-players { list-style: none; padding: 0; margin: 0.5rem 0 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.party-players li { border: 2px solid var(--ink); padding: 0.35rem 0.7rem; display: flex; gap: 0.5rem; align-items: center; }
+.party-players .tag { font: 600 0.7rem var(--mono); text-transform: uppercase; letter-spacing: 0.06em; border: 1px solid var(--ink); padding: 0 0.3rem; }
+.party-settings { border-top: 2px solid var(--ink); margin-top: 1rem; padding-top: 0.5rem; }
+.party-settings .field { display: flex; flex-direction: column; gap: 0.25rem; margin: 0.7rem 0; }
+.party-settings select { font: inherit; padding: 0.55rem 0.6rem; border: 2px solid var(--ink); background: var(--paper); color: var(--ink); min-height: 44px; }
+.countdown { font: 700 4rem var(--mono); text-align: center; margin: 1.5rem 0; }
+.clock-row { display: flex; justify-content: flex-end; font: 700 1.1rem var(--mono); margin-top: 0.4rem; }
+.clock-bar { height: 8px; border: 2px solid var(--ink); margin: 0.3rem 0 0.8rem; }
+.clock-fill { height: 100%; width: 100%; background: var(--ink); transition: width 0.2s linear; }
+tr.waiting td { opacity: 0.6; }

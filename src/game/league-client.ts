@@ -15,6 +15,48 @@ async function call(id: string, init?: RequestInit): Promise<{ ok: boolean; stat
   return { ok: res.ok, status: res.status, json };
 }
 
+export interface PartySettings {
+  questions: number;
+  seconds: number;
+  hints: boolean;
+  difficulty: "easy" | "mixed" | "hard";
+}
+
+export interface PartyGame {
+  status: "lobby" | "playing";
+  settings: PartySettings;
+  round: number;
+  seed: number;
+  hostName: string | null;
+}
+
+export interface RoundScore {
+  name: string;
+  score: number;
+  hits: number;
+  n: number;
+}
+
+export interface PartyState {
+  members: Member[];
+  game: PartyGame;
+  scores: RoundScore[];
+}
+
+export const fetchState = async (id: string): Promise<PartyState | null> => {
+  const res = await call(id).catch(() => null);
+  return res?.ok ? (res.json as unknown as PartyState) : null;
+};
+
+/** Host and score actions. Returns an error message, or null on success. */
+export async function partyAction(store: Store, id: string, body: Record<string, unknown>): Promise<string | null> {
+  const me = store.leagues?.[id];
+  if (!me) return "Join the party first.";
+  const res = await call(id, { method: "POST", body: JSON.stringify({ ...body, playerId: me.playerId }) }).catch(() => null);
+  if (!res) return "The party server did not answer.";
+  return res.ok ? null : String(res.json.error ?? "That did not work.");
+}
+
 export const fetchMembers = async (id: string): Promise<Member[] | null> => {
   const res = await call(id).catch(() => null);
   return res?.ok ? (res.json.members as Member[]) : null;

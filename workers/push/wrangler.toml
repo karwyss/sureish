@@ -9,7 +9,7 @@ crons = ["0 * * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "sureish"
-database_id = "0bcb9715-cd69-45ba-a8c0-baf2c976190b"
+database_id = "PLACEHOLDER-D1-DATABASE-ID"
 
 # Secrets, set with `npx wrangler secret put NAME`:
 #   VAPID_PUBLIC_KEY, VAPID_PRIVATE_JWK (from `npm run vapid`), VAPID_SUBJECT (mailto:you@example.com)
