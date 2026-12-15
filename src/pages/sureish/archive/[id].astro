@@ -1,0 +1,48 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { breadcrumbs } from "../../../lib/schema";
+import { formatterFor } from "../../../game/slider-math";
+import { longDate, pageTitle, pastPuzzles } from "../../../lib/pack";
+
+export function getStaticPaths() {
+  return pastPuzzles().flatMap((p) =>
+    p.questions.map((q) => ({ params: { id: q.id }, props: { q, puzzle: p } })),
+  );
+}
+
+const { q, puzzle } = Astro.props;
+const fmt = formatterFor(q);
+const path = `/sureish/archive/${q.id}/`;
+const description = `${q.context} Answer, source and a scoring tip for this Sureish question.`;
+const difficultyLabel = { easy: "Easy", medium: "Medium", hard: "Hard" }[q.difficulty];
+import AdSlot from "../../../components/AdSlot.astro";
+---
+<Base
+  title={pageTitle(q)}
+  description={description}
+  path={path}
+  jsonLd={[
+    breadcrumbs([
+      { name: "Sureish", path: "/sureish/" },
+      { name: "Archive", path: "/sureish/archive/" },
+      { name: pageTitle(q), path },
+    ]),
+  ]}
+>
+  <main>
+    <p class="meta"><a href="/sureish/archive/">Archive</a> / Puzzle {puzzle.number}, {longDate(puzzle.date)}</p>
+    <h1>{q.text}</h1>
+    <p class="meta">{difficultyLabel} question. The slider ran from {fmt(q.min)} to {fmt(q.max)} {q.unit}.</p>
+    <h2>Answer</h2>
+    <p class="total">{fmt(q.value)} <span class="meta">{q.unit}</span></p>
+    <p>{q.context} <a href={q.source} rel="noopener noreferrer" target="_blank">Source</a>, checked {q.checked}.</p>
+    <AdSlot placement="archiveInline" />
+    <h2>How to estimate it</h2>
+    <p>{q.note}</p>
+    <p>
+      To score 80 points here, your range must contain the answer and span only a fifth of the slider
+      {q.scale === "log" ? ", measured in powers of ten" : ""}. <a href="/how-to-play/">How scoring works</a>.
+    </p>
+    <p><a class="btn" href="/sureish/">Play today's puzzle</a></p>
+  </main>
+</Base>

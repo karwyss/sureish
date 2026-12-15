@@ -1,0 +1,15 @@
+name = "sureish-push"
+main = "index.ts"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["0 * * * *"]
+
+# Same database as the site. Paste the id from `npx wrangler d1 create sureish`.
+[[d1_databases]]
+binding = "DB"
+database_name = "sureish"
+database_id = "PLACEHOLDER-D1-DATABASE-ID"
+
+# Secrets, set with `npx wrangler secret put NAME`:
+#   VAPID_PUBLIC_KEY, VAPID_PRIVATE_JWK (from `npm run vapid`), VAPID_SUBJECT (mailto:you@example.com)

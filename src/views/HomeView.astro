@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import AdSlot from "../components/AdSlot.astro";
+import { DICT, langPath, type Lang } from "../i18n/dict";
+import { alternatesFor } from "../i18n/alt";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = DICT[lang].home;
+---
+<Base title={T.title} description={T.description} path={langPath(lang, "/")} lang={lang} alternates={alternatesFor("/")}>
+  <main>
+    <h1>Sureish</h1>
+    <p class="lead">{T.lead}</p>
+    <p>{T.lead2}</p>
+    <div class="modes">
+      {T.modes.map((m, i) => (
+        <section class={i === 0 ? "mode main" : "mode"}>
+          <h2>{m.name}</h2>
+          <p>{m.text}</p>
+          <p><a class={i === 0 ? "btn" : "btn quiet"} href={langPath(lang, m.href)}>{m.cta}</a></p>
+        </section>
+      ))}
+    </div>
+    <AdSlot placement="homeInline" lang={lang} />
+    <hr class="rule" />
+    <h2>{T.getTitle}</h2>
+    <p>{T.get}</p>
+    <p><a href={langPath(lang, "/how-to-play/")}>{T.rulesLink}</a></p>
+  </main>
+</Base>

@@ -1,0 +1,48 @@
+---
+import Base from "../layouts/Base.astro";
+import { DICT, langPath, type Lang } from "../i18n/dict";
+import { alternatesFor } from "../i18n/alt";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const D = DICT[lang];
+const faq = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: D.faq.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
+};
+---
+<Base title={D.play.title} description={D.play.description} path={langPath(lang, "/sureish/")} lang={lang} alternates={alternatesFor("/sureish/")} jsonLd={[faq]}>
+  <main class="wide">
+    <h1>{D.play.h1}</h1>
+    <div class="play-layout">
+      <div>
+        <div id="game">
+          <noscript><p>{D.play.noscript}</p></noscript>
+        </div>
+      </div>
+      <aside class="howto" aria-label={D.rules.title}>
+        <h2>{D.rules.title}</h2>
+        <ol>{D.rules.steps.map((step) => <li>{step}</li>)}</ol>
+        <p class="rules-example">{D.rules.exampleTitle}</p>
+        <div class="rules-table">
+          {D.rules.examples.map(([range, points, why]) => (
+            <div class="rules-row"><span>{range}</span><b>{points}</b><span class="why">{why}</span></div>
+          ))}
+        </div>
+        <p class="meta">{D.rules.note}</p>
+      </aside>
+    </div>
+    <hr class="rule" />
+    <h2>{D.faqTitle}</h2>
+    {D.faq.map((item) => (
+      <>
+        <h3>{item.q}</h3>
+        <p>{item.a}</p>
+      </>
+    ))}
+  </main>
+  <script>
+    import "../game/play";
+  </script>
+</Base>

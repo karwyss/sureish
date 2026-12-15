@@ -1,0 +1,9 @@
+name = "sureish"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-01"
+
+# Create the database with `npx wrangler d1 create sureish`, then paste its id below.
+[[d1_databases]]
+binding = "DB"
+database_name = "sureish"
+database_id = "PLACEHOLDER-D1-DATABASE-ID"

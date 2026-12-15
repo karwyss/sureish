@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import { breadcrumbs } from "../../lib/schema";
+
+const posts = [
+  { path: "/blog/confidence-calibration/", title: "What is confidence calibration?", blurb: "What it means to be right as often as you say, and the two ways to miss." },
+  { path: "/blog/how-an-80-percent-interval-works/", title: "How an 80% interval works", blurb: "The scoring rule with worked numbers, and why 80% is the honest target." },
+  { path: "/blog/how-to-estimate-better/", title: "How to estimate better", blurb: "Six habits for setting ranges, with arithmetic you can check." },
+];
+---
+<Base
+  title="Sureish blog: calibration and estimation"
+  description="Short articles on confidence calibration, 80% intervals and better estimates, with worked examples from the Sureish scoring rule."
+  path="/blog/"
+  jsonLd={[breadcrumbs([{ name: "Sureish", path: "/" }, { name: "Blog", path: "/blog/" }])]}
+>
+  <main>
+    <h1>Blog</h1>
+    {posts.map((p) => (
+      <section>
+        <h2><a href={p.path}>{p.title}</a></h2>
+        <p>{p.blurb}</p>
+      </section>
+    ))}
+  </main>
+</Base>

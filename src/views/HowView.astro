@@ -1,0 +1,22 @@
+---
+import Base from "../layouts/Base.astro";
+import { DICT, langPath, type Lang } from "../i18n/dict";
+import { alternatesFor } from "../i18n/alt";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = DICT[lang].how;
+---
+<Base title={T.title} description={T.description} path={langPath(lang, "/how-to-play/")} lang={lang} alternates={alternatesFor("/how-to-play/")}>
+  <main>
+    <h1>{T.h1}</h1>
+    {T.sections.map((s) => (
+      <>
+        <h2>{s.h}</h2>
+        {"p" in s && s.p.map((para) => <p>{para}</p>)}
+        {"ol" in s && <ol>{s.ol.map((item) => <li>{item}</li>)}</ol>}
+      </>
+    ))}
+    <p><a class="btn" href={langPath(lang, "/sureish/")}>{T.play}</a></p>
+  </main>
+</Base>

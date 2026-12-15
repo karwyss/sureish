@@ -1,0 +1,15 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../config/site";
+---
+<Base
+  title="Contact Sureish"
+  description="Report a wrong answer, suggest a question or ask about the site. Write to the address below."
+  path="/contact/"
+>
+  <main>
+    <h1>Contact</h1>
+    <p>Wrong answer or broken source link? Say which puzzle and which question.</p>
+    <p class="mono">{SITE.contactEmail}</p>
+  </main>
+</Base>

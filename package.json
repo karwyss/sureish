@@ -1,0 +1,30 @@
+{
+  "name": "sureish",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run pack && astro build",
+    "test": "vitest run",
+    "validate": "tsx scripts/validate-questions.ts",
+    "pack": "tsx scripts/build-pack.ts",
+    "vapid": "tsx scripts/gen-vapid.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@resvg/resvg-wasm": "^2.6.2",
+    "astro": "^7.5.1",
+    "satori": "^0.65.0",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261214.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.173.1"
+  }
+}

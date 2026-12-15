@@ -1,0 +1,17 @@
+---
+import { AD_HEIGHT, adMode, adUnitHtml, type AdPlacement } from "../config/ads";
+import { DICT, type Lang } from "../i18n/dict";
+
+interface Props {
+  placement: AdPlacement;
+  lang?: Lang;
+}
+const { placement, lang = "en" } = Astro.props;
+const mode = adMode(placement, import.meta.env.DEV);
+---
+{mode !== "none" && (
+  <div class={mode === "live" ? "ad-slot" : "ad-slot preview"} data-ad-placement={placement} data-static style={`min-height:${AD_HEIGHT[placement]}px`}>
+    <span class="ad-label">{DICT[lang].ad}</span>
+    {mode === "live" ? <Fragment set:html={adUnitHtml()} /> : <span>{`Ad slot: ${placement}`}</span>}
+  </div>
+)}

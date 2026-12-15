@@ -1,0 +1,20 @@
+---
+import { SITE } from "../config/site";
+
+const id = SITE.ga4Id;
+const enabled = !id.includes("PLACEHOLDER");
+// Regions where consent must be collected first: EEA, UK, Switzerland.
+const regions = "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IS,IE,IT,LV,LI,LT,LU,MT,NL,NO,PL,PT,RO,SK,SI,ES,SE,GB,CH".split(",");
+const inline = `
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = gtag;
+var denied = {ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};
+gtag('consent','default',Object.assign({region:${JSON.stringify(regions)}}, denied));
+gtag('consent','default',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});
+gtag('js', new Date());
+gtag('config', '${id}', {anonymize_ip: true});
+`;
+---
+{enabled && <script async src={`https://www.googletagmanager.com/gtag/js?id=${id}`} is:inline></script>}
+{enabled && <script is:inline set:html={inline}></script>}

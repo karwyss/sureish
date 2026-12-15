@@ -1,0 +1,887 @@
+{
+ "eiffel-tower-height": {
+  "text": "Wie hoch ist der Eiffelturm mit seinen Antennen?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist der Eiffelturm 330 Meter hoch."
+ },
+ "leaning-tower-pisa-height": {
+  "text": "Wie hoch ist der Schiefe Turm von Pisa auf seiner niedrigeren Seite?",
+  "unit": "m",
+  "context": "Wikipedia nennt für den Schiefen Turm von Pisa auf der niedrigeren Seite 55.86 m."
+ },
+ "london-eye-height": {
+  "text": "Wie hoch ist das London Eye?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist das London Eye 135 Meter hoch."
+ },
+ "london-eye-opened": {
+  "text": "In welchem Jahr wurde das London Eye für die Öffentlichkeit geöffnet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia öffnete das London Eye am 9. März 2000 für zahlende Besucher."
+ },
+ "space-needle-height": {
+  "text": "Wie hoch ist die Space Needle in Seattle?",
+  "unit": "m",
+  "context": "Wikipedia nennt für die Space Needle 605 Fuß, das sind 184 Meter."
+ },
+ "atomium-height": {
+  "text": "Wie hoch ist das Atomium in Brüssel?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist das Atomium 102 Meter hoch."
+ },
+ "christ-redeemer-height": {
+  "text": "Wie hoch ist die Christusstatue in Rio ohne Sockel?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist die Statue 30 Meter hoch, ohne den 8 Meter hohen Sockel."
+ },
+ "tower-bridge-opened": {
+  "text": "In welchem Jahr wurde die Tower Bridge in London eröffnet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia wurde die Tower Bridge am 30. Juni 1894 eröffnet."
+ },
+ "sydney-harbour-bridge-opened": {
+  "text": "In welchem Jahr wurde die Sydney Harbour Bridge eröffnet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia wurde die Sydney Harbour Bridge am 19. März 1932 eröffnet."
+ },
+ "taj-mahal-height": {
+  "text": "Wie hoch ist das Taj Mahal laut Infobox von Wikipedia?",
+  "unit": "m",
+  "context": "Die Infobox von Wikipedia nennt für das Taj Mahal 73 Meter."
+ },
+ "petronas-towers-height": {
+  "text": "Wie hoch sind die Petronas Towers in Kuala Lumpur?",
+  "unit": "m",
+  "context": "Wikipedia nennt für die Petronas Towers 451.9 Meter."
+ },
+ "taipei-101-height": {
+  "text": "Wie hoch ist das Taipei 101?",
+  "unit": "m",
+  "context": "Wikipedia nennt für das Taipei 101 eine Höhe von 508 Metern."
+ },
+ "football-goal-width": {
+  "text": "Wie breit ist ein Fußballtor zwischen den Innenkanten der Pfosten?",
+  "unit": "m",
+  "context": "Laut Wikipedia stehen die Pfosten eines Fußballtors 7.32 Meter auseinander, das sind 8 Yards."
+ },
+ "football-goal-height": {
+  "text": "Wie hoch ist ein Fußballtor, vom Boden bis zur Unterkante der Latte?",
+  "unit": "m",
+  "context": "Laut Wikipedia liegt die Unterkante der Latte 8 Fuß, also 2.44 Meter, über dem Spielfeld."
+ },
+ "basketball-hoop-height": {
+  "text": "Wie hoch über dem Spielfeld hängt der Ring eines Basketballkorbs?",
+  "unit": "m",
+  "context": "Laut Wikipedia liegt die Oberkante des Rings genau 10 Fuß, also 3.05 Meter, über dem Spielfeld."
+ },
+ "tennis-court-length": {
+  "text": "Wie lang ist ein Tennisplatz von Grundlinie zu Grundlinie?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist ein Tennisplatz 78 Fuß, also 23.77 Meter, lang."
+ },
+ "olympic-pool-length": {
+  "text": "Wie lang ist ein olympisches Schwimmbecken?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist ein olympisches Schwimmbecken 50 Meter lang."
+ },
+ "baseball-base-distance": {
+  "text": "Wie weit liegen die Bases auf einem Baseballfeld auseinander?",
+  "unit": "m",
+  "context": "Laut Wikipedia liegen die Bases 90 Fuß, also 27.43 Meter, auseinander."
+ },
+ "pitcher-to-home-plate": {
+  "text": "Wie weit ist die Pitcher's Plate im Baseball von der Home Plate entfernt?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist die Pitcher's Plate 60 Fuß 6 Zoll, also 18.44 Meter, von der Home Plate entfernt."
+ },
+ "table-tennis-table-length": {
+  "text": "Wie lang ist eine Tischtennisplatte?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist eine Tischtennisplatte 2.74 Meter lang."
+ },
+ "table-tennis-ball-diameter": {
+  "text": "Welchen Durchmesser hat ein Tischtennisball?",
+  "unit": "mm",
+  "context": "Laut Wikipedia legen die internationalen Regeln einen Durchmesser von 40 Millimetern fest."
+ },
+ "table-tennis-table-height": {
+  "text": "Wie hoch über dem Boden liegt die Platte einer Tischtennisplatte?",
+  "unit": "cm",
+  "context": "Laut Wikipedia liegt die Spielfläche 76 Zentimeter über dem Boden."
+ },
+ "tennis-net-centre-height": {
+  "text": "Wie hoch hängt ein Tennisnetz in der Mitte?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist ein Tennisnetz in der Mitte 3 Fuß, also 0.914 Meter, hoch."
+ },
+ "cricket-pitch-length": {
+  "text": "Wie lang ist ein Cricket-Pitch, von einem Wicket zum anderen?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist ein Cricket-Pitch 22 Yards, also 20.12 Meter, lang."
+ },
+ "basketball-invented": {
+  "text": "In welchem Jahr wurde Basketball erfunden?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia erfand James Naismith Basketball 1891 in Springfield, Massachusetts."
+ },
+ "a4-paper-height": {
+  "text": "Wie lang ist die lange Seite eines A4-Blatts?",
+  "unit": "mm",
+  "context": "Laut Wikipedia misst ein A4-Blatt 210 mm mal 297 mm."
+ },
+ "bank-card-width": {
+  "text": "Wie breit ist eine normale Bankkarte, in Millimetern?",
+  "unit": "mm",
+  "context": "Laut Wikipedia misst eine ID-1-Karte, die übliche Bankkartengröße, 85.60 mm mal 53.98 mm."
+ },
+ "container-20ft-length": {
+  "text": "Wie lang ist ein 20-Fuß-Seecontainer außen, in Metern?",
+  "unit": "m",
+  "context": "Wikipedia nennt für einen 20-Fuß-Container eine Außenlänge von 6.058 Metern."
+ },
+ "standard-gauge": {
+  "text": "Wie groß ist der Abstand der Schienen bei der Normalspur?",
+  "unit": "mm",
+  "context": "Laut Wikipedia beträgt die Normalspur 1,435 mm, das sind 4 Fuß 8½ Zoll."
+ },
+ "euro-2-coin-diameter": {
+  "text": "Welchen Durchmesser hat eine 2-Euro-Münze?",
+  "unit": "mm",
+  "context": "Laut Wikipedia hat die 2-Euro-Münze einen Durchmesser von 25.75 mm."
+ },
+ "euro-2-coin-mass": {
+  "text": "Wie viel wiegt eine 2-Euro-Münze?",
+  "unit": "g",
+  "context": "Laut Wikipedia wiegt die 2-Euro-Münze 8.5 Gramm."
+ },
+ "cd-diameter": {
+  "text": "Welchen Durchmesser hat eine normale CD, in Millimetern?",
+  "unit": "mm",
+  "context": "Laut Wikipedia hat eine normale CD einen Durchmesser von 120 mm."
+ },
+ "cd-audio-minutes": {
+  "text": "Wie viele Minuten Audio fasst eine normale CD?",
+  "unit": "Minuten",
+  "context": "Laut Wikipedia fasst eine normale CD in der Regel bis zu 74 Minuten Audio."
+ },
+ "cd-released": {
+  "text": "In welchem Jahr erschienen die ersten Compact Discs?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia erschienen die ersten CDs im Oktober 1982 in Japan."
+ },
+ "dvd-capacity": {
+  "text": "Wie viele Daten fasst eine einschichtige DVD, in Gigabyte?",
+  "unit": "GB",
+  "context": "Laut Wikipedia kann eine normale einschichtige DVD bis zu 4.7 GB Daten speichern."
+ },
+ "dvd-released": {
+  "text": "In welchem Jahr kam die DVD erstmals auf den Markt?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia kam die DVD am 1. November 1996 in Japan erstmals auf den Markt."
+ },
+ "aa-battery-voltage": {
+  "text": "Wie hoch ist die Nennspannung einer Alkaline-Batterie vom Typ AA?",
+  "unit": "V",
+  "context": "Wikipedia nennt für eine Alkaline-AA-Zelle eine Nennspannung von 1.50 V."
+ },
+ "wikipedia-launched": {
+  "text": "In welchem Jahr ging Wikipedia an den Start?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia startete sie am 15. Januar 2001."
+ },
+ "google-founded": {
+  "text": "In welchem Jahr wurde Google gegründet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia wurde Google am 4. September 1998 gegründet."
+ },
+ "facebook-launched": {
+  "text": "In welchem Jahr ging Facebook an den Start?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia startete Facebook am 4. Februar 2004."
+ },
+ "youtube-founded": {
+  "text": "In welchem Jahr wurde YouTube gegründet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia wurde YouTube am 14. Februar 2005 gegründet."
+ },
+ "amazon-founded": {
+  "text": "In welchem Jahr wurde Amazon gegründet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia gründete Jeff Bezos Amazon im Jahr 1994."
+ },
+ "windows-95-released": {
+  "text": "In welchem Jahr erschien Windows 95 für die Öffentlichkeit?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia kam Windows 95 am 24. August 1995 in den Handel."
+ },
+ "pac-man-released": {
+  "text": "In welchem Jahr erschien Pac-Man in Japan?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia erschien Pac-Man am 22. Mai 1980 in Japan."
+ },
+ "ikea-founded": {
+  "text": "In welchem Jahr wurde IKEA gegründet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia gründete Ingvar Kamprad IKEA im Jahr 1943."
+ },
+ "coca-cola-invented": {
+  "text": "In welchem Jahr wurde Coca-Cola erfunden?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia entwickelte Pemberton Coca-Cola im Jahr 1886."
+ },
+ "harry-potter-published": {
+  "text": "In welchem Jahr erschien das erste Harry-Potter-Buch im Vereinigten Königreich?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia erschien das erste Harry-Potter-Buch am 26. Juni 1997 im Vereinigten Königreich."
+ },
+ "super-mario-bros-released": {
+  "text": "In welchem Jahr erschien Super Mario Bros. zuerst in Japan?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia erschien das Spiel am 13. September 1985 in Japan."
+ },
+ "game-boy-released": {
+  "text": "In welchem Jahr erschien der Game Boy in Japan?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia erschien der Game Boy am 21. April 1989 in Japan."
+ },
+ "instagram-launched": {
+  "text": "In welchem Jahr startete Instagram fürs iPhone?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia wurde die Instagram-App für iOS am 6. Oktober 2010 offiziell veröffentlicht."
+ },
+ "twitter-launched": {
+  "text": "In welchem Jahr wurde Twitter der Öffentlichkeit vorgestellt?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia wurde die Vollversion von Twitter am 15. Juli 2006 öffentlich eingeführt."
+ },
+ "earth-circumference": {
+  "text": "Wie groß ist der Umfang der Erde am Äquator?",
+  "unit": "km",
+  "context": "Wikipedia nennt für den Erdumfang am Äquator 40,075.017 km."
+ },
+ "moon-diameter": {
+  "text": "Welchen Durchmesser hat der Mond?",
+  "unit": "km",
+  "context": "Wikipedia nennt für den Mond einen Durchmesser von 3,474 km."
+ },
+ "pacific-ocean-area": {
+  "text": "Wie groß ist die Fläche des Pazifiks, in Millionen Quadratkilometern?",
+  "unit": "Mio. km²",
+  "context": "Wikipedia nennt für den Pazifik etwa 165.25 Millionen Quadratkilometer."
+ },
+ "antarctica-area": {
+  "text": "Wie groß ist die Antarktis, in Millionen Quadratkilometern?",
+  "unit": "Mio. km²",
+  "context": "Laut Wikipedia bedeckt die Antarktis mehr als 14.2 Millionen Quadratkilometer."
+ },
+ "sahara-area": {
+  "text": "Wie groß ist die Sahara, in Millionen Quadratkilometern?",
+  "unit": "Mio. km²",
+  "context": "Laut Wikipedia hat die Sahara eine Fläche von 9,200,000 Quadratkilometern."
+ },
+ "lowest-temperature-record": {
+  "text": "Was ist die niedrigste natürliche Lufttemperatur, die je auf der Erde gemessen wurde, in Grad Celsius?",
+  "unit": "°C",
+  "context": "Laut Wikipedia lag die tiefste gemessene natürliche Lufttemperatur bei -89.2 °C an der Station Wostok am 21. Juli 1983."
+ },
+ "elizabeth-tower-height": {
+  "text": "Wie hoch ist der Elizabeth Tower, der Turm von Big Ben in London?",
+  "unit": "m",
+  "context": "Wikipedia nennt für den Elizabeth Tower eine Höhe von 96.3 Metern."
+ },
+ "london-eye-capsules": {
+  "text": "Wie viele Passagierkabinen hat das London Eye?",
+  "unit": "Kabinen",
+  "context": "Laut Wikipedia hat das Rad des London Eye 32 geschlossene, klimatisierte Kapseln."
+ },
+ "mercury-orbit": {
+  "text": "Wie viele Erdtage braucht der Merkur für einen Umlauf um die Sonne?",
+  "unit": "Tage",
+  "context": "Die NASA nennt für den Merkur eine siderische Umlaufzeit von 87.969 Tagen."
+ },
+ "venus-temperature": {
+  "text": "Wie hoch ist die Durchschnittstemperatur auf der Venus?",
+  "unit": "°C",
+  "context": "Die NASA nennt für die Venus im Mittel 737 K, das sind 464 °C."
+ },
+ "earth-radius": {
+  "text": "Wie groß ist der mittlere Volumenradius der Erde?",
+  "unit": "km",
+  "context": "Die NASA nennt 6371.000 km für den mittleren Radius und 6378.137 km am Äquator."
+ },
+ "earth-orbital-speed": {
+  "text": "Wie schnell bewegt sich die Erde im Mittel auf ihrer Umlaufbahn?",
+  "unit": "km/s",
+  "context": "Die NASA nennt für die Erde eine mittlere Bahngeschwindigkeit von 29.78 km/s."
+ },
+ "earth-sun-distance": {
+  "text": "Wie groß ist der mittlere Abstand der Erde von der Sonne?",
+  "unit": "Mio. km",
+  "context": "Die NASA nennt für die große Halbachse der Erdbahn 149.598 Mio. km."
+ },
+ "mars-gravity": {
+  "text": "Wie groß ist die mittlere Schwerebeschleunigung an der Oberfläche des Mars?",
+  "unit": "m/s²",
+  "context": "Die NASA nennt für den Mars eine mittlere Schwerebeschleunigung von 3.73 m/s²."
+ },
+ "mars-orbit": {
+  "text": "Wie viele Erdtage braucht der Mars für einen Umlauf um die Sonne?",
+  "unit": "Tage",
+  "context": "Die NASA nennt für den Mars eine siderische Umlaufzeit von 686.980 Tagen."
+ },
+ "jupiter-radius": {
+  "text": "Wie groß ist der mittlere Volumenradius des Jupiter?",
+  "unit": "km",
+  "context": "Die NASA nennt 69,911 km für den mittleren Radius und 71,492 km auf der 1-bar-Ebene."
+ },
+ "jupiter-day": {
+  "text": "Wie lang ist ein Tag auf dem Jupiter, in Erdstunden?",
+  "unit": "Stunden",
+  "context": "Die NASA nennt für die Tageslänge auf dem Jupiter 9.9259 Stunden."
+ },
+ "saturn-radius": {
+  "text": "Wie groß ist der mittlere Volumenradius des Saturn?",
+  "unit": "km",
+  "context": "Die NASA nennt 58,232 km für den mittleren Radius und 60,268 km auf der 1-bar-Ebene."
+ },
+ "saturn-orbit": {
+  "text": "Wie viele Erdtage braucht der Saturn für einen Umlauf um die Sonne?",
+  "unit": "Tage",
+  "context": "Die NASA nennt für den Saturn eine siderische Umlaufzeit von 10,755.699 Tagen."
+ },
+ "neptune-distance": {
+  "text": "Wie groß ist der mittlere Abstand des Neptun von der Sonne?",
+  "unit": "Mio. km",
+  "context": "Die NASA nennt für die große Halbachse der Neptunbahn 4,514.953 Mio. km."
+ },
+ "earth-mass": {
+  "text": "Wie groß ist die Masse der Erde?",
+  "unit": "kg",
+  "context": "Die NASA nennt für die Erde eine Masse von 5.9722 × 10^24 kg."
+ },
+ "moon-distance": {
+  "text": "Wie groß ist der mittlere Abstand zwischen Erde und Mond?",
+  "unit": "km",
+  "context": "Die NASA nennt für die große Halbachse der Mondbahn 384.4 Tausend km."
+ },
+ "moon-orbit": {
+  "text": "Wie viele Erdtage braucht der Mond für einen Umlauf um die Erde?",
+  "unit": "Tage",
+  "context": "Die NASA nennt für den Mond eine siderische Umlaufzeit von 27.3217 Tagen."
+ },
+ "moon-radius": {
+  "text": "Wie groß ist der mittlere Volumenradius des Mondes?",
+  "unit": "km",
+  "context": "Die NASA nennt 1737.4 km als mittleren Radius des Mondes."
+ },
+ "sun-mass": {
+  "text": "Wie groß ist die Masse der Sonne?",
+  "unit": "kg",
+  "context": "Die NASA nennt für die Sonne eine Masse von 1.9884 × 10^30 kg."
+ },
+ "sun-radius": {
+  "text": "Wie groß ist der mittlere Volumenradius der Sonne?",
+  "unit": "km",
+  "context": "Die NASA nennt 695,700 km als mittleren Radius der Sonne."
+ },
+ "sun-temperature": {
+  "text": "Wie hoch ist die effektive Temperatur der Sonnenoberfläche?",
+  "unit": "K",
+  "context": "Die NASA nennt für die Sonne eine effektive Temperatur von 5772 K."
+ },
+ "everest-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der Mount Everest?",
+  "unit": "m",
+  "context": "Der gerundete Wert stammt aus den 8,848.86 m, auf die sich China und Nepal im Dezember 2020 geeinigt haben."
+ },
+ "k2-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der K2?",
+  "unit": "m",
+  "context": "Der K2 wird mit 8,611 m geführt."
+ },
+ "denali-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der Denali?",
+  "unit": "m",
+  "context": "Der Denali, auch Mount McKinley genannt, wird mit 6,190 m geführt."
+ },
+ "kilimanjaro-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der Kilimandscharo?",
+  "unit": "m",
+  "context": "Der Kilimandscharo wird mit 5,895 m geführt."
+ },
+ "fuji-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der Fuji?",
+  "unit": "m",
+  "context": "Der Fuji wird mit 3,776 m geführt."
+ },
+ "matterhorn-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt das Matterhorn?",
+  "unit": "m",
+  "context": "Das Matterhorn wird mit 4,478 m geführt."
+ },
+ "eiffel-year": {
+  "text": "In welchem Jahr wurde der Eiffelturm fertiggestellt?",
+  "unit": "Jahr",
+  "context": "Der Betreiber des Turms nennt den 31. März 1889 als Datum der Fertigstellung."
+ },
+ "eiffel-weight": {
+  "text": "Wie viel wiegt der Eiffelturm laut seinem Betreiber?",
+  "unit": "Tonnen",
+  "context": "Der Betreiber nennt 7,300 Tonnen für das Metallgerüst und 10,100 Tonnen insgesamt."
+ },
+ "golden-gate-opened": {
+  "text": "In welchem Jahr wurde die Golden Gate Bridge eröffnet?",
+  "unit": "Jahr",
+  "context": "Die Brücke wurde am 27. Mai 1937 eröffnet."
+ },
+ "golden-gate-span": {
+  "text": "Wie lang ist die Hauptspannweite der Golden Gate Bridge?",
+  "unit": "Fuß",
+  "context": "Der Artikel nennt 4,200 Fuß für die Hauptspannweite."
+ },
+ "panama-canal-opened": {
+  "text": "In welchem Jahr wurde der Panamakanal eröffnet?",
+  "unit": "Jahr",
+  "context": "Der Kanal wurde am 15. August 1914 offiziell eröffnet."
+ },
+ "suez-canal-opened": {
+  "text": "In welchem Jahr wurde der Sueskanal eröffnet?",
+  "unit": "Jahr",
+  "context": "Der Kanal wurde am 17. November 1869 offiziell eröffnet."
+ },
+ "statue-of-liberty-height": {
+  "text": "Wie hoch ist die Freiheitsstatue vom Boden bis zur Spitze der Fackel?",
+  "unit": "m",
+  "context": "Der Artikel nennt 305 Fuß 1 Zoll, etwa 93 m, vom Boden bis zur Fackel."
+ },
+ "hoover-dam-height": {
+  "text": "Wie hoch ist der Hoover-Damm vom Fundamentfels bis zur Dammkrone?",
+  "unit": "Fuß",
+  "context": "Das Bureau of Reclamation nennt 726.4 Fuß, die Türme fügen weitere 40 Fuß hinzu."
+ },
+ "great-pyramid-height": {
+  "text": "Wie hoch war die Cheops-Pyramide ursprünglich?",
+  "unit": "m",
+  "context": "Der Artikel nennt ursprünglich 146.6 m, das sind 280 Ellen, und heute 138.5 m."
+ },
+ "apollo-11-year": {
+  "text": "In welchem Jahr setzte Apollo 11 Astronauten auf dem Mond ab?",
+  "unit": "Jahr",
+  "context": "Die NASA datiert den Spaziergang der Crew auf der Oberfläche auf den 20. Juli 1969."
+ },
+ "titanic-sank": {
+  "text": "In welchem Jahr sank die Titanic?",
+  "unit": "Jahr",
+  "context": "Das Schiff sank am 15. April 1912 nach der Kollision mit einem Eisberg."
+ },
+ "first-modern-olympics": {
+  "text": "In welchem Jahr fanden die ersten modernen Olympischen Spiele statt?",
+  "unit": "Jahr",
+  "context": "Die Spiele wurden am 6. April 1896 in Athen eröffnet."
+ },
+ "first-iphone": {
+  "text": "In welchem Jahr erschien das erste iPhone?",
+  "unit": "Jahr",
+  "context": "Das erste iPhone kam am 29. Juni 2007 in den USA in den Handel."
+ },
+ "wright-flyer": {
+  "text": "In welchem Jahr gelang dem Wright Flyer der erste Motorflug?",
+  "unit": "Jahr",
+  "context": "Der Flug fand am 17. Dezember 1903 statt."
+ },
+ "empire-state-opened": {
+  "text": "In welchem Jahr wurde das Empire State Building eröffnet?",
+  "unit": "Jahr",
+  "context": "Das Gebäude wurde am 1. Mai 1931 eröffnet."
+ },
+ "empire-state-roof": {
+  "text": "Wie hoch ist das Dach des Empire State Building?",
+  "unit": "Fuß",
+  "context": "Der Artikel nennt das Dach mit 1,250 Fuß, etwa 381 m."
+ },
+ "sydney-opera-house-opened": {
+  "text": "In welchem Jahr wurde das Opernhaus von Sydney eröffnet?",
+  "unit": "Jahr",
+  "context": "Es wurde am 20. Oktober 1973 von Königin Elisabeth II. offiziell eröffnet."
+ },
+ "brooklyn-bridge-opened": {
+  "text": "In welchem Jahr wurde die Brooklyn Bridge eröffnet?",
+  "unit": "Jahr",
+  "context": "Die Brücke wurde am 24. Mai 1883 eröffnet."
+ },
+ "brooklyn-bridge-length": {
+  "text": "Wie lang ist die Brooklyn Bridge insgesamt, mit den Zufahrten?",
+  "unit": "Fuß",
+  "context": "Der Artikel nennt 6,016 Fuß, etwa 1,834 m, einschließlich der Zufahrten."
+ },
+ "telephone-patent": {
+  "text": "In welchem Jahr erhielt Alexander Graham Bell sein Telefonpatent?",
+  "unit": "Jahr",
+  "context": "Das US-Patent 174,465 wurde am 7. März 1876 erteilt."
+ },
+ "great-fire-london": {
+  "text": "In welchem Jahr brach der Große Brand von London aus?",
+  "unit": "Jahr",
+  "context": "Das Feuer brannte vom 2. bis 5. September 1666 nach dem julianischen Kalender."
+ },
+ "marathon-distance": {
+  "text": "Wie lang ist ein Standard-Marathon?",
+  "unit": "km",
+  "context": "Die Distanz von 42.195 km wurde 1921 zum Standard."
+ },
+ "piano-keys": {
+  "text": "Wie viele Tasten hat ein modernes Standardklavier?",
+  "unit": "Tasten",
+  "context": "Die meisten modernen Klaviere haben 52 weiße und 36 schwarze Tasten."
+ },
+ "absolute-zero": {
+  "text": "Wie viel beträgt der absolute Nullpunkt auf der Celsius-Skala?",
+  "unit": "°C",
+  "context": "Der absolute Nullpunkt entspricht −273.15 °C."
+ },
+ "element-count": {
+  "text": "Wie viele chemische Elemente stehen heute im Periodensystem?",
+  "unit": "Elemente",
+  "context": "Die siebte Periode wurde mit den im Jahr 2016 vergebenen Namen vervollständigt."
+ },
+ "gold-atomic-number": {
+  "text": "Wie lautet die Ordnungszahl von Gold?",
+  "unit": "Z",
+  "context": "Gold hat das chemische Symbol Au."
+ },
+ "earth-age": {
+  "text": "Wie alt ist die Erde?",
+  "unit": "Mrd. Jahre",
+  "context": "Der Artikel nennt 4.54 Mrd. Jahre, plus oder minus 0.05."
+ },
+ "universe-age": {
+  "text": "Wie alt ist das Universum nach den Planck-Daten von 2018?",
+  "unit": "Mrd. Jahre",
+  "context": "Der Artikel beruft sich auf die kosmologischen Parameter der Planck-Kollaboration von 2018."
+ },
+ "speed-of-sound": {
+  "text": "Wie schnell breitet sich Schall in trockener Luft bei 20 °C aus?",
+  "unit": "m/s",
+  "context": "Der Artikel rundet die Geschwindigkeit auf etwa 343 m/s."
+ },
+ "speed-of-light": {
+  "text": "Wie schnell bewegt sich Licht im Vakuum?",
+  "unit": "m/s",
+  "context": "Der Wert ist exakt, weil der Meter daraus definiert ist."
+ },
+ "baikal-depth": {
+  "text": "Wie tief ist der Baikalsee an seiner tiefsten Stelle?",
+  "unit": "m",
+  "context": "Der Artikel nennt eine maximale Tiefe von 1,642 m."
+ },
+ "angel-falls-height": {
+  "text": "Wie hoch sind die Angel-Fälle insgesamt?",
+  "unit": "m",
+  "context": "Der längste einzelne Fall misst 807 m dieser Gesamthöhe."
+ },
+ "lake-superior-area": {
+  "text": "Wie groß ist die Fläche des Oberen Sees?",
+  "unit": "km²",
+  "context": "Die Infobox nennt 82,103 km², die der Text auf 82,000 km² rundet."
+ },
+ "great-barrier-reef-length": {
+  "text": "Wie lang ist das Great Barrier Reef?",
+  "unit": "km",
+  "context": "Der Artikel sagt, das Riff erstrecke sich über mehr als 2,300 Kilometer."
+ },
+ "proxima-distance": {
+  "text": "Wie weit ist Proxima Centauri von der Sonne entfernt?",
+  "unit": "Lichtjahre",
+  "context": "Der Artikel nennt 4.2465 Lichtjahre, in der Einleitung etwa 4.25."
+ },
+ "venus-orbit": {
+  "text": "Wie viele Erdtage braucht die Venus für einen Umlauf um die Sonne?",
+  "unit": "Tage",
+  "context": "Die NASA nennt für die Venus eine siderische Umlaufzeit von 224.701 Tagen."
+ },
+ "venus-radius": {
+  "text": "Wie groß ist der mittlere Radius der Venus?",
+  "unit": "km",
+  "context": "Die NASA nennt für die Venus einen mittleren Volumenradius von 6051.8 km."
+ },
+ "mars-radius": {
+  "text": "Wie groß ist der mittlere Radius des Mars?",
+  "unit": "km",
+  "context": "Die NASA nennt für den Mars einen mittleren Volumenradius von 3389.5 km."
+ },
+ "mars-sun-distance": {
+  "text": "Wie weit ist der Mars im Mittel von der Sonne entfernt, in Millionen Kilometern?",
+  "unit": "Mio. km",
+  "context": "Die NASA nennt für die große Halbachse der Marsbahn 227.956 Mio. km."
+ },
+ "saturn-day": {
+  "text": "Wie viele Stunden braucht der Saturn für eine Umdrehung?",
+  "unit": "Stunden",
+  "context": "Die NASA nennt für den Saturn eine Rotationsperiode von 10.656 Stunden."
+ },
+ "saturn-sun-distance": {
+  "text": "Wie weit ist der Saturn im Mittel von der Sonne entfernt, in Millionen Kilometern?",
+  "unit": "Mio. km",
+  "context": "Die NASA nennt für die große Halbachse der Saturnbahn 1432.041 Mio. km."
+ },
+ "uranus-radius": {
+  "text": "Wie groß ist der mittlere Radius des Uranus?",
+  "unit": "km",
+  "context": "Die NASA nennt für den Uranus einen mittleren Volumenradius von 25,362 km."
+ },
+ "uranus-orbit": {
+  "text": "Wie viele Erdtage braucht der Uranus für einen Umlauf um die Sonne?",
+  "unit": "Tage",
+  "context": "Die NASA nennt für den Uranus eine siderische Umlaufzeit von 30,685.4 Tagen."
+ },
+ "neptune-radius": {
+  "text": "Wie groß ist der mittlere Radius des Neptun?",
+  "unit": "km",
+  "context": "Die NASA nennt für den Neptun einen mittleren Volumenradius von 24,622 km."
+ },
+ "earth-escape-velocity": {
+  "text": "Wie groß ist die Fluchtgeschwindigkeit von der Erdoberfläche?",
+  "unit": "km/s",
+  "context": "Die NASA nennt für die Erde eine Fluchtgeschwindigkeit von 11.186 km/s."
+ },
+ "moon-gravity": {
+  "text": "Wie groß ist die mittlere Schwerebeschleunigung an der Oberfläche des Mondes?",
+  "unit": "m/s²",
+  "context": "Die NASA nennt für den Mond eine Schwerebeschleunigung von 1.62 m/s²."
+ },
+ "mercury-radius": {
+  "text": "Wie groß ist der mittlere Radius des Merkur?",
+  "unit": "km",
+  "context": "Die NASA nennt für den Merkur einen mittleren Volumenradius von 2439.7 km."
+ },
+ "mercury-sun-distance": {
+  "text": "Wie weit ist der Merkur im Mittel von der Sonne entfernt, in Millionen Kilometern?",
+  "unit": "Mio. km",
+  "context": "Die NASA nennt für die große Halbachse der Merkurbahn 57.909 Mio. km."
+ },
+ "moon-mass": {
+  "text": "Wie groß ist die Masse des Mondes?",
+  "unit": "kg",
+  "context": "Die NASA nennt für den Mond eine Masse von 0.07346 × 10^24 kg."
+ },
+ "burj-khalifa-height": {
+  "text": "Wie hoch ist der Burj Khalifa mit seiner Spitze?",
+  "unit": "m",
+  "context": "Wikipedia nennt eine Dachhöhe von 828 m, einschließlich einer 242.6 m hohen Spitze."
+ },
+ "cn-tower-height": {
+  "text": "Wie hoch ist der CN Tower in Toronto?",
+  "unit": "m",
+  "context": "Wikipedia beschreibt den CN Tower als 553.3 Meter hohen Kommunikations- und Aussichtsturm."
+ },
+ "millau-viaduct-length": {
+  "text": "Wie lang ist das Viadukt von Millau, gemessen entlang der Brücke?",
+  "unit": "m",
+  "context": "Wikipedia nennt für das Viadukt von Millau eine Gesamtlänge von 2,460 m."
+ },
+ "akashi-kaikyo-span": {
+  "text": "Wie lang ist die Hauptspannweite der Akashi-Kaikyō-Brücke?",
+  "unit": "m",
+  "context": "Wikipedia nennt für die Akashi-Kaikyō-Brücke eine Hauptspannweite von 1,991 m."
+ },
+ "channel-tunnel-length": {
+  "text": "Wie lang ist der Eurotunnel insgesamt, in Kilometern?",
+  "unit": "km",
+  "context": "Wikipedia nennt für den Eurotunnel eine Gesamtlänge von 50.46 km."
+ },
+ "gotthard-base-tunnel-length": {
+  "text": "Wie lang ist der Gotthard-Basistunnel in der Schweiz?",
+  "unit": "km",
+  "context": "Wikipedia nennt für den Gotthard-Basistunnel eine Länge von 57.09 km."
+ },
+ "washington-monument-height": {
+  "text": "Wie hoch ist das Washington Monument?",
+  "unit": "m",
+  "context": "Wikipedia nennt für das Washington Monument 555 Fuß (169 m) Höhe."
+ },
+ "cn-tower-opened": {
+  "text": "In welchem Jahr wurde der CN Tower eröffnet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia wurde der CN Tower 1976 fertiggestellt und am 26. Juni dieses Jahres eröffnet."
+ },
+ "aconcagua-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der Gipfel des Aconcagua?",
+  "unit": "m",
+  "context": "Wikipedia nennt für den Aconcagua eine Gipfelhöhe von 6,967.15 m."
+ },
+ "elbrus-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der höhere Gipfel des Elbrus?",
+  "unit": "m",
+  "context": "Wikipedia nennt für den höheren, westlichen Gipfel des Elbrus 5,642 m."
+ },
+ "ben-nevis-height": {
+  "text": "Wie hoch über dem Meeresspiegel liegt der Ben Nevis?",
+  "unit": "m",
+  "context": "Wikipedia nennt für den Gipfel des Ben Nevis 1,345 Meter über dem Meeresspiegel."
+ },
+ "zugspitze-height": {
+  "text": "Wie hoch ist die Zugspitze, der höchste Berg Deutschlands?",
+  "unit": "m",
+  "context": "Wikipedia nennt für die Zugspitze 2,962 Meter über dem Meeresspiegel."
+ },
+ "titicaca-elevation": {
+  "text": "Auf welcher Höhe über dem Meeresspiegel liegt die Oberfläche des Titicacasees?",
+  "unit": "m",
+  "context": "Wikipedia nennt für die Oberfläche des Titicacasees 3,812 Meter."
+ },
+ "titicaca-area": {
+  "text": "Wie groß ist die Fläche des Titicacasees?",
+  "unit": "km²",
+  "context": "Wikipedia nennt für den Titicacasee eine Fläche von 8,372 Quadratkilometern."
+ },
+ "victoria-falls-height": {
+  "text": "Wie hoch sind die Victoriafälle?",
+  "unit": "m",
+  "context": "Wikipedia nennt für die Victoriafälle eine Höhe von 108 Metern."
+ },
+ "victoria-falls-width": {
+  "text": "Wie breit sind die Victoriafälle?",
+  "unit": "m",
+  "context": "Wikipedia nennt für die Victoriafälle eine Breite von 1,708 Metern."
+ },
+ "lake-victoria-area": {
+  "text": "Wie groß ist die Fläche des Victoriasees?",
+  "unit": "km²",
+  "context": "Wikipedia nennt für den Victoriasee eine Fläche von etwa 59,947 km²."
+ },
+ "avogadro-constant": {
+  "text": "Wie groß ist die Avogadro-Konstante, in Teilchen pro Mol?",
+  "unit": "pro Mol",
+  "context": "Wikipedia nennt die Avogadro-Konstante mit exakt 6.02214076×10^23 pro Mol."
+ },
+ "planck-constant": {
+  "text": "Wie groß ist das Plancksche Wirkungsquantum, in Joulesekunden?",
+  "unit": "J·s",
+  "context": "Wikipedia nennt das Plancksche Wirkungsquantum mit exakt 6.62607015×10^-34 Joulesekunden."
+ },
+ "gravitational-constant": {
+  "text": "Wie groß ist die Gravitationskonstante G, in m³ kg⁻¹ s⁻²?",
+  "unit": "m³ kg⁻¹ s⁻²",
+  "context": "Wikipedia nennt den CODATA-2022-Wert der Gravitationskonstante mit 6.67430(15)×10^-11."
+ },
+ "elementary-charge": {
+  "text": "Wie groß ist die Elementarladung, in Coulomb?",
+  "unit": "C",
+  "context": "Wikipedia nennt die Elementarladung mit exakt 1.602176634×10^-19 C."
+ },
+ "light-year": {
+  "text": "Wie viele Kilometer hat ein Lichtjahr?",
+  "unit": "km",
+  "context": "Wikipedia nennt für ein Lichtjahr exakt 9,460,730,472,580.8 km."
+ },
+ "rubiks-cube-permutations": {
+  "text": "Wie viele erreichbare Stellungen hat ein normaler Zauberwürfel 3×3×3?",
+  "unit": "Stellungen",
+  "context": "Wikipedia nennt für den normalen Würfel 43,252,003,274,489,856,000 Stellungen."
+ },
+ "iron-melting-point": {
+  "text": "Bei welcher Temperatur schmilzt Eisen, in Grad Celsius?",
+  "unit": "°C",
+  "context": "Wikipedia nennt für den Schmelzpunkt von Eisen 1538 °C, das sind 1811 K."
+ },
+ "tungsten-melting-point": {
+  "text": "Bei welcher Temperatur schmilzt Wolfram, in Grad Celsius?",
+  "unit": "°C",
+  "context": "Wikipedia nennt für den Schmelzpunkt von Wolfram 3422 °C."
+ },
+ "osmium-density": {
+  "text": "Wie groß ist die Dichte von Osmium bei 20 °C, in Gramm pro Kubikzentimeter?",
+  "unit": "g/cm³",
+  "context": "Wikipedia nennt für die Dichte von Osmium bei 20 °C 22.587 g/cm³."
+ },
+ "gold-density": {
+  "text": "Wie groß ist die Dichte von Gold bei 20 °C, in Gramm pro Kubikzentimeter?",
+  "unit": "g/cm³",
+  "context": "Wikipedia nennt für die Dichte von Gold bei 20 °C 19.283 g/cm³."
+ },
+ "iron-density": {
+  "text": "Wie groß ist die Dichte von Eisen bei 20 °C, in Gramm pro Kubikzentimeter?",
+  "unit": "g/cm³",
+  "context": "Wikipedia nennt für die Dichte von Eisen bei 20 °C 7.874 g/cm³."
+ },
+ "voyager-1-launch": {
+  "text": "In welchem Jahr wurde Voyager 1 gestartet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia startete Voyager 1 am 5. September 1977."
+ },
+ "voyager-1-interstellar": {
+  "text": "In welchem Jahr überquerte Voyager 1 die Heliopause und erreichte den interstellaren Raum?",
+  "unit": "Jahr",
+  "context": "Wikipedia datiert den Eintritt von Voyager 1 in den interstellaren Raum auf den 25. August 2012."
+ },
+ "sputnik-1-launch": {
+  "text": "In welchem Jahr wurde Sputnik 1 gestartet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia startete Sputnik 1 am 4. Oktober 1957 um 19:28:34 UTC."
+ },
+ "sputnik-1-mass": {
+  "text": "Welche Masse hatte Sputnik 1?",
+  "unit": "kg",
+  "context": "Wikipedia nennt für Sputnik 1 eine Masse von 83.6 Kilogramm."
+ },
+ "sputnik-1-diameter": {
+  "text": "Welchen Durchmesser hatte die polierte Metallkugel von Sputnik 1?",
+  "unit": "cm",
+  "context": "Laut Wikipedia war Sputnik 1 eine polierte Metallkugel mit 58 cm Durchmesser."
+ },
+ "vostok-1-launch": {
+  "text": "In welchem Jahr brachte Wostok 1 den ersten Menschen ins All?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia startete Wostok 1 am 12. April 1961 vom Kosmodrom Baikonur."
+ },
+ "hubble-launch": {
+  "text": "In welchem Jahr wurde das Hubble-Weltraumteleskop gestartet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia startete Hubble am 24. April 1990 mit dem Space Shuttle Discovery."
+ },
+ "hubble-mirror": {
+  "text": "Welchen Durchmesser hat der Hauptspiegel des Hubble-Weltraumteleskops?",
+  "unit": "m",
+  "context": "Wikipedia nennt für den Hauptspiegel von Hubble einen Durchmesser von 2.4 m."
+ },
+ "world-cup-1930-teams": {
+  "text": "Wie viele Nationalmannschaften spielten bei der ersten Fußball-Weltmeisterschaft der Männer 1930?",
+  "unit": "Mannschaften",
+  "context": "Laut Wikipedia nahmen an der WM 1930 in Uruguay dreizehn Mannschaften teil."
+ },
+ "rushmore-finished": {
+  "text": "In welchem Jahr wurde die Arbeit am Mount Rushmore für beendet erklärt?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia endeten die Arbeiten am Mount Rushmore am 31. Oktober 1941, weil das Geld ausging."
+ },
+ "shinkansen-opened": {
+  "text": "In welchem Jahr wurde die erste Shinkansen-Strecke eröffnet?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia nahm der Tōkaidō-Shinkansen am 1. Oktober 1964 den Betrieb auf."
+ },
+ "shinkansen-length": {
+  "text": "Wie lang ist die Strecke des Tōkaidō-Shinkansen, in Kilometern?",
+  "unit": "km",
+  "context": "Wikipedia nennt für die Strecke des Tōkaidō-Shinkansen 552.6 km."
+ },
+ "everest-first-ascent": {
+  "text": "In welchem Jahr gab es die erste bestätigte Besteigung des Mount Everest?",
+  "unit": "Jahr",
+  "context": "Wikipedia datiert die erste bestätigte Besteigung des Everest auf die Expedition von 1953."
+ },
+ "origin-of-species-published": {
+  "text": "In welchem Jahr erschien die erste Ausgabe von „Über die Entstehung der Arten“?",
+  "unit": "Jahr",
+  "context": "Laut Wikipedia erschien die erste Ausgabe von „Über die Entstehung der Arten“ am 24. November 1859."
+ },
+ "gutenberg-bible-complete": {
+  "text": "Wie viele vollständige Exemplare der Gutenberg-Bibel sind erhalten?",
+  "unit": "Exemplare",
+  "context": "Laut Wikipedia sind 21 der erhaltenen Exemplare der Gutenberg-Bibel vollständig."
+ },
+ "colosseum-wall-height": {
+  "text": "Wie hoch ist die Außenmauer des Kolosseums in Rom?",
+  "unit": "m",
+  "context": "Laut Wikipedia ist die Außenmauer des Kolosseums 48 Meter hoch."
+ }
+}

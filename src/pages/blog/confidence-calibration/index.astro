@@ -1,0 +1,58 @@
+---
+import Post from "../../../layouts/Post.astro";
+---
+<Post
+  title="What is confidence calibration? A plain explanation"
+  description="Calibration means your stated confidence matches how often you are right. How overconfidence shows up in numeric guesses and how Sureish measures it."
+  path="/blog/confidence-calibration/"
+  published="2026-12-15"
+  heading="What is confidence calibration?"
+>
+  <p>
+    Calibration is the match between how sure you say you are and how often you turn out to be right. A
+    calibrated person who says "80% sure" about 100 separate claims gets about 80 of them right. That
+    definition comes from the Wikipedia article on calibrated probability assessment, which gives two ways
+    to miss it: saying 90% and being right 70% of the time, or saying 50% and being right 70% of the time.
+  </p>
+  <h2>Two ways to be off</h2>
+  <p>
+    The first is overconfidence. Your ranges are too narrow, so the truth lands outside them more often
+    than you claimed. The second is the reverse: ranges so wide that they almost never miss, which feels
+    safe and tells you nothing.
+  </p>
+  <p>
+    With numeric ranges the first mistake is the common one. The Wikipedia article on the overconfidence
+    effect says that when people give 90% intervals, the hit rate is often as low as 50%. It cites Alpert
+    and Raiffa (1982). People who believe they are drawing a 90% range are closer to flipping a coin.
+  </p>
+  <h2>How Sureish measures it</h2>
+  <p>
+    Each puzzle has five questions and you set an 80% range for each. If you are calibrated, about four of
+    the five ranges contain the true value. The stats screen counts your hits over the last 30 days and
+    sets the rate against 80%.
+  </p>
+  <p>
+    After 20 answers you get a type. Under 65% inside is Overconfident, 65% to 90% is Calibrated, and
+    above 90% is Cautious. The edges are wide on purpose. A player whose real hit rate is exactly 80% will
+    still see 12 or fewer hits in 20 answers about 3% of the time and 19 or 20 hits about 7% of the time.
+    The other 90% of the time that player is labelled Calibrated. Short runs are noisy, and the type is
+    only a label for the last 30 days.
+  </p>
+  <h2>What calibration does not measure</h2>
+  <p>
+    You can be calibrated and know almost nothing. Set every range to cover the whole slider and you will
+    hit 100% of the time, which is why the score also counts width. A range that covers everything earns
+    zero points. The aim is the narrowest range that still holds four times out of five.
+  </p>
+  <p>
+    Calibration can be trained. The same article on calibrated probability assessment lists methods such as
+    practising numeric ranges, repeating test rounds with feedback between them, and treating the questions
+    as bets. It also says the improvement has limits. The <a href="/blog/how-to-estimate-better/">post on
+    estimating</a> covers what to do in the moment, and the <a href="/blog/how-an-80-percent-interval-works/">post on
+    80% intervals</a> explains the scoring rule behind the game.
+  </p>
+  <p class="meta">
+    Sources: <a href="https://en.wikipedia.org/wiki/Calibrated_probability_assessment" rel="noopener noreferrer">Calibrated probability assessment</a>,
+    <a href="https://en.wikipedia.org/wiki/Overconfidence_effect" rel="noopener noreferrer">Overconfidence effect</a> (Wikipedia, read 15 December 2026).
+  </p>
+</Post>

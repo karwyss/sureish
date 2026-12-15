@@ -1,0 +1,58 @@
+---
+import Post from "../../../layouts/Post.astro";
+---
+<Post
+  title="How an 80% interval works, with the scoring maths"
+  description="What an 80% range means, how Sureish scores it with the interval score, and why the best bounds are your 10th and 90th percentile guesses."
+  path="/blog/how-an-80-percent-interval-works/"
+  published="2026-12-15"
+  heading="How an 80% interval works"
+>
+  <p>
+    You give two numbers, a lower and an upper bound, and say the true value lies between them with 80%
+    confidence. Over many questions that claim should hold four times in five.
+  </p>
+  <p>
+    This is not the textbook confidence interval from statistics, which describes a method repeated over
+    many samples. Here the range is a statement of belief about one fixed number, and the game checks the
+    statement against the true value.
+  </p>
+  <h2>The score</h2>
+  <p>
+    Sureish uses the interval score with alpha 0.2. The score is the width of your range, plus 10 times the
+    distance by which the truth falls outside it, if it does. The 10 is 2 divided by alpha. Lower is
+    better, and the game turns it into points by comparing it with the plausible span of the question:
+    100 × (1 − score ÷ span), never below zero.
+  </p>
+  <p>Take a question where anything from 0 to 100 is plausible and the truth is 50.</p>
+  <ul>
+    <li>Range 40 to 60: inside, width 20, so 80 points.</li>
+    <li>Range 20 to 80: inside, width 60, so 40 points.</li>
+    <li>Range 0 to 100: inside, width 100, so 0 points.</li>
+    <li>Range 55 to 65: outside by 5, so 10 + 10 × 5 = 60 and 40 points.</li>
+    <li>Range 60 to 80: outside by 10, so 20 + 10 × 10 = 120, which is over the span, so 0 points.</li>
+  </ul>
+  <h2>Why 80% and not something else</h2>
+  <p>
+    Move your lower bound down by one unit. The range gets one unit wider, which costs 1 for certain. It
+    also saves 10 whenever the truth falls below the old bound. If you think that happens with
+    probability p, the move pays off when 10 × p is more than 1, that is, when p is above 10%.
+  </p>
+  <p>
+    So the best lower bound is the value you think has a 10% chance of being above the truth. The same
+    argument on the upper bound puts it at the value with a 10% chance of being below the truth. Between
+    the two bounds sits 80% of your belief. An honest guess scores best on average, and an inflated or
+    deflated one does not.
+  </p>
+  <h2>Powers of ten</h2>
+  <p>
+    On log sliders the width is counted in powers of ten. A range that is a factor of two wide uses about
+    0.3 of one power of ten. On a slider that spans nine powers of ten, that is 3% of the span, which is why
+    a loose factor of two still scores about 97 points when it holds. A range of a factor of ten uses a
+    ninth of the slider, 11%, and leaves you around 89.
+  </p>
+  <p>
+    The <a href="/how-to-play/">rules page</a> lists the other details. The next post, on
+    <a href="/blog/how-to-estimate-better/">estimating better</a>, is about how to pick the two numbers.
+  </p>
+</Post>

@@ -1,0 +1,38 @@
+---
+import Base from "../layouts/Base.astro";
+import { DICT, langPath, type Lang } from "../i18n/dict";
+import { alternatesFor } from "../i18n/alt";
+
+interface Props { lang: Lang; mode: "training" | "endless" }
+const { lang, mode } = Astro.props;
+const D = DICT[lang];
+const path = mode === "endless" ? "/sureish/endless/" : "/sureish/training/";
+const text = {
+  en: {
+    training: { title: "Sureish practice: ten questions, no streak", description: "Practise 80% ranges on ten questions. Practice scores stay apart from your daily streak and stats.", intro: "Ten questions, picked at random. After each one you see the true value and the source. Nothing here changes your daily streak." },
+    endless: { title: "Sureish endless mode: unlimited range questions", description: "Play as many Sureish questions as you like. No limit, no streak, with the answer and source after every question.", intro: "One question after another with no limit. Easier questions come first more often. Nothing here changes your daily streak." },
+  },
+  pl: {
+    training: { title: "Trening Sureish: dziesięć pytań bez serii", description: "Trenuj przedziały 80% na dziesięciu pytaniach. Wyniki treningu są osobno od dziennej serii i statystyk.", intro: "Dziesięć losowych pytań. Po każdym widzisz prawdziwą wartość i źródło. Nic tu nie zmienia Twojej dziennej serii." },
+    endless: { title: "Sureish bez końca: pytania bez limitu", description: "Graj w tyle pytań Sureish, ile chcesz. Bez limitu i serii, z odpowiedzią i źródłem po każdym pytaniu.", intro: "Pytanie za pytaniem bez limitu. Łatwiejsze pytania pojawiają się częściej. Nic tu nie zmienia Twojej dziennej serii." },
+  },
+  de: {
+    training: { title: "Sureish Training: zehn Fragen ohne Serie", description: "Übe 80%-Bereiche an zehn Fragen. Trainingsergebnisse bleiben getrennt von deiner Serie und Statistik.", intro: "Zehn zufällige Fragen. Nach jeder siehst du den wahren Wert und die Quelle. Nichts davon ändert deine tägliche Serie." },
+    endless: { title: "Sureish Endlos: Fragen ohne Limit", description: "Spiele so viele Sureish-Fragen, wie du willst. Ohne Limit und Serie, mit Antwort und Quelle nach jeder Frage.", intro: "Eine Frage nach der anderen ohne Limit. Leichtere Fragen kommen öfter zuerst. Nichts davon ändert deine tägliche Serie." },
+  },
+}[lang][mode];
+const h1 = mode === "endless" ? D.practice.titleEndless : D.practice.titleTraining;
+---
+<Base title={text.title} description={text.description} path={langPath(lang, path)} lang={lang} alternates={alternatesFor(path)}>
+  <main>
+    <h1>{h1}</h1>
+    <div id="game" data-mode={mode}>
+      <noscript><p>{D.play.noscript}</p></noscript>
+    </div>
+    <hr class="rule" />
+    <p>{text.intro}</p>
+  </main>
+  <script>
+    import "../game/practice";
+  </script>
+</Base>

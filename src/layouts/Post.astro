@@ -1,0 +1,37 @@
+---
+import Base from "./Base.astro";
+import { article, breadcrumbs } from "../lib/schema";
+import { longDate } from "../lib/pack";
+import AdSlot from "../components/AdSlot.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  published: string;
+  heading: string;
+}
+
+const { title, description, path, published, heading } = Astro.props;
+---
+<Base
+  title={title}
+  description={description}
+  path={path}
+  jsonLd={[
+    article({ headline: heading, path, published, description }),
+    breadcrumbs([
+      { name: "Sureish", path: "/" },
+      { name: "Blog", path: "/blog/" },
+      { name: heading, path },
+    ]),
+  ]}
+>
+  <main>
+    <p class="meta"><a href="/blog/">Blog</a> / {longDate(published)}</p>
+    <h1>{heading}</h1>
+    <slot />
+    <AdSlot placement="articleInline" />
+    <p><a class="btn" href="/sureish/">Play today's puzzle</a></p>
+  </main>
+</Base>

@@ -1,0 +1,10 @@
+---
+import { CONSENT } from "../config/consent";
+import { SITE } from "../config/site";
+
+const publisher = SITE.adsensePublisherId.replace(/^ca-/, "");
+const enabled = CONSENT.provider === "funding-choices" && !SITE.adsensePublisherId.includes("PLACEHOLDER");
+---
+{enabled && (
+  <script async src={`https://fundingchoicesmessages.google.com/i/${publisher}?ers=1`} is:inline></script>
+)}

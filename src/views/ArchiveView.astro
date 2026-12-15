@@ -1,0 +1,51 @@
+---
+import Base from "../layouts/Base.astro";
+import { breadcrumbs } from "../lib/schema";
+import { longDate, pageTitle, pastPuzzles } from "../lib/pack";
+import { DICT, langPath, type Lang } from "../i18n/dict";
+import { alternatesFor } from "../i18n/alt";
+import { localize } from "../lib/translations";
+import { formatterFor } from "../game/slider-math";
+import AdSlot from "../components/AdSlot.astro";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const A = DICT[lang].archive;
+const puzzles = pastPuzzles().reverse();
+const locale = lang === "pl" ? "pl-PL" : lang === "de" ? "de-DE" : "en-US";
+const date = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString(locale, { dateStyle: "long", timeZone: "UTC" });
+---
+<Base
+  title={A.title}
+  description={A.description}
+  path={langPath(lang, "/sureish/archive/")}
+  lang={lang}
+  alternates={alternatesFor("/sureish/archive/")}
+  noindex={puzzles.length === 0}
+  jsonLd={[breadcrumbs([{ name: "Sureish", path: langPath(lang, "/sureish/") }, { name: A.h1, path: langPath(lang, "/sureish/archive/") }])]}
+>
+  <main>
+    <h1>{A.h1}</h1>
+    {puzzles.length === 0 ? (
+      <p>{A.empty}</p>
+    ) : (
+      puzzles.map((p, i) => (
+        <section>
+          <h2>{A.puzzleLabel} {p.number}, {date(p.date)}</h2>
+          <ul>
+            {p.questions.map((q) => {
+              const lq = localize(q, lang);
+              return lang === "en" ? (
+                <li><a href={`/sureish/archive/${q.id}/`}>{pageTitle(q)}</a></li>
+              ) : (
+                <li>{lq.text} <b>{A.answerLabel}: {formatterFor(q)(q.value)} {lq.unit}</b> <a href={q.source} rel="noopener noreferrer" target="_blank">{DICT[lang].source}</a></li>
+              );
+            })}
+          </ul>
+          {i === 1 && <AdSlot placement="archiveInline" lang={lang} />}
+        </section>
+      ))
+    )}
+    <p><a class="btn" href={langPath(lang, "/sureish/training/")}>{DICT[lang].tryPractice}</a></p>
+  </main>
+</Base>

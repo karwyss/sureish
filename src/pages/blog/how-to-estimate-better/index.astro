@@ -1,0 +1,57 @@
+---
+import Post from "../../../layouts/Post.astro";
+---
+<Post
+  title="How to estimate better: six habits for setting ranges"
+  description="Practical habits for setting an 80% range: start from the extremes, use a second route, think in ratios and powers of ten, and track your misses."
+  path="/blog/how-to-estimate-better/"
+  published="2026-12-15"
+  heading="How to estimate better"
+>
+  <h2>Start from the extremes</h2>
+  <p>
+    Write a lower bound you are sure is too low and an upper bound you are sure is too high. Then move each
+    one inward until you feel a 10% chance that the truth sits beyond it. Starting from the middle and
+    adding a margin keeps your eye on the best guess. Starting from the extremes makes you look at the tails.
+  </p>
+  <h2>Use a second route</h2>
+  <p>
+    Estimate the same number two ways and compare. How long does a 10 km walk take? Route one: a walking
+    pace of 5 km/h gives 2 hours. Route two: a step of about 0.8 m means 12,500 steps, and at 110 steps a
+    minute that is about 114 minutes, close to 2 hours. The routes agree, so a range of 1.75 to 2.5 hours is
+    reasonable. If they had said 2 hours and 3 hours, the gap would tell you how wide to make the range.
+  </p>
+  <h2>Break big numbers into parts</h2>
+  <p>
+    A skyscraper with 40 storeys of about 3 m each is about 120 m. If you suspect a storey is nearer 4 m,
+    the answer moves to 160 m, so a range of 120 to 160 m states your doubt honestly. You may not know the
+    height, but you can often estimate each part with less error than the whole.
+  </p>
+  <h2>Think in powers of ten when you have no feel</h2>
+  <p>
+    For masses, distances in space and populations, ask first how many digits the answer has. Being off by
+    a factor of two costs only 0.3 of one power of ten, so a log slider forgives that and punishes being off
+    by a factor of 1,000. Get the digit count right first and the leading digit second.
+  </p>
+  <h2>Count your misses</h2>
+  <p>
+    At 80% you should miss about one range in five. If you miss two in five for a week, widen every range
+    by a notch. If you never miss, narrow them. The research summarised on Wikipedia lists repeated rounds
+    with feedback among the methods used to train calibration, and the stats screen is the feedback here.
+  </p>
+  <h2>Spend the hint on the number you know least</h2>
+  <p>
+    The hint shows the order of magnitude and costs 20% of that question. Use it where your range would
+    span several powers of ten. On a slider of nine powers of ten, a range of four scores 56 and a range
+    of one scores 89. After the 20% fee the second is worth 71, still 15 points ahead.
+  </p>
+  <p>
+    The scoring rule behind these habits is explained in <a href="/blog/how-an-80-percent-interval-works/">how an
+    80% interval works</a>, and the idea of matching confidence to accuracy is in
+    <a href="/blog/confidence-calibration/">what is confidence calibration</a>.
+  </p>
+  <p class="meta">
+    Source for the training methods:
+    <a href="https://en.wikipedia.org/wiki/Calibrated_probability_assessment" rel="noopener noreferrer">Calibrated probability assessment</a> (Wikipedia, read 15 December 2026).
+  </p>
+</Post>

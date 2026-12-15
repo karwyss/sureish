@@ -1,0 +1,20 @@
+---
+import Base from "../layouts/Base.astro";
+import { DICT, langPath, type Lang } from "../i18n/dict";
+import { alternatesFor } from "../i18n/alt";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const P = DICT[lang].party;
+---
+<Base title={P.title} description={P.description} path={langPath(lang, "/league/")} lang={lang} alternates={alternatesFor("/league/")} noindex>
+  <main>
+    <h1>{P.h1}</h1>
+    <div id="league">
+      <noscript><p>{DICT[lang].play.noscript}</p></noscript>
+    </div>
+  </main>
+  <script>
+    import "../game/league";
+  </script>
+</Base>

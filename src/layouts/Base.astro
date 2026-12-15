@@ -1,0 +1,109 @@
+---
+import "../styles/global.css";
+import { SITE } from "../config/site";
+import { icon } from "../game/icons";
+import { adMode, adsReady, ADS } from "../config/ads";
+import Analytics from "../components/Analytics.astro";
+import Cmp from "../components/Cmp.astro";
+import { DICT, LANGS, LANG_NAMES, langPath, type Lang } from "../i18n/dict";
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  jsonLd?: object[];
+  ogImage?: string;
+  noindex?: boolean;
+  lang?: Lang;
+  /** Same page in other languages, as site paths. Missing languages link to their home page. */
+  alternates?: Partial<Record<Lang, string>>;
+}
+
+const { title, description, path, jsonLd = [], ogImage = "/og", noindex = false, lang = "en", alternates = {} } = Astro.props;
+const D = DICT[lang];
+const foreign = lang === "en" ? "" : ` (${D.footer.englishOnly})`;
+
+if (title.length > 60) throw new Error(`Title over 60 chars (${title.length}): ${title}`);
+if (description.length > 155) throw new Error(`Description over 155 chars (${description.length}): ${description}`);
+
+const canonical = new URL(path, SITE.url).href;
+const image = new URL(ogImage, SITE.url).href;
+const website = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE.name,
+  url: SITE.url,
+};
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {LANGS.filter((l) => alternates[l]).map((l) => <link rel="alternate" hreflang={l} href={new URL(alternates[l] as string, SITE.url).href} />)}
+    {alternates.en && <link rel="alternate" hreflang="x-default" href={new URL(alternates.en, SITE.url).href} />}
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#f3eee2" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <Cmp />
+    {adsReady && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`} crossorigin="anonymous" is:inline></script>}
+    <Analytics />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    <script type="application/ld+json" set:html={JSON.stringify(website)} />
+    {jsonLd.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <a class="wordmark" href={langPath(lang, "/")}>Sureish</a>
+        <nav aria-label="Main">
+          <a href={langPath(lang, "/sureish/")}>{D.nav.play}</a>
+          <a href={langPath(lang, "/sureish/endless/")}>{D.nav.endless}</a>
+          <a href={langPath(lang, "/sureish/archive/")}>{D.nav.archive}</a>
+          <a href={langPath(lang, "/league/")}>{D.nav.party}</a>
+          <a href={langPath(lang, "/how-to-play/")}>{D.nav.rules}</a>
+        </nav>
+        <div class="tools">
+          <span class="langs" aria-label="Language">
+            <Fragment set:html={icon("globe", 18)} />
+            {LANGS.map((l) => (l === lang ? <b lang={l} aria-current="true">{l.toUpperCase()}</b> : <a lang={l} hreflang={l} title={LANG_NAMES[l]} href={alternates[l] ?? langPath(l, "/")}>{l.toUpperCase()}</a>))}
+          </span>
+          <a class="profile-link" href={langPath(lang, "/sureish/profile/")} aria-label={D.nav.profile} title={D.nav.profile}><Fragment set:html={icon("user", 22)} /></a>
+        </div>
+      </div>
+    </header>
+    <slot />
+    {adsReady && <script is:inline>
+      document.querySelectorAll(".ad-slot[data-static] ins.adsbygoogle").forEach(function () {
+        try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+      });
+    </script>}
+    <script>
+      import { registerPwa } from "../game/pwa";
+      registerPwa();
+    </script>
+    {adMode("bottomAnchor", import.meta.env.DEV) !== "none" && <div class={adMode("bottomAnchor", import.meta.env.DEV) === "live" ? "ad-anchor" : "ad-anchor preview"} data-ad-placement="bottomAnchor" aria-label={D.ad}>{adMode("bottomAnchor", import.meta.env.DEV) === "placeholder" && "Ad slot: bottomAnchor"}</div>}
+    <footer class="site-footer">
+      <div>
+        <a href="/about/">{D.footer.about}{foreign}</a>
+        <a href="/privacy/">{D.footer.privacy}{foreign}</a>
+        <a href="/contact/">{D.footer.contact}{foreign}</a>
+        <a href="/blog/">{D.nav.blog}{foreign}</a>
+      </div>
+    </footer>
+  </body>
+</html>
