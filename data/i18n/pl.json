@@ -1,887 +1,997 @@
 {
- "eiffel-tower-height": {
-  "text": "Jaką wysokość ma wieża Eiffla razem z antenami?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że wieża Eiffla ma 330 metrów wysokości."
- },
- "leaning-tower-pisa-height": {
-  "text": "Jaką wysokość ma krzywa wieża w Pizie po niższej stronie?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość krzywej wieży w Pizie po niższej stronie jako 55.86 m."
- },
- "london-eye-height": {
-  "text": "Jaką wysokość ma London Eye?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że London Eye ma 135 metrów wysokości."
- },
- "london-eye-opened": {
-  "text": "W którym roku London Eye otwarto dla publiczności?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że London Eye otwarto dla płacących zwiedzających 9 marca 2000."
- },
- "space-needle-height": {
-  "text": "Jaką wysokość ma Space Needle w Seattle?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość Space Needle jako 605 stóp, czyli 184 metry."
- },
- "atomium-height": {
-  "text": "Jaką wysokość ma Atomium w Brukseli?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że Atomium ma 102 metry wysokości."
- },
- "christ-redeemer-height": {
-  "text": "Jaką wysokość ma pomnik Chrystusa Odkupiciela bez cokołu?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że pomnik ma 30 metrów wysokości, nie licząc 8-metrowego cokołu."
- },
- "tower-bridge-opened": {
-  "text": "W którym roku otwarto Tower Bridge w Londynie?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Tower Bridge otwarto 30 czerwca 1894."
- },
- "sydney-harbour-bridge-opened": {
-  "text": "W którym roku otwarto Sydney Harbour Bridge?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Sydney Harbour Bridge otwarto 19 marca 1932."
- },
- "taj-mahal-height": {
-  "text": "Jaką wysokość ma Tadź Mahal według infoboksu Wikipedii?",
-  "unit": "m",
-  "context": "Infobox Wikipedii podaje wysokość Tadź Mahal jako 73 metry."
- },
- "petronas-towers-height": {
-  "text": "Jaką wysokość mają wieże Petronas w Kuala Lumpur?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość wież Petronas jako 451.9 metra."
- },
- "taipei-101-height": {
-  "text": "Jaką wysokość ma Taipei 101?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość Taipei 101 jako 508 metrów."
- },
- "football-goal-width": {
-  "text": "Jaką szerokość ma bramka piłkarska między wewnętrznymi krawędziami słupków?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że słupki bramki piłkarskiej dzieli 7.32 metra, czyli 8 jardów."
- },
- "football-goal-height": {
-  "text": "Jak wysoko jest poprzeczka bramki piłkarskiej, od ziemi do dolnej krawędzi?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że dolna krawędź poprzeczki jest 8 stóp, czyli 2.44 metra, nad boiskiem."
- },
- "basketball-hoop-height": {
-  "text": "Jak wysoko nad parkietem jest obręcz kosza do koszykówki?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że górna krawędź obręczy jest dokładnie 10 stóp, czyli 3.05 metra, nad parkietem."
- },
- "tennis-court-length": {
-  "text": "Jaką długość ma kort tenisowy, od linii końcowej do linii końcowej?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że kort tenisowy ma 78 stóp, czyli 23.77 metra, długości."
- },
- "olympic-pool-length": {
-  "text": "Jaką długość ma basen olimpijski?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że basen olimpijski ma 50 metrów długości."
- },
- "baseball-base-distance": {
-  "text": "Jak daleko od siebie leżą bazy na boisku do baseballu?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że bazy na boisku do baseballu dzieli 90 stóp, czyli 27.43 metra."
- },
- "pitcher-to-home-plate": {
-  "text": "Jak daleko od płyty głównej jest płyta miotacza w baseballu?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że płyta miotacza jest 60 stóp 6 cali, czyli 18.44 metra, od płyty głównej."
- },
- "table-tennis-table-length": {
-  "text": "Jaką długość ma stół do tenisa stołowego?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że stół do tenisa stołowego ma 2.74 metra długości."
- },
- "table-tennis-ball-diameter": {
-  "text": "Jaką średnicę ma piłeczka do tenisa stołowego?",
-  "unit": "mm",
-  "context": "Wikipedia podaje, że przepisy międzynarodowe określają średnicę piłeczki na 40 milimetrów."
- },
- "table-tennis-table-height": {
-  "text": "Jak wysoko nad podłogą jest blat stołu do tenisa stołowego?",
-  "unit": "cm",
-  "context": "Wikipedia podaje, że blat stołu do tenisa stołowego jest 76 centymetrów nad podłogą."
- },
- "tennis-net-centre-height": {
-  "text": "Jak wysoko wisi siatka tenisowa pośrodku?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że siatka tenisowa pośrodku ma 3 stopy, czyli 0.914 metra."
- },
- "cricket-pitch-length": {
-  "text": "Jaką długość ma pole gry w krykiecie, od jednego zestawu bramek do drugiego?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że pole gry w krykiecie ma 22 jardy, czyli 20.12 metra, długości."
- },
- "basketball-invented": {
-  "text": "W którym roku wynaleziono koszykówkę?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że koszykówkę wymyślił w 1891 James Naismith w Springfield w stanie Massachusetts."
- },
- "a4-paper-height": {
-  "text": "Jaką długość ma dłuższy bok kartki A4?",
-  "unit": "mm",
-  "context": "Wikipedia podaje, że kartka A4 ma 210 mm na 297 mm."
- },
- "bank-card-width": {
-  "text": "Jaką szerokość ma standardowa karta bankowa, w milimetrach?",
-  "unit": "mm",
-  "context": "Wikipedia podaje, że karta ID-1, czyli zwykły rozmiar karty bankowej, ma 85.60 mm na 53.98 mm."
- },
- "container-20ft-length": {
-  "text": "Jaką długość zewnętrzną ma 20-stopowy kontener morski, w metrach?",
-  "unit": "m",
-  "context": "Wikipedia podaje zewnętrzną długość 20-stopowego kontenera jako 6.058 metra."
- },
- "standard-gauge": {
-  "text": "Jaki jest rozstaw szyn na kolei normalnotorowej?",
-  "unit": "mm",
-  "context": "Wikipedia podaje, że rozstaw normalny to 1,435 mm, czyli 4 stopy 8½ cala."
- },
- "euro-2-coin-diameter": {
-  "text": "Jaką średnicę ma moneta 2 euro?",
-  "unit": "mm",
-  "context": "Wikipedia podaje, że moneta 2 euro ma średnicę 25.75 mm."
- },
- "euro-2-coin-mass": {
-  "text": "Ile waży moneta 2 euro?",
-  "unit": "g",
-  "context": "Wikipedia podaje, że moneta 2 euro waży 8.5 grama."
- },
- "cd-diameter": {
-  "text": "Jaką średnicę ma standardowa płyta CD, w milimetrach?",
-  "unit": "mm",
-  "context": "Wikipedia podaje, że standardowa płyta CD ma średnicę 120 mm."
- },
- "cd-audio-minutes": {
-  "text": "Ile minut dźwięku mieści standardowa płyta CD?",
-  "unit": "minuty",
-  "context": "Wikipedia podaje, że standardowa płyta CD mieści zwykle do 74 minut dźwięku."
- },
- "cd-released": {
-  "text": "W którym roku wydano pierwsze płyty kompaktowe?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że pierwsze płyty CD wydano w Japonii w październiku 1982."
- },
- "dvd-capacity": {
-  "text": "Ile danych mieści jednowarstwowa płyta DVD, w gigabajtach?",
-  "unit": "GB",
-  "context": "Wikipedia podaje, że standardowa jednowarstwowa płyta DVD mieści do 4.7 GB danych."
- },
- "dvd-released": {
-  "text": "W którym roku po raz pierwszy wydano płyty DVD?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że DVD po raz pierwszy wydano 1 listopada 1996 w Japonii."
- },
- "aa-battery-voltage": {
-  "text": "Jakie jest napięcie nominalne alkalicznej baterii AA?",
-  "unit": "V",
-  "context": "Wikipedia podaje napięcie nominalne alkalicznego ogniwa AA jako 1.50 V."
- },
- "wikipedia-launched": {
-  "text": "W którym roku uruchomiono Wikipedię?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że ruszyła 15 stycznia 2001."
- },
- "google-founded": {
-  "text": "W którym roku założono Google?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Google założono 4 września 1998."
- },
- "facebook-launched": {
-  "text": "W którym roku uruchomiono Facebooka?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Facebook ruszył 4 lutego 2004."
- },
- "youtube-founded": {
-  "text": "W którym roku założono YouTube?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że YouTube założono 14 lutego 2005."
- },
- "amazon-founded": {
-  "text": "W którym roku założono Amazon?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Amazon założył w 1994 Jeff Bezos."
- },
- "windows-95-released": {
-  "text": "W którym roku Windows 95 trafił do sprzedaży?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Windows 95 trafił do sprzedaży detalicznej 24 sierpnia 1995."
- },
- "pac-man-released": {
-  "text": "W którym roku Pac-Mana wydano w Japonii?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Pac-Mana wydano w Japonii 22 maja 1980."
- },
- "ikea-founded": {
-  "text": "W którym roku założono IKEA?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że IKEA została założona w 1943 przez Ingvara Kamprada."
- },
- "coca-cola-invented": {
-  "text": "W którym roku wynaleziono Coca-Colę?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Pemberton opracował Coca-Colę w 1886."
- },
- "harry-potter-published": {
-  "text": "W którym roku w Wielkiej Brytanii wydano pierwszą książkę o Harrym Potterze?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że pierwszą książkę o Harrym Potterze wydano w Wielkiej Brytanii 26 czerwca 1997."
- },
- "super-mario-bros-released": {
-  "text": "W którym roku Super Mario Bros. po raz pierwszy wydano w Japonii?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że grę wydano w Japonii 13 września 1985."
- },
- "game-boy-released": {
-  "text": "W którym roku Game Boya wydano w Japonii?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Game Boya wydano w Japonii 21 kwietnia 1989."
- },
- "instagram-launched": {
-  "text": "W którym roku uruchomiono Instagram na iPhone'a?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że aplikację Instagram na iOS oficjalnie wydano 6 października 2010."
- },
- "twitter-launched": {
-  "text": "W którym roku Twitter udostępniono publicznie?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że pełną wersję Twittera udostępniono publicznie 15 lipca 2006."
- },
- "earth-circumference": {
-  "text": "Jaki jest obwód Ziemi wzdłuż równika?",
-  "unit": "km",
-  "context": "Wikipedia podaje obwód Ziemi na równiku jako 40,075.017 km."
- },
- "moon-diameter": {
-  "text": "Jaką średnicę ma Księżyc?",
-  "unit": "km",
-  "context": "Wikipedia podaje średnicę Księżyca jako 3,474 km."
- },
- "pacific-ocean-area": {
-  "text": "Jaką powierzchnię ma Ocean Spokojny, w milionach kilometrów kwadratowych?",
-  "unit": "mln km²",
-  "context": "Wikipedia podaje powierzchnię Oceanu Spokojnego jako około 165.25 miliona kilometrów kwadratowych."
- },
- "antarctica-area": {
-  "text": "Jaką powierzchnię ma Antarktyda, w milionach kilometrów kwadratowych?",
-  "unit": "mln km²",
-  "context": "Wikipedia podaje, że Antarktyda zajmuje ponad 14.2 miliona kilometrów kwadratowych."
- },
- "sahara-area": {
-  "text": "Jaką powierzchnię ma Sahara, w milionach kilometrów kwadratowych?",
-  "unit": "mln km²",
-  "context": "Wikipedia podaje, że Sahara ma powierzchnię 9,200,000 kilometrów kwadratowych."
- },
- "lowest-temperature-record": {
-  "text": "Jaka jest najniższa temperatura powietrza naturalnie zmierzona na Ziemi, w stopniach Celsjusza?",
-  "unit": "°C",
-  "context": "Wikipedia podaje, że najniższa zmierzona naturalna temperatura powietrza to -89.2 °C na stacji Wostok 21 lipca 1983."
- },
- "elizabeth-tower-height": {
-  "text": "Jaką wysokość ma Elizabeth Tower, wieża Big Bena w Londynie?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość Elizabeth Tower jako 96.3 metra."
- },
- "london-eye-capsules": {
-  "text": "Ile kapsuł pasażerskich ma London Eye?",
-  "unit": "kapsuły",
-  "context": "Wikipedia podaje, że koło London Eye ma 32 zamknięte, klimatyzowane kapsuły."
- },
- "mercury-orbit": {
-  "text": "Ile ziemskich dni zajmuje Merkuremu okrążenie Słońca?",
-  "unit": "dni",
-  "context": "NASA podaje okres obiegu gwiazdowego Merkurego jako 87.969 dnia."
- },
- "venus-temperature": {
-  "text": "Jaka jest średnia temperatura na Wenus?",
-  "unit": "°C",
-  "context": "NASA podaje średnią temperaturę Wenus jako 737 K, czyli 464 °C."
- },
- "earth-radius": {
-  "text": "Jaki jest średni promień objętościowy Ziemi?",
-  "unit": "km",
-  "context": "NASA podaje 6371.000 km dla promienia średniego i 6378.137 km na równiku."
- },
- "earth-orbital-speed": {
-  "text": "Z jaką średnią prędkością Ziemia porusza się po orbicie?",
-  "unit": "km/s",
-  "context": "NASA podaje średnią prędkość orbitalną Ziemi jako 29.78 km/s."
- },
- "earth-sun-distance": {
-  "text": "Jaka jest średnia odległość Ziemi od Słońca?",
-  "unit": "mln km",
-  "context": "NASA podaje wielką półoś orbity Ziemi jako 149.598 mln km."
- },
- "mars-gravity": {
-  "text": "Jakie jest średnie przyspieszenie grawitacyjne na powierzchni Marsa?",
-  "unit": "m/s²",
-  "context": "NASA podaje średnie przyspieszenie grawitacyjne na Marsie jako 3.73 m/s²."
- },
- "mars-orbit": {
-  "text": "Ile ziemskich dni zajmuje Marsowi okrążenie Słońca?",
-  "unit": "dni",
-  "context": "NASA podaje okres obiegu gwiazdowego Marsa jako 686.980 dnia."
- },
- "jupiter-radius": {
-  "text": "Jaki jest średni promień objętościowy Jowisza?",
-  "unit": "km",
-  "context": "NASA podaje 69,911 km dla promienia średniego i 71,492 km na poziomie 1 bara."
- },
- "jupiter-day": {
-  "text": "Ile ziemskich godzin trwa doba na Jowiszu?",
-  "unit": "godziny",
-  "context": "NASA podaje długość doby na Jowiszu jako 9.9259 godziny."
- },
- "saturn-radius": {
-  "text": "Jaki jest średni promień objętościowy Saturna?",
-  "unit": "km",
-  "context": "NASA podaje 58,232 km dla promienia średniego i 60,268 km na poziomie 1 bara."
- },
- "saturn-orbit": {
-  "text": "Ile ziemskich dni zajmuje Saturnowi okrążenie Słońca?",
-  "unit": "dni",
-  "context": "NASA podaje okres obiegu gwiazdowego Saturna jako 10,755.699 dnia."
- },
- "neptune-distance": {
-  "text": "Jaka jest średnia odległość Neptuna od Słońca?",
-  "unit": "mln km",
-  "context": "NASA podaje wielką półoś orbity Neptuna jako 4,514.953 mln km."
- },
- "earth-mass": {
-  "text": "Jaka jest masa Ziemi?",
-  "unit": "kg",
-  "context": "NASA podaje masę Ziemi jako 5.9722 × 10^24 kg."
- },
- "moon-distance": {
-  "text": "Jaka jest średnia odległość Ziemi od Księżyca?",
-  "unit": "km",
-  "context": "NASA podaje wielką półoś orbity Księżyca jako 384.4 tys. km."
- },
- "moon-orbit": {
-  "text": "Ile ziemskich dni zajmuje Księżycowi okrążenie Ziemi?",
-  "unit": "dni",
-  "context": "NASA podaje okres obiegu gwiazdowego Księżyca jako 27.3217 dnia."
- },
- "moon-radius": {
-  "text": "Jaki jest średni promień objętościowy Księżyca?",
-  "unit": "km",
-  "context": "NASA podaje 1737.4 km jako średni promień Księżyca."
- },
- "sun-mass": {
-  "text": "Jaka jest masa Słońca?",
-  "unit": "kg",
-  "context": "NASA podaje masę Słońca jako 1.9884 × 10^30 kg."
- },
- "sun-radius": {
-  "text": "Jaki jest średni promień objętościowy Słońca?",
-  "unit": "km",
-  "context": "NASA podaje 695,700 km jako średni promień Słońca."
- },
- "sun-temperature": {
-  "text": "Jaka jest temperatura efektywna powierzchni Słońca?",
-  "unit": "K",
-  "context": "NASA podaje temperaturę efektywną Słońca jako 5772 K."
- },
- "everest-height": {
-  "text": "Jak wysoko nad poziomem morza leży szczyt Mount Everestu?",
-  "unit": "m",
-  "context": "Zaokrąglona wartość pochodzi z 8,848.86 m uzgodnionych przez Chiny i Nepal w grudniu 2020."
- },
- "k2-height": {
-  "text": "Jak wysoko nad poziomem morza leży szczyt K2?",
-  "unit": "m",
-  "context": "K2 ma według wykazów 8,611 m."
- },
- "denali-height": {
-  "text": "Jak wysoko nad poziomem morza leży szczyt Denali?",
-  "unit": "m",
-  "context": "Denali, zwany też Mount McKinley, ma według wykazów 6,190 m."
- },
- "kilimanjaro-height": {
-  "text": "Jak wysoko nad poziomem morza leży szczyt Kilimandżaro?",
-  "unit": "m",
-  "context": "Kilimandżaro ma według wykazów 5,895 m."
- },
- "fuji-height": {
-  "text": "Jak wysoko nad poziomem morza leży szczyt góry Fuji?",
-  "unit": "m",
-  "context": "Góra Fuji ma według wykazów 3,776 m."
- },
- "matterhorn-height": {
-  "text": "Jak wysoko nad poziomem morza leży Matterhorn?",
-  "unit": "m",
-  "context": "Matterhorn ma według wykazów 4,478 m."
- },
- "eiffel-year": {
-  "text": "W którym roku ukończono wieżę Eiffla?",
-  "unit": "rok",
-  "context": "Operator wieży podaje 31 marca 1889 jako datę ukończenia."
- },
- "eiffel-weight": {
-  "text": "Ile waży wieża Eiffla według jej operatora?",
-  "unit": "tony",
-  "context": "Operator podaje 7,300 ton dla metalowej konstrukcji i 10,100 ton łącznie."
- },
- "golden-gate-opened": {
-  "text": "W którym roku otwarto most Golden Gate?",
-  "unit": "rok",
-  "context": "Most otwarto 27 maja 1937."
- },
- "golden-gate-span": {
-  "text": "Jaką długość ma główne przęsło mostu Golden Gate?",
-  "unit": "stopy",
-  "context": "Artykuł podaje 4,200 stóp dla głównego przęsła."
- },
- "panama-canal-opened": {
-  "text": "W którym roku otwarto Kanał Panamski?",
-  "unit": "rok",
-  "context": "Kanał oficjalnie otwarto 15 sierpnia 1914."
- },
- "suez-canal-opened": {
-  "text": "W którym roku otwarto Kanał Sueski?",
-  "unit": "rok",
-  "context": "Kanał oficjalnie otwarto 17 listopada 1869."
- },
- "statue-of-liberty-height": {
-  "text": "Jaką wysokość ma Statua Wolności od ziemi do czubka pochodni?",
-  "unit": "m",
-  "context": "Artykuł podaje 305 stóp 1 cal, czyli około 93 m, od poziomu gruntu do pochodni."
- },
- "hoover-dam-height": {
-  "text": "Jaką wysokość ma tama Hoovera od skały fundamentowej do korony?",
-  "unit": "stopy",
-  "context": "Bureau of Reclamation podaje 726.4 stopy, a wieże dodają kolejne 40 stóp."
- },
- "great-pyramid-height": {
-  "text": "Jaka była pierwotna wysokość Wielkiej Piramidy w Gizie?",
-  "unit": "m",
-  "context": "Artykuł podaje pierwotnie 146.6 m, czyli 280 łokci, a dziś 138.5 m."
- },
- "apollo-11-year": {
-  "text": "W którym roku Apollo 11 wylądował astronautów na Księżycu?",
-  "unit": "rok",
-  "context": "NASA datuje spacer załogi po powierzchni na 20 lipca 1969."
- },
- "titanic-sank": {
-  "text": "W którym roku zatonął Titanic?",
-  "unit": "rok",
-  "context": "Statek zatonął 15 kwietnia 1912 po zderzeniu z górą lodową."
- },
- "first-modern-olympics": {
-  "text": "W którym roku odbyły się pierwsze nowożytne igrzyska olimpijskie?",
-  "unit": "rok",
-  "context": "Igrzyska otwarto w Atenach 6 kwietnia 1896."
- },
- "first-iphone": {
-  "text": "W którym roku wydano pierwszego iPhone'a?",
-  "unit": "rok",
-  "context": "Pierwszy iPhone trafił do sprzedaży w Stanach Zjednoczonych 29 czerwca 2007."
- },
- "wright-flyer": {
-  "text": "W którym roku Wright Flyer odbył pierwszy lot z napędem?",
-  "unit": "rok",
-  "context": "Lot odbył się 17 grudnia 1903."
- },
- "empire-state-opened": {
-  "text": "W którym roku otwarto Empire State Building?",
-  "unit": "rok",
-  "context": "Budynek otwarto 1 maja 1931."
- },
- "empire-state-roof": {
-  "text": "Jak wysoko jest dach Empire State Building?",
-  "unit": "stopy",
-  "context": "Artykuł podaje dach na 1,250 stóp, czyli około 381 m."
- },
- "sydney-opera-house-opened": {
-  "text": "W którym roku otwarto Operę w Sydney?",
-  "unit": "rok",
-  "context": "Oficjalnie otworzyła ją królowa Elżbieta II 20 października 1973."
- },
- "brooklyn-bridge-opened": {
-  "text": "W którym roku otwarto Most Brookliński?",
-  "unit": "rok",
-  "context": "Most otwarto 24 maja 1883."
- },
- "brooklyn-bridge-length": {
-  "text": "Jaką długość ma Most Brookliński razem z dojazdami?",
-  "unit": "stopy",
-  "context": "Artykuł podaje 6,016 stóp, czyli około 1,834 m, razem z dojazdami."
- },
- "telephone-patent": {
-  "text": "W którym roku Alexander Graham Bell dostał patent na telefon?",
-  "unit": "rok",
-  "context": "Patent USA nr 174,465 przyznano 7 marca 1876."
- },
- "great-fire-london": {
-  "text": "W którym roku wybuchł wielki pożar Londynu?",
-  "unit": "rok",
-  "context": "Pożar trwał od 2 do 5 września 1666 według kalendarza juliańskiego."
- },
- "marathon-distance": {
-  "text": "Jaką długość ma standardowy maraton?",
-  "unit": "km",
-  "context": "Dystans 42.195 km uznano za standard w 1921."
- },
- "piano-keys": {
-  "text": "Ile klawiszy ma nowoczesny standardowy fortepian?",
-  "unit": "klawisze",
-  "context": "Większość nowoczesnych fortepianów ma 52 białe i 36 czarnych klawiszy."
- },
- "absolute-zero": {
-  "text": "Ile wynosi zero bezwzględne w skali Celsjusza?",
-  "unit": "°C",
-  "context": "Zero bezwzględne odpowiada −273.15 °C."
- },
- "element-count": {
-  "text": "Ile pierwiastków chemicznych jest dziś w układzie okresowym?",
-  "unit": "pierwiastki",
-  "context": "Siódmy rząd uzupełniono nazwami nadanymi w 2016."
- },
- "gold-atomic-number": {
-  "text": "Jaka jest liczba atomowa złota?",
-  "unit": "Z",
-  "context": "Złoto ma symbol chemiczny Au."
- },
- "earth-age": {
-  "text": "Ile lat ma Ziemia?",
-  "unit": "mld lat",
-  "context": "Artykuł podaje 4.54 mld lat, z tolerancją 0.05."
- },
- "universe-age": {
-  "text": "Ile lat ma wszechświat według danych Plancka z 2018?",
-  "unit": "mld lat",
-  "context": "Artykuł powołuje się na parametry kosmologiczne Planck Collaboration z 2018."
- },
- "speed-of-sound": {
-  "text": "Jak szybko rozchodzi się dźwięk w suchym powietrzu w 20 °C?",
-  "unit": "m/s",
-  "context": "Artykuł zaokrągla prędkość do około 343 m/s."
- },
- "speed-of-light": {
-  "text": "Jak szybko porusza się światło w próżni?",
-  "unit": "m/s",
-  "context": "Wartość jest dokładna, bo metr jest zdefiniowany na jej podstawie."
- },
- "baikal-depth": {
-  "text": "Jak głębokie jest jezioro Bajkał w najgłębszym miejscu?",
-  "unit": "m",
-  "context": "Artykuł podaje maksymalną głębokość 1,642 m."
- },
- "angel-falls-height": {
-  "text": "Jaka jest całkowita wysokość wodospadu Angel?",
-  "unit": "m",
-  "context": "Najdłuższy pojedynczy spadek to 807 m z tej wysokości."
- },
- "lake-superior-area": {
-  "text": "Jaką powierzchnię ma jezioro Górne?",
-  "unit": "km²",
-  "context": "Infobox podaje 82,103 km², co tekst zaokrągla do 82,000 km²."
- },
- "great-barrier-reef-length": {
-  "text": "Jaką długość ma Wielka Rafa Koralowa?",
-  "unit": "km",
-  "context": "Artykuł podaje, że rafa ciągnie się na ponad 2,300 kilometrów."
- },
- "proxima-distance": {
-  "text": "Jak daleko od Słońca jest Proxima Centauri?",
-  "unit": "lat świetlnych",
-  "context": "Artykuł podaje 4.2465 roku świetlnego, w leadzie około 4.25."
- },
- "venus-orbit": {
-  "text": "Ile ziemskich dni zajmuje Wenus okrążenie Słońca?",
-  "unit": "dni",
-  "context": "NASA podaje okres obiegu gwiazdowego Wenus jako 224.701 dnia."
- },
- "venus-radius": {
-  "text": "Jaki jest średni promień Wenus?",
-  "unit": "km",
-  "context": "NASA podaje średni promień objętościowy Wenus jako 6051.8 km."
- },
- "mars-radius": {
-  "text": "Jaki jest średni promień Marsa?",
-  "unit": "km",
-  "context": "NASA podaje średni promień objętościowy Marsa jako 3389.5 km."
- },
- "mars-sun-distance": {
-  "text": "Jak daleko od Słońca jest Mars średnio, w milionach kilometrów?",
-  "unit": "mln km",
-  "context": "NASA podaje wielką półoś orbity Marsa jako 227.956 mln km."
- },
- "saturn-day": {
-  "text": "Ile godzin trwa jeden obrót Saturna wokół własnej osi?",
-  "unit": "godziny",
-  "context": "NASA podaje okres obrotu Saturna jako 10.656 godziny."
- },
- "saturn-sun-distance": {
-  "text": "Jak daleko od Słońca jest Saturn średnio, w milionach kilometrów?",
-  "unit": "mln km",
-  "context": "NASA podaje wielką półoś orbity Saturna jako 1432.041 mln km."
- },
- "uranus-radius": {
-  "text": "Jaki jest średni promień Urana?",
-  "unit": "km",
-  "context": "NASA podaje średni promień objętościowy Urana jako 25,362 km."
- },
- "uranus-orbit": {
-  "text": "Ile ziemskich dni zajmuje Uranowi okrążenie Słońca?",
-  "unit": "dni",
-  "context": "NASA podaje okres obiegu gwiazdowego Urana jako 30,685.4 dnia."
- },
- "neptune-radius": {
-  "text": "Jaki jest średni promień Neptuna?",
-  "unit": "km",
-  "context": "NASA podaje średni promień objętościowy Neptuna jako 24,622 km."
- },
- "earth-escape-velocity": {
-  "text": "Jaka jest prędkość ucieczki z powierzchni Ziemi?",
-  "unit": "km/s",
-  "context": "NASA podaje prędkość ucieczki z Ziemi jako 11.186 km/s."
- },
- "moon-gravity": {
-  "text": "Jakie jest średnie przyspieszenie grawitacyjne na powierzchni Księżyca?",
-  "unit": "m/s²",
-  "context": "NASA podaje przyspieszenie grawitacyjne na Księżycu jako 1.62 m/s²."
- },
- "mercury-radius": {
-  "text": "Jaki jest średni promień Merkurego?",
-  "unit": "km",
-  "context": "NASA podaje średni promień objętościowy Merkurego jako 2439.7 km."
- },
- "mercury-sun-distance": {
-  "text": "Jak daleko od Słońca jest Merkury średnio, w milionach kilometrów?",
-  "unit": "mln km",
-  "context": "NASA podaje wielką półoś orbity Merkurego jako 57.909 mln km."
- },
- "moon-mass": {
-  "text": "Jaka jest masa Księżyca?",
-  "unit": "kg",
-  "context": "NASA podaje masę Księżyca jako 0.07346 × 10^24 kg."
- },
- "burj-khalifa-height": {
-  "text": "Jaką wysokość ma Burdż Chalifa razem z iglicą?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość dachu 828 m, razem z iglicą o wysokości 242.6 m."
- },
- "cn-tower-height": {
-  "text": "Jaką wysokość ma CN Tower w Toronto?",
-  "unit": "m",
-  "context": "Wikipedia opisuje CN Tower jako wieżę komunikacyjną i widokową o wysokości 553.3 metra."
- },
- "millau-viaduct-length": {
-  "text": "Jaką długość ma wiadukt Millau, mierząc wzdłuż mostu?",
-  "unit": "m",
-  "context": "Wikipedia podaje całkowitą długość wiaduktu Millau jako 2,460 m."
- },
- "akashi-kaikyo-span": {
-  "text": "Jaką długość ma główne przęsło mostu Akashi Kaikyō?",
-  "unit": "m",
-  "context": "Wikipedia podaje główne przęsło mostu Akashi Kaikyō jako 1,991 m."
- },
- "channel-tunnel-length": {
-  "text": "Jaką całkowitą długość ma tunel pod kanałem La Manche, w kilometrach?",
-  "unit": "km",
-  "context": "Wikipedia podaje całkowitą długość tunelu pod kanałem La Manche jako 50.46 km."
- },
- "gotthard-base-tunnel-length": {
-  "text": "Jaką długość ma Gotardzki Tunel Bazowy w Szwajcarii?",
-  "unit": "km",
-  "context": "Wikipedia podaje długość Gotardzkiego Tunelu Bazowego jako 57.09 km."
- },
- "washington-monument-height": {
-  "text": "Jaką wysokość ma Pomnik Waszyngtona?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że Pomnik Waszyngtona ma 555 stóp (169 m) wysokości."
- },
- "cn-tower-opened": {
-  "text": "W którym roku otwarto CN Tower?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że CN Tower ukończono w 1976, a otwarto 26 czerwca tego roku."
- },
- "aconcagua-height": {
-  "text": "Jak wysoko nad poziomem morza leży szczyt Aconcagua?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość szczytu Aconcagua jako 6,967.15 m."
- },
- "elbrus-height": {
-  "text": "Jak wysoko nad poziomem morza leży wyższy szczyt Elbrusa?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość wyższego, zachodniego szczytu Elbrusa jako 5,642 m."
- },
- "ben-nevis-height": {
-  "text": "Jak wysoko nad poziomem morza leży szczyt Ben Nevis?",
-  "unit": "m",
-  "context": "Wikipedia podaje szczyt Ben Nevis na 1,345 metrów nad poziomem morza."
- },
- "zugspitze-height": {
-  "text": "Jak wysoko leży Zugspitze, najwyższy szczyt Niemiec?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość Zugspitze jako 2,962 metry nad poziomem morza."
- },
- "titicaca-elevation": {
-  "text": "Na jakiej wysokości nad poziomem morza leży powierzchnia jeziora Titicaca?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość powierzchni jeziora Titicaca jako 3,812 metry."
- },
- "titicaca-area": {
-  "text": "Jaką powierzchnię ma jezioro Titicaca?",
-  "unit": "km²",
-  "context": "Wikipedia podaje powierzchnię jeziora Titicaca jako 8,372 kilometry kwadratowe."
- },
- "victoria-falls-height": {
-  "text": "Jaką wysokość mają wodospady Wiktorii?",
-  "unit": "m",
-  "context": "Wikipedia podaje wysokość wodospadów Wiktorii jako 108 metrów."
- },
- "victoria-falls-width": {
-  "text": "Jaką szerokość mają wodospady Wiktorii?",
-  "unit": "m",
-  "context": "Wikipedia podaje szerokość wodospadów Wiktorii jako 1,708 metrów."
- },
- "lake-victoria-area": {
-  "text": "Jaką powierzchnię ma jezioro Wiktorii?",
-  "unit": "km²",
-  "context": "Wikipedia podaje powierzchnię jeziora Wiktorii jako około 59,947 km²."
- },
- "avogadro-constant": {
-  "text": "Ile wynosi stała Avogadra, w cząstkach na mol?",
-  "unit": "na mol",
-  "context": "Wikipedia podaje stałą Avogadra jako dokładnie 6.02214076×10^23 na mol."
- },
- "planck-constant": {
-  "text": "Ile wynosi stała Plancka, w dżulosekundach?",
-  "unit": "J·s",
-  "context": "Wikipedia podaje stałą Plancka jako dokładnie 6.62607015×10^-34 dżulosekundy."
- },
- "gravitational-constant": {
-  "text": "Ile wynosi stała grawitacji G, w m³ kg⁻¹ s⁻²?",
-  "unit": "m³ kg⁻¹ s⁻²",
-  "context": "Wikipedia podaje wartość G zalecaną przez CODATA 2022 jako 6.67430(15)×10^-11."
- },
- "elementary-charge": {
-  "text": "Ile wynosi ładunek elementarny, w kulombach?",
-  "unit": "C",
-  "context": "Wikipedia podaje ładunek elementarny jako dokładnie 1.602176634×10^-19 C."
- },
- "light-year": {
-  "text": "Ile kilometrów ma jeden rok świetlny?",
-  "unit": "km",
-  "context": "Wikipedia podaje, że jeden rok świetlny to dokładnie 9,460,730,472,580.8 km."
- },
- "rubiks-cube-permutations": {
-  "text": "Ile osiągalnych układów ma standardowa kostka Rubika 3×3×3?",
-  "unit": "układy",
-  "context": "Wikipedia podaje liczbę układów standardowej kostki jako 43,252,003,274,489,856,000."
- },
- "iron-melting-point": {
-  "text": "W jakiej temperaturze topi się żelazo, w stopniach Celsjusza?",
-  "unit": "°C",
-  "context": "Wikipedia podaje temperaturę topnienia żelaza jako 1538 °C, czyli 1811 K."
- },
- "tungsten-melting-point": {
-  "text": "W jakiej temperaturze topi się wolfram, w stopniach Celsjusza?",
-  "unit": "°C",
-  "context": "Wikipedia podaje temperaturę topnienia wolframu jako 3422 °C."
- },
- "osmium-density": {
-  "text": "Jaka jest gęstość osmu w 20 °C, w gramach na centymetr sześcienny?",
-  "unit": "g/cm³",
-  "context": "Wikipedia podaje gęstość osmu w 20 °C jako 22.587 g/cm³."
- },
- "gold-density": {
-  "text": "Jaka jest gęstość złota w 20 °C, w gramach na centymetr sześcienny?",
-  "unit": "g/cm³",
-  "context": "Wikipedia podaje gęstość złota w 20 °C jako 19.283 g/cm³."
- },
- "iron-density": {
-  "text": "Jaka jest gęstość żelaza w 20 °C, w gramach na centymetr sześcienny?",
-  "unit": "g/cm³",
-  "context": "Wikipedia podaje gęstość żelaza w 20 °C jako 7.874 g/cm³."
- },
- "voyager-1-launch": {
-  "text": "W którym roku wystrzelono Voyagera 1?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Voyagera 1 wystrzelono 5 września 1977."
- },
- "voyager-1-interstellar": {
-  "text": "W którym roku Voyager 1 przekroczył heliopauzę i wszedł w przestrzeń międzygwiezdną?",
-  "unit": "rok",
-  "context": "Wikipedia datuje wejście Voyagera 1 w przestrzeń międzygwiezdną na 25 sierpnia 2012."
- },
- "sputnik-1-launch": {
-  "text": "W którym roku wystrzelono Sputnika 1?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Sputnika 1 wystrzelono 4 października 1957 o 19:28:34 UTC."
- },
- "sputnik-1-mass": {
-  "text": "Jaką masę miał Sputnik 1?",
-  "unit": "kg",
-  "context": "Wikipedia podaje masę Sputnika 1 jako 83.6 kilograma."
- },
- "sputnik-1-diameter": {
-  "text": "Jaką średnicę miała polerowana metalowa kula Sputnika 1?",
-  "unit": "cm",
-  "context": "Wikipedia podaje, że Sputnik 1 był polerowaną metalową kulą o średnicy 58 cm."
- },
- "vostok-1-launch": {
-  "text": "W którym roku Wostok 1 zabrał w kosmos pierwszego człowieka?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Wostok 1 wystartował 12 kwietnia 1961 z kosmodromu Bajkonur."
- },
- "hubble-launch": {
-  "text": "W którym roku wystrzelono Kosmiczny Teleskop Hubble'a?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Hubble'a wystrzelono 24 kwietnia 1990 na promie Discovery."
- },
- "hubble-mirror": {
-  "text": "Jaką średnicę ma główne zwierciadło Kosmicznego Teleskopu Hubble'a?",
-  "unit": "m",
-  "context": "Wikipedia podaje średnicę głównego zwierciadła Hubble'a jako 2.4 m."
- },
- "world-cup-1930-teams": {
-  "text": "Ile reprezentacji zagrało w pierwszych piłkarskich mistrzostwach świata mężczyzn w 1930?",
-  "unit": "drużyny",
-  "context": "Wikipedia podaje, że w mistrzostwach świata 1930 w Urugwaju wzięło udział trzynaście drużyn."
- },
- "rushmore-finished": {
-  "text": "W którym roku uznano rzeźbienie Mount Rushmore za zakończone?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że prace na Mount Rushmore zakończono 31 października 1941, bo skończyły się pieniądze."
- },
- "shinkansen-opened": {
-  "text": "W którym roku otwarto pierwszą linię Shinkansen?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że Tōkaidō Shinkansen ruszył 1 października 1964."
- },
- "shinkansen-length": {
-  "text": "Jaką długość ma trasa Tōkaidō Shinkansen, w kilometrach?",
-  "unit": "km",
-  "context": "Wikipedia podaje długość trasy Tōkaidō Shinkansen jako 552.6 km."
- },
- "everest-first-ascent": {
-  "text": "W którym roku miało miejsce pierwsze potwierdzone wejście na Mount Everest?",
-  "unit": "rok",
-  "context": "Wikipedia datuje pierwsze potwierdzone wejście na Everest na wyprawę z 1953."
- },
- "origin-of-species-published": {
-  "text": "W którym roku wydano pierwsze wydanie „O powstawaniu gatunków”?",
-  "unit": "rok",
-  "context": "Wikipedia podaje, że pierwsze wydanie „O powstawaniu gatunków” ukazało się 24 listopada 1859."
- },
- "gutenberg-bible-complete": {
-  "text": "Ile kompletnych egzemplarzy Biblii Gutenberga się zachowało?",
-  "unit": "egzemplarze",
-  "context": "Wikipedia podaje, że 21 z zachowanych egzemplarzy Biblii Gutenberga jest kompletnych."
- },
- "colosseum-wall-height": {
-  "text": "Jaką wysokość ma zewnętrzny mur Koloseum w Rzymie?",
-  "unit": "m",
-  "context": "Wikipedia podaje, że zewnętrzny mur Koloseum ma 48 metrów wysokości."
- }
+  "eiffel-tower-height": {
+    "text": "Jaką wysokość ma wieża Eiffla razem z antenami?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że wieża Eiffla ma 330 metrów wysokości."
+  },
+  "leaning-tower-pisa-height": {
+    "text": "Jaką wysokość ma krzywa wieża w Pizie po niższej stronie?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość krzywej wieży w Pizie po niższej stronie jako 55.86 m."
+  },
+  "london-eye-height": {
+    "text": "Jaką wysokość ma London Eye?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że London Eye ma 135 metrów wysokości."
+  },
+  "london-eye-opened": {
+    "text": "W którym roku London Eye otwarto dla publiczności?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że London Eye otwarto dla płacących zwiedzających 9 marca 2000."
+  },
+  "space-needle-height": {
+    "text": "Jaką wysokość ma Space Needle w Seattle?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość Space Needle jako 605 stóp, czyli 184 metry."
+  },
+  "atomium-height": {
+    "text": "Jaką wysokość ma Atomium w Brukseli?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Atomium ma 102 metry wysokości."
+  },
+  "christ-redeemer-height": {
+    "text": "Jaką wysokość ma pomnik Chrystusa Odkupiciela bez cokołu?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że pomnik ma 30 metrów wysokości, nie licząc 8-metrowego cokołu."
+  },
+  "tower-bridge-opened": {
+    "text": "W którym roku otwarto Tower Bridge w Londynie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Tower Bridge otwarto 30 czerwca 1894."
+  },
+  "sydney-harbour-bridge-opened": {
+    "text": "W którym roku otwarto Sydney Harbour Bridge?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Sydney Harbour Bridge otwarto 19 marca 1932."
+  },
+  "taj-mahal-height": {
+    "text": "Jaką wysokość ma Tadź Mahal według infoboksu Wikipedii?",
+    "unit": "m",
+    "context": "Infobox Wikipedii podaje wysokość Tadź Mahal jako 73 metry."
+  },
+  "petronas-towers-height": {
+    "text": "Jaką wysokość mają wieże Petronas w Kuala Lumpur?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość wież Petronas jako 451.9 metra."
+  },
+  "taipei-101-height": {
+    "text": "Jaką wysokość ma Taipei 101?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość Taipei 101 jako 508 metrów."
+  },
+  "football-goal-width": {
+    "text": "Jaką szerokość ma bramka piłkarska między wewnętrznymi krawędziami słupków?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że słupki bramki piłkarskiej dzieli 7.32 metra, czyli 8 jardów."
+  },
+  "football-goal-height": {
+    "text": "Jak wysoko jest poprzeczka bramki piłkarskiej, od ziemi do dolnej krawędzi?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że dolna krawędź poprzeczki jest 8 stóp, czyli 2.44 metra, nad boiskiem."
+  },
+  "basketball-hoop-height": {
+    "text": "Jak wysoko nad parkietem jest obręcz kosza do koszykówki?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że górna krawędź obręczy jest dokładnie 10 stóp, czyli 3.05 metra, nad parkietem."
+  },
+  "tennis-court-length": {
+    "text": "Jaką długość ma kort tenisowy, od linii końcowej do linii końcowej?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że kort tenisowy ma 78 stóp, czyli 23.77 metra, długości."
+  },
+  "olympic-pool-length": {
+    "text": "Jaką długość ma basen olimpijski?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że basen olimpijski ma 50 metrów długości."
+  },
+  "table-tennis-table-length": {
+    "text": "Jaką długość ma stół do tenisa stołowego?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że stół do tenisa stołowego ma 2.74 metra długości."
+  },
+  "table-tennis-ball-diameter": {
+    "text": "Jaką średnicę ma piłeczka do tenisa stołowego?",
+    "unit": "mm",
+    "context": "Wikipedia podaje, że przepisy międzynarodowe określają średnicę piłeczki na 40 milimetrów."
+  },
+  "table-tennis-table-height": {
+    "text": "Jak wysoko nad podłogą jest blat stołu do tenisa stołowego?",
+    "unit": "cm",
+    "context": "Wikipedia podaje, że blat stołu do tenisa stołowego jest 76 centymetrów nad podłogą."
+  },
+  "tennis-net-centre-height": {
+    "text": "Jak wysoko wisi siatka tenisowa pośrodku?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że siatka tenisowa pośrodku ma 3 stopy, czyli 0.914 metra."
+  },
+  "basketball-invented": {
+    "text": "W którym roku wynaleziono koszykówkę?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że koszykówkę wymyślił w 1891 James Naismith w Springfield w stanie Massachusetts."
+  },
+  "a4-paper-height": {
+    "text": "Jaką długość ma dłuższy bok kartki A4?",
+    "unit": "mm",
+    "context": "Wikipedia podaje, że kartka A4 ma 210 mm na 297 mm."
+  },
+  "bank-card-width": {
+    "text": "Jaką szerokość ma standardowa karta bankowa, w milimetrach?",
+    "unit": "mm",
+    "context": "Wikipedia podaje, że karta ID-1, czyli zwykły rozmiar karty bankowej, ma 85.60 mm na 53.98 mm."
+  },
+  "euro-2-coin-diameter": {
+    "text": "Jaką średnicę ma moneta 2 euro?",
+    "unit": "mm",
+    "context": "Wikipedia podaje, że moneta 2 euro ma średnicę 25.75 mm."
+  },
+  "euro-2-coin-mass": {
+    "text": "Ile waży moneta 2 euro?",
+    "unit": "g",
+    "context": "Wikipedia podaje, że moneta 2 euro waży 8.5 grama."
+  },
+  "cd-diameter": {
+    "text": "Jaką średnicę ma standardowa płyta CD, w milimetrach?",
+    "unit": "mm",
+    "context": "Wikipedia podaje, że standardowa płyta CD ma średnicę 120 mm."
+  },
+  "cd-audio-minutes": {
+    "text": "Ile minut dźwięku mieści standardowa płyta CD?",
+    "unit": "minuty",
+    "context": "Wikipedia podaje, że standardowa płyta CD mieści zwykle do 74 minut dźwięku."
+  },
+  "cd-released": {
+    "text": "W którym roku wydano pierwsze płyty kompaktowe?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pierwsze płyty CD wydano w Japonii w październiku 1982."
+  },
+  "dvd-capacity": {
+    "text": "Ile danych mieści jednowarstwowa płyta DVD, w gigabajtach?",
+    "unit": "GB",
+    "context": "Wikipedia podaje, że standardowa jednowarstwowa płyta DVD mieści do 4.7 GB danych."
+  },
+  "dvd-released": {
+    "text": "W którym roku po raz pierwszy wydano płyty DVD?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że DVD po raz pierwszy wydano 1 listopada 1996 w Japonii."
+  },
+  "aa-battery-voltage": {
+    "text": "Jakie jest napięcie nominalne alkalicznej baterii AA?",
+    "unit": "V",
+    "context": "Wikipedia podaje napięcie nominalne alkalicznego ogniwa AA jako 1.50 V."
+  },
+  "wikipedia-launched": {
+    "text": "W którym roku uruchomiono Wikipedię?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że ruszyła 15 stycznia 2001."
+  },
+  "google-founded": {
+    "text": "W którym roku założono Google?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Google założono 4 września 1998."
+  },
+  "facebook-launched": {
+    "text": "W którym roku uruchomiono Facebooka?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Facebook ruszył 4 lutego 2004."
+  },
+  "youtube-founded": {
+    "text": "W którym roku założono YouTube?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że YouTube założono 14 lutego 2005."
+  },
+  "amazon-founded": {
+    "text": "W którym roku założono Amazon?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Amazon założył w 1994 Jeff Bezos."
+  },
+  "windows-95-released": {
+    "text": "W którym roku Windows 95 trafił do sprzedaży?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Windows 95 trafił do sprzedaży detalicznej 24 sierpnia 1995."
+  },
+  "pac-man-released": {
+    "text": "W którym roku Pac-Mana wydano w Japonii?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Pac-Mana wydano w Japonii 22 maja 1980."
+  },
+  "ikea-founded": {
+    "text": "W którym roku założono IKEA?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że IKEA została założona w 1943 przez Ingvara Kamprada."
+  },
+  "coca-cola-invented": {
+    "text": "W którym roku wynaleziono Coca-Colę?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Pemberton opracował Coca-Colę w 1886."
+  },
+  "harry-potter-published": {
+    "text": "W którym roku w Wielkiej Brytanii wydano pierwszą książkę o Harrym Potterze?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pierwszą książkę o Harrym Potterze wydano w Wielkiej Brytanii 26 czerwca 1997."
+  },
+  "super-mario-bros-released": {
+    "text": "W którym roku Super Mario Bros. po raz pierwszy wydano w Japonii?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że grę wydano w Japonii 13 września 1985."
+  },
+  "game-boy-released": {
+    "text": "W którym roku Game Boya wydano w Japonii?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Game Boya wydano w Japonii 21 kwietnia 1989."
+  },
+  "instagram-launched": {
+    "text": "W którym roku uruchomiono Instagram na iPhone'a?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że aplikację Instagram na iOS oficjalnie wydano 6 października 2010."
+  },
+  "twitter-launched": {
+    "text": "W którym roku Twitter udostępniono publicznie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pełną wersję Twittera udostępniono publicznie 15 lipca 2006."
+  },
+  "earth-circumference": {
+    "text": "Jaki jest obwód Ziemi wzdłuż równika?",
+    "unit": "km",
+    "context": "Wikipedia podaje obwód Ziemi na równiku jako 40,075.017 km."
+  },
+  "moon-diameter": {
+    "text": "Jaką średnicę ma Księżyc?",
+    "unit": "km",
+    "context": "Wikipedia podaje średnicę Księżyca jako 3,474 km."
+  },
+  "pacific-ocean-area": {
+    "text": "Jaką powierzchnię ma Ocean Spokojny, w milionach kilometrów kwadratowych?",
+    "unit": "mln km²",
+    "context": "Wikipedia podaje powierzchnię Oceanu Spokojnego jako około 165.25 miliona kilometrów kwadratowych."
+  },
+  "antarctica-area": {
+    "text": "Jaką powierzchnię ma Antarktyda, w milionach kilometrów kwadratowych?",
+    "unit": "mln km²",
+    "context": "Wikipedia podaje, że Antarktyda zajmuje ponad 14.2 miliona kilometrów kwadratowych."
+  },
+  "sahara-area": {
+    "text": "Jaką powierzchnię ma Sahara, w milionach kilometrów kwadratowych?",
+    "unit": "mln km²",
+    "context": "Wikipedia podaje, że Sahara ma powierzchnię 9,200,000 kilometrów kwadratowych."
+  },
+  "lowest-temperature-record": {
+    "text": "Jaka jest najniższa temperatura powietrza naturalnie zmierzona na Ziemi, w stopniach Celsjusza?",
+    "unit": "°C",
+    "context": "Wikipedia podaje, że najniższa zmierzona naturalna temperatura powietrza to -89.2 °C na stacji Wostok 21 lipca 1983."
+  },
+  "elizabeth-tower-height": {
+    "text": "Jaką wysokość ma Elizabeth Tower, wieża Big Bena w Londynie?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość Elizabeth Tower jako 96.3 metra."
+  },
+  "london-eye-capsules": {
+    "text": "Ile kapsuł pasażerskich ma London Eye?",
+    "unit": "kapsuły",
+    "context": "Wikipedia podaje, że koło London Eye ma 32 zamknięte, klimatyzowane kapsuły."
+  },
+  "earth-sun-distance": {
+    "text": "Jaka jest średnia odległość Ziemi od Słońca?",
+    "unit": "mln km",
+    "context": "NASA podaje wielką półoś orbity Ziemi jako 149.598 mln km."
+  },
+  "moon-distance": {
+    "text": "Jaka jest średnia odległość Ziemi od Księżyca?",
+    "unit": "km",
+    "context": "NASA podaje wielką półoś orbity Księżyca jako 384.4 tys. km."
+  },
+  "everest-height": {
+    "text": "Jak wysoko nad poziomem morza leży szczyt Mount Everestu?",
+    "unit": "m",
+    "context": "Zaokrąglona wartość pochodzi z 8,848.86 m uzgodnionych przez Chiny i Nepal w grudniu 2020."
+  },
+  "k2-height": {
+    "text": "Jak wysoko nad poziomem morza leży szczyt K2?",
+    "unit": "m",
+    "context": "K2 ma według wykazów 8,611 m."
+  },
+  "denali-height": {
+    "text": "Jak wysoko nad poziomem morza leży szczyt Denali?",
+    "unit": "m",
+    "context": "Denali, zwany też Mount McKinley, ma według wykazów 6,190 m."
+  },
+  "kilimanjaro-height": {
+    "text": "Jak wysoko nad poziomem morza leży szczyt Kilimandżaro?",
+    "unit": "m",
+    "context": "Kilimandżaro ma według wykazów 5,895 m."
+  },
+  "fuji-height": {
+    "text": "Jak wysoko nad poziomem morza leży szczyt góry Fuji?",
+    "unit": "m",
+    "context": "Góra Fuji ma według wykazów 3,776 m."
+  },
+  "matterhorn-height": {
+    "text": "Jak wysoko nad poziomem morza leży Matterhorn?",
+    "unit": "m",
+    "context": "Matterhorn ma według wykazów 4,478 m."
+  },
+  "eiffel-year": {
+    "text": "W którym roku ukończono wieżę Eiffla?",
+    "unit": "rok",
+    "context": "Operator wieży podaje 31 marca 1889 jako datę ukończenia."
+  },
+  "golden-gate-opened": {
+    "text": "W którym roku otwarto most Golden Gate?",
+    "unit": "rok",
+    "context": "Most otwarto 27 maja 1937."
+  },
+  "panama-canal-opened": {
+    "text": "W którym roku otwarto Kanał Panamski?",
+    "unit": "rok",
+    "context": "Kanał oficjalnie otwarto 15 sierpnia 1914."
+  },
+  "suez-canal-opened": {
+    "text": "W którym roku otwarto Kanał Sueski?",
+    "unit": "rok",
+    "context": "Kanał oficjalnie otwarto 17 listopada 1869."
+  },
+  "statue-of-liberty-height": {
+    "text": "Jaką wysokość ma Statua Wolności od ziemi do czubka pochodni?",
+    "unit": "m",
+    "context": "Artykuł podaje 305 stóp 1 cal, czyli około 93 m, od poziomu gruntu do pochodni."
+  },
+  "great-pyramid-height": {
+    "text": "Jaka była pierwotna wysokość Wielkiej Piramidy w Gizie?",
+    "unit": "m",
+    "context": "Artykuł podaje pierwotnie 146.6 m, czyli 280 łokci, a dziś 138.5 m."
+  },
+  "apollo-11-year": {
+    "text": "W którym roku Apollo 11 wylądował astronautów na Księżycu?",
+    "unit": "rok",
+    "context": "NASA datuje spacer załogi po powierzchni na 20 lipca 1969."
+  },
+  "titanic-sank": {
+    "text": "W którym roku zatonął Titanic?",
+    "unit": "rok",
+    "context": "Statek zatonął 15 kwietnia 1912 po zderzeniu z górą lodową."
+  },
+  "first-modern-olympics": {
+    "text": "W którym roku odbyły się pierwsze nowożytne igrzyska olimpijskie?",
+    "unit": "rok",
+    "context": "Igrzyska otwarto w Atenach 6 kwietnia 1896."
+  },
+  "first-iphone": {
+    "text": "W którym roku wydano pierwszego iPhone'a?",
+    "unit": "rok",
+    "context": "Pierwszy iPhone trafił do sprzedaży w Stanach Zjednoczonych 29 czerwca 2007."
+  },
+  "wright-flyer": {
+    "text": "W którym roku Wright Flyer odbył pierwszy lot z napędem?",
+    "unit": "rok",
+    "context": "Lot odbył się 17 grudnia 1903."
+  },
+  "empire-state-opened": {
+    "text": "W którym roku otwarto Empire State Building?",
+    "unit": "rok",
+    "context": "Budynek otwarto 1 maja 1931."
+  },
+  "sydney-opera-house-opened": {
+    "text": "W którym roku otwarto Operę w Sydney?",
+    "unit": "rok",
+    "context": "Oficjalnie otworzyła ją królowa Elżbieta II 20 października 1973."
+  },
+  "brooklyn-bridge-opened": {
+    "text": "W którym roku otwarto Most Brookliński?",
+    "unit": "rok",
+    "context": "Most otwarto 24 maja 1883."
+  },
+  "telephone-patent": {
+    "text": "W którym roku Alexander Graham Bell dostał patent na telefon?",
+    "unit": "rok",
+    "context": "Patent USA nr 174,465 przyznano 7 marca 1876."
+  },
+  "great-fire-london": {
+    "text": "W którym roku wybuchł wielki pożar Londynu?",
+    "unit": "rok",
+    "context": "Pożar trwał od 2 do 5 września 1666 według kalendarza juliańskiego."
+  },
+  "marathon-distance": {
+    "text": "Jaką długość ma standardowy maraton?",
+    "unit": "km",
+    "context": "Dystans 42.195 km uznano za standard w 1921."
+  },
+  "piano-keys": {
+    "text": "Ile klawiszy ma nowoczesny standardowy fortepian?",
+    "unit": "klawisze",
+    "context": "Większość nowoczesnych fortepianów ma 52 białe i 36 czarnych klawiszy."
+  },
+  "absolute-zero": {
+    "text": "Ile wynosi zero bezwzględne w skali Celsjusza?",
+    "unit": "°C",
+    "context": "Zero bezwzględne odpowiada −273.15 °C."
+  },
+  "element-count": {
+    "text": "Ile pierwiastków chemicznych jest dziś w układzie okresowym?",
+    "unit": "pierwiastki",
+    "context": "Siódmy rząd uzupełniono nazwami nadanymi w 2016."
+  },
+  "earth-age": {
+    "text": "Ile lat ma Ziemia?",
+    "unit": "mld lat",
+    "context": "Artykuł podaje 4.54 mld lat, z tolerancją 0.05."
+  },
+  "universe-age": {
+    "text": "Ile lat ma wszechświat według danych Plancka z 2018?",
+    "unit": "mld lat",
+    "context": "Artykuł powołuje się na parametry kosmologiczne Planck Collaboration z 2018."
+  },
+  "speed-of-sound": {
+    "text": "Jak szybko rozchodzi się dźwięk w suchym powietrzu w 20 °C?",
+    "unit": "m/s",
+    "context": "Artykuł zaokrągla prędkość do około 343 m/s."
+  },
+  "speed-of-light": {
+    "text": "Jak szybko porusza się światło w próżni?",
+    "unit": "m/s",
+    "context": "Wartość jest dokładna, bo metr jest zdefiniowany na jej podstawie."
+  },
+  "baikal-depth": {
+    "text": "Jak głębokie jest jezioro Bajkał w najgłębszym miejscu?",
+    "unit": "m",
+    "context": "Artykuł podaje maksymalną głębokość 1,642 m."
+  },
+  "angel-falls-height": {
+    "text": "Jaka jest całkowita wysokość wodospadu Angel?",
+    "unit": "m",
+    "context": "Najdłuższy pojedynczy spadek to 807 m z tej wysokości."
+  },
+  "proxima-distance": {
+    "text": "Jak daleko od Słońca jest Proxima Centauri?",
+    "unit": "lat świetlnych",
+    "context": "Artykuł podaje 4.2465 roku świetlnego, w leadzie około 4.25."
+  },
+  "burj-khalifa-height": {
+    "text": "Jaką wysokość ma Burdż Chalifa razem z iglicą?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość dachu 828 m, razem z iglicą o wysokości 242.6 m."
+  },
+  "cn-tower-height": {
+    "text": "Jaką wysokość ma CN Tower w Toronto?",
+    "unit": "m",
+    "context": "Wikipedia opisuje CN Tower jako wieżę komunikacyjną i widokową o wysokości 553.3 metra."
+  },
+  "millau-viaduct-length": {
+    "text": "Jaką długość ma wiadukt Millau, mierząc wzdłuż mostu?",
+    "unit": "m",
+    "context": "Wikipedia podaje całkowitą długość wiaduktu Millau jako 2,460 m."
+  },
+  "channel-tunnel-length": {
+    "text": "Jaką całkowitą długość ma tunel pod kanałem La Manche, w kilometrach?",
+    "unit": "km",
+    "context": "Wikipedia podaje całkowitą długość tunelu pod kanałem La Manche jako 50.46 km."
+  },
+  "washington-monument-height": {
+    "text": "Jaką wysokość ma Pomnik Waszyngtona?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Pomnik Waszyngtona ma 555 stóp (169 m) wysokości."
+  },
+  "cn-tower-opened": {
+    "text": "W którym roku otwarto CN Tower?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że CN Tower ukończono w 1976, a otwarto 26 czerwca tego roku."
+  },
+  "elbrus-height": {
+    "text": "Jak wysoko nad poziomem morza leży wyższy szczyt Elbrusa?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość wyższego, zachodniego szczytu Elbrusa jako 5,642 m."
+  },
+  "zugspitze-height": {
+    "text": "Jak wysoko leży Zugspitze, najwyższy szczyt Niemiec?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość Zugspitze jako 2,962 metry nad poziomem morza."
+  },
+  "victoria-falls-height": {
+    "text": "Jaką wysokość mają wodospady Wiktorii?",
+    "unit": "m",
+    "context": "Wikipedia podaje wysokość wodospadów Wiktorii jako 108 metrów."
+  },
+  "rubiks-cube-permutations": {
+    "text": "Ile osiągalnych układów ma standardowa kostka Rubika 3×3×3?",
+    "unit": "układy",
+    "context": "Wikipedia podaje liczbę układów standardowej kostki jako 43,252,003,274,489,856,000."
+  },
+  "voyager-1-launch": {
+    "text": "W którym roku wystrzelono Voyagera 1?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Voyagera 1 wystrzelono 5 września 1977."
+  },
+  "sputnik-1-launch": {
+    "text": "W którym roku wystrzelono Sputnika 1?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Sputnika 1 wystrzelono 4 października 1957 o 19:28:34 UTC."
+  },
+  "vostok-1-launch": {
+    "text": "W którym roku Wostok 1 zabrał w kosmos pierwszego człowieka?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Wostok 1 wystartował 12 kwietnia 1961 z kosmodromu Bajkonur."
+  },
+  "hubble-launch": {
+    "text": "W którym roku wystrzelono Kosmiczny Teleskop Hubble'a?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Hubble'a wystrzelono 24 kwietnia 1990 na promie Discovery."
+  },
+  "rushmore-finished": {
+    "text": "W którym roku uznano rzeźbienie Mount Rushmore za zakończone?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że prace na Mount Rushmore zakończono 31 października 1941, bo skończyły się pieniądze."
+  },
+  "shinkansen-opened": {
+    "text": "W którym roku otwarto pierwszą linię Shinkansen?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Tōkaidō Shinkansen ruszył 1 października 1964."
+  },
+  "everest-first-ascent": {
+    "text": "W którym roku miało miejsce pierwsze potwierdzone wejście na Mount Everest?",
+    "unit": "rok",
+    "context": "Wikipedia datuje pierwsze potwierdzone wejście na Everest na wyprawę z 1953."
+  },
+  "origin-of-species-published": {
+    "text": "W którym roku wydano pierwsze wydanie „O powstawaniu gatunków”?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pierwsze wydanie „O powstawaniu gatunków” ukazało się 24 listopada 1859."
+  },
+  "colosseum-wall-height": {
+    "text": "Jaką wysokość ma zewnętrzny mur Koloseum w Rzymie?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że zewnętrzny mur Koloseum ma 48 metrów wysokości."
+  },
+  "human-bones": {
+    "text": "Ile kości ma dorosły człowiek?",
+    "unit": "kości",
+    "context": "Wikipedia podaje, że szkielet dorosłego człowieka ma 206 kości."
+  },
+  "adult-teeth": {
+    "text": "Ile stałych zębów ma dorosły człowiek, razem z zębami mądrości?",
+    "unit": "zębów",
+    "context": "Wikipedia podaje, że pełny zestaw zębów dorosłego to 32 zęby stałe."
+  },
+  "water-share-earth": {
+    "text": "Jaką część powierzchni Ziemi pokrywa woda?",
+    "unit": "%",
+    "context": "Wikipedia podaje, że wodą pokryte jest około 71 procent powierzchni Ziemi."
+  },
+  "basketball-court-fiba": {
+    "text": "Jaką długość ma boisko do koszykówki według przepisów FIBA?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że boisko FIBA ma 28 metrów długości i 15 metrów szerokości."
+  },
+  "volleyball-net-men": {
+    "text": "Na jakiej wysokości jest górna taśma siatki w siatkówce mężczyzn?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że siatka w siatkówce mężczyzn wisi na wysokości 2,43 metra."
+  },
+  "vistula-length": {
+    "text": "Jaką długość ma Wisła, najdłuższa rzeka w Polsce?",
+    "unit": "km",
+    "context": "Wikipedia podaje, że Wisła ma 1047 kilometrów długości."
+  },
+  "sniezka-height": {
+    "text": "Jaką wysokość ma Śnieżka, najwyższy szczyt Karkonoszy?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Śnieżka wznosi się na 1603 metry nad poziomem morza."
+  },
+  "palace-of-culture-height": {
+    "text": "Jaką wysokość ma Pałac Kultury i Nauki w Warszawie razem z iglicą?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Pałac Kultury i Nauki ma 237 metrów wysokości."
+  },
+  "varso-tower-height": {
+    "text": "Jaką wysokość ma Varso Tower w Warszawie razem z iglicą?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Varso Tower ma razem z iglicą 310 metrów wysokości."
+  },
+  "bolt-100m": {
+    "text": "Jaki jest rekord świata mężczyzn na 100 metrów, w sekundach?",
+    "unit": "s",
+    "context": "Wikipedia podaje, że Usain Bolt przebiegł 100 metrów w czasie 9,58 sekundy."
+  },
+  "titanic-length": {
+    "text": "Jaką długość miał Titanic?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Titanic miał około 269 metrów długości."
+  },
+  "tallest-person": {
+    "text": "Jaki wzrost miał Robert Wadlow, najwyższy człowiek w historii pomiarów, w centymetrach?",
+    "unit": "cm",
+    "context": "Wikipedia podaje, że Robert Wadlow mierzył 8 stóp i 11,1 cala, czyli około 272 centymetry."
+  },
+  "oldest-person-age": {
+    "text": "Ile lat miała Jeanne Calment, najstarsza osoba o potwierdzonym wieku, gdy zmarła?",
+    "unit": "lat",
+    "context": "Wikipedia podaje, że Jeanne Calment żyła 122 lata i 164 dni."
+  },
+  "un-members": {
+    "text": "Ile państw jest członkami Organizacji Narodów Zjednoczonych?",
+    "unit": "państw",
+    "context": "Wikipedia podaje, że ONZ ma 193 państwa członkowskie."
+  },
+  "polish-alphabet": {
+    "text": "Ile liter ma polski alfabet?",
+    "unit": "liter",
+    "context": "Wikipedia podaje, że polski alfabet ma 32 litery."
+  },
+  "sunlight-travel-time": {
+    "text": "Ile minut potrzebuje światło słoneczne, żeby dotrzeć do Ziemi?",
+    "unit": "minut",
+    "context": "Wikipedia podaje, że światło słoneczne leci do Ziemi około 8 minut i 20 sekund."
+  },
+  "poland-joined-nato": {
+    "text": "W którym roku Polska wstąpiła do NATO?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Polska została członkiem NATO w marcu 1999 roku."
+  },
+  "chernobyl-disaster": {
+    "text": "W którym roku wydarzyła się katastrofa w Czarnobylu?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że katastrofa w Czarnobylu wydarzyła się 26 kwietnia 1986 roku."
+  },
+  "spotify-launched": {
+    "text": "W którym roku wystartował serwis muzyczny Spotify?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Spotify wystartował w październiku 2008 roku."
+  },
+  "tetris-created": {
+    "text": "W którym roku powstał Tetris?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Aleksiej Pażytnow stworzył Tetrisa w czerwcu 1984 roku."
+  },
+  "euro-cash-introduced": {
+    "text": "W którym roku banknoty i monety euro weszły do obiegu?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że banknoty i monety euro weszły do obiegu 1 stycznia 2002 roku."
+  },
+  "ww2-ended": {
+    "text": "W którym roku skończyła się II wojna światowa?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że II wojna światowa zakończyła się w 1945 roku."
+  },
+  "grunwald-battle": {
+    "text": "W którym roku odbyła się bitwa pod Grunwaldem?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że bitwa pod Grunwaldem odbyła się 15 lipca 1410 roku."
+  },
+  "columbus-1492": {
+    "text": "W którym roku Krzysztof Kolumb po raz pierwszy dotarł do Ameryki?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Kolumb po raz pierwszy dotarł do Ameryki w 1492 roku."
+  },
+  "whatsapp-founded": {
+    "text": "W którym roku powstał WhatsApp?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że WhatsApp powstał w 2009 roku."
+  },
+  "chopin-born": {
+    "text": "W którym roku urodził się Fryderyk Chopin?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Fryderyk Chopin urodził się w 1810 roku w Żelazowej Woli."
+  },
+  "poland-area": {
+    "text": "Jaką powierzchnię ma Polska?",
+    "unit": "km²",
+    "context": "Wikipedia podaje, że Polska zajmuje powierzchnię 312 696 kilometrów kwadratowych."
+  },
+  "light-bulb-1879": {
+    "text": "W którym roku Thomas Edison opracował praktyczną żarówkę?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Edison opracował praktyczną żarówkę w 1879 roku."
+  },
+  "model-t-1908": {
+    "text": "W którym roku Ford wprowadził samochód Model T?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Ford Model T zaczęto produkować w 1908 roku."
+  },
+  "first-website-1991": {
+    "text": "W którym roku ruszyła pierwsza publiczna strona internetowa?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że sieć WWW stała się publicznie dostępna w 1991 roku."
+  },
+  "barbie-1959": {
+    "text": "W którym roku po raz pierwszy sprzedano lalkę Barbie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pierwszą lalkę Barbie pokazano w marcu 1959 roku."
+  },
+  "rubiks-cube-1974": {
+    "text": "W którym roku Ernő Rubik wynalazł kostkę Rubika?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Ernő Rubik wynalazł swoją kostkę w 1974 roku."
+  },
+  "minecraft-2011": {
+    "text": "W którym roku wyszła pełna wersja Minecrafta?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Minecraft ukazał się w pełnej wersji w listopadzie 2011 roku."
+  },
+  "nintendo-switch-2017": {
+    "text": "W którym roku wyszła konsola Nintendo Switch?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Nintendo Switch trafiło do sprzedaży w marcu 2017 roku."
+  },
+  "notre-dame-fire-2019": {
+    "text": "W którym roku wielki pożar zniszczył katedrę Notre-Dame w Paryżu?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pożar Notre-Dame wybuchł 15 kwietnia 2019 roku."
+  },
+  "paris-olympics-2024": {
+    "text": "W którym roku Paryż gościł ostatnie letnie igrzyska olimpijskie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że letnie igrzyska w Paryżu odbyły się w 2024 roku."
+  },
+  "mieszko-baptism-966": {
+    "text": "W którym roku ochrzczono Mieszka I, pierwszego władcę Polski?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Mieszko I przyjął chrzest w 966 roku."
+  },
+  "constitution-3-may-1791": {
+    "text": "W którym roku uchwalono polską Konstytucję 3 Maja?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Konstytucję 3 Maja uchwalono w 1791 roku."
+  },
+  "warsaw-uprising-1944": {
+    "text": "W którym roku wybuchło powstanie warszawskie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że powstanie warszawskie wybuchło 1 sierpnia 1944 roku."
+  },
+  "john-paul-ii-elected-1978": {
+    "text": "W którym roku Karol Wojtyła został wybrany papieżem Janem Pawłem II?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Karol Wojtyła został wybrany papieżem w październiku 1978 roku."
+  },
+  "poland-independence-1918": {
+    "text": "W którym roku Polska odzyskała niepodległość po zaborach?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Polska odzyskała niepodległość w listopadzie 1918 roku."
+  },
+  "vienna-1683": {
+    "text": "W którym roku odbyła się bitwa pod Wiedniem pod wodzą Jana III Sobieskiego?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że bitwa pod Wiedniem odbyła się 12 września 1683 roku."
+  },
+  "us-independence-1776": {
+    "text": "W którym roku przyjęto amerykańską Deklarację niepodległości?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Deklarację niepodległości przyjęto 4 lipca 1776 roku."
+  },
+  "french-revolution-1789": {
+    "text": "W którym roku wybuchła rewolucja francuska?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że rewolucja francuska rozpoczęła się w 1789 roku."
+  },
+  "ww2-started-1939": {
+    "text": "W którym roku zaczęła się II wojna światowa?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że II wojna światowa zaczęła się we wrześniu 1939 roku niemieckim atakiem na Polskę."
+  },
+  "covid-pandemic-2020": {
+    "text": "W którym roku Światowa Organizacja Zdrowia ogłosiła pandemię COVID-19?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Światowa Organizacja Zdrowia ogłosiła pandemię w marcu 2020 roku."
+  },
+  "relativity-1905": {
+    "text": "W którym roku Albert Einstein opublikował szczególną teorię względności?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Einstein opublikował szczególną teorię względności w 1905 roku."
+  },
+  "penicillin-1928": {
+    "text": "W którym roku Alexander Fleming odkrył penicylinę?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Alexander Fleming odkrył penicylinę w 1928 roku."
+  },
+  "gutenberg-press-1450": {
+    "text": "Około którego roku Johannes Gutenberg zbudował swoją prasę drukarską w Europie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Gutenberg opracował prasę około 1450 roku."
+  },
+  "copernicus-born-1473": {
+    "text": "W którym roku urodził się Mikołaj Kopernik?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Mikołaj Kopernik urodził się w 1473 roku w Toruniu."
+  },
+  "marie-curie-born-1867": {
+    "text": "W którym roku urodziła się w Warszawie Maria Skłodowska-Curie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Maria Skłodowska urodziła się w Warszawie w 1867 roku."
+  },
+  "mozart-born-1756": {
+    "text": "W którym roku urodził się Wolfgang Amadeusz Mozart?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Wolfgang Amadeusz Mozart urodził się w 1756 roku w Salzburgu."
+  },
+  "beethoven-born-1770": {
+    "text": "W którym roku urodził się Ludwig van Beethoven?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Ludwig van Beethoven urodził się w 1770 roku w Bonn."
+  },
+  "shakespeare-died-1616": {
+    "text": "W którym roku zmarł William Szekspir?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że William Szekspir zmarł w 1616 roku."
+  },
+  "first-sms-1992": {
+    "text": "W którym roku wysłano pierwszą wiadomość SMS?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pierwszy SMS wysłano w grudniu 1992 roku."
+  },
+  "sagrada-familia-1882": {
+    "text": "W którym roku rozpoczęto budowę Sagrady Familii w Barcelonie?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że budowę Sagrady Familii rozpoczęto w 1882 roku."
+  },
+  "fifa-first-world-cup-1930": {
+    "text": "W którym roku rozegrano pierwsze piłkarskie mistrzostwa świata?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pierwsze mistrzostwa świata FIFA rozegrano w Urugwaju w 1930 roku."
+  },
+  "poland-voivodeships": {
+    "text": "Ile województw ma Polska?",
+    "unit": "województw",
+    "context": "Wikipedia podaje, że Polska jest podzielona na 16 województw."
+  },
+  "poland-neighbours": {
+    "text": "Z iloma państwami Polska ma granicę lądową?",
+    "unit": "państw",
+    "context": "Wikipedia podaje, że Polska graniczy lądowo z siedmioma państwami."
+  },
+  "beethoven-symphonies": {
+    "text": "Ile symfonii ukończył Beethoven?",
+    "unit": "symfonii",
+    "context": "Wikipedia podaje, że Beethoven ukończył dziewięć symfonii."
+  },
+  "harry-potter-books": {
+    "text": "Ile głównych książek liczy seria o Harrym Potterze?",
+    "unit": "książek",
+    "context": "Wikipedia podaje, że seria o Harrym Potterze ma siedem głównych książek."
+  },
+  "us-states": {
+    "text": "Ile stanów mają Stany Zjednoczone?",
+    "unit": "stanów",
+    "context": "Wikipedia podaje, że Stany Zjednoczone mają 50 stanów."
+  },
+  "eu-members": {
+    "text": "Ile państw należy do Unii Europejskiej?",
+    "unit": "państw",
+    "context": "Wikipedia podaje, że Unia Europejska ma 27 państw członkowskich."
+  },
+  "gravity-earth": {
+    "text": "Jakie jest przyspieszenie ziemskie, w metrach na sekundę do kwadratu?",
+    "unit": "m/s²",
+    "context": "Wikipedia podaje, że standardowe przyspieszenie ziemskie to 9,80665 metra na sekundę do kwadratu."
+  },
+  "water-boils-fahrenheit": {
+    "text": "W jakiej temperaturze wrze woda na poziomie morza w skali Fahrenheita?",
+    "unit": "°F",
+    "context": "Wikipedia podaje, że woda wrze w 212 stopniach Fahrenheita przy normalnym ciśnieniu."
+  },
+  "fifa-2022-teams": {
+    "text": "Ile drużyn zagrało w piłkarskich mistrzostwach świata 2022 w Katarze?",
+    "unit": "drużyn",
+    "context": "Wikipedia podaje, że w mistrzostwach świata 2022 wzięło udział 32 drużyny."
+  },
+  "penalty-spot-distance": {
+    "text": "W jakiej odległości od linii bramkowej znajduje się punkt karny w piłce nożnej?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że punkt karny leży 12 jardów, czyli 10,97 metra, od linii bramkowej."
+  },
+  "tokyo-skytree-height": {
+    "text": "Jaką wysokość ma Tokyo Skytree?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Tokyo Skytree ma 634 metry wysokości."
+  },
+  "niagara-falls-height": {
+    "text": "Jaką wysokość mają Wodospady Podkowiaste, największa część wodospadu Niagara?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Wodospady Podkowiaste mają około 51 metrów wysokości."
+  },
+  "high-jump-record": {
+    "text": "Jaki jest rekord świata mężczyzn w skoku wzwyż?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że rekord świata mężczyzn w skoku wzwyż to 2,45 metra, ustanowiony w 1993 roku."
+  },
+  "long-jump-record": {
+    "text": "Jaki jest rekord świata mężczyzn w skoku w dal?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że rekord świata mężczyzn w skoku w dal to 8,95 metra, ustanowiony w 1991 roku."
+  },
+  "moon-phase-cycle": {
+    "text": "Ile dni mija od jednego nowiu Księżyca do następnego?",
+    "unit": "dni",
+    "context": "Wikipedia podaje, że miesiąc synodyczny trwa około 29,5 dnia."
+  },
+  "blue-whale-length": {
+    "text": "Jak długi może urosnąć płetwal błękitny, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że płetwale błękitne mogą osiągnąć około 30 metrów długości."
+  },
+  "elephant-pregnancy": {
+    "text": "Ile miesięcy trwa ciąża słonicy?",
+    "unit": "miesięcy",
+    "context": "Wikipedia podaje, że ciąża słonia trwa około 22 miesięcy."
+  },
+  "dog-teeth": {
+    "text": "Ile zębów ma dorosły pies?",
+    "unit": "zębów",
+    "context": "Wikipedia podaje, że dorosły pies ma 42 zęby."
+  },
+  "blood-volume": {
+    "text": "Ile litrów krwi ma dorosły człowiek?",
+    "unit": "litrów",
+    "context": "Wikipedia podaje, że dorosły człowiek ma około pięciu litrów krwi."
+  },
+  "euro-pallet-length": {
+    "text": "Jaką długość ma standardowa paleta euro, w milimetrach?",
+    "unit": "mm",
+    "context": "Wikipedia podaje, że standardowa paleta euro ma 1200 milimetrów długości i 800 milimetrów szerokości."
+  },
+  "vatican-area": {
+    "text": "Jaką powierzchnię ma Watykan?",
+    "unit": "km²",
+    "context": "Wikipedia podaje, że Watykan zajmuje powierzchnię 0,49 kilometra kwadratowego."
+  },
+  "russia-area": {
+    "text": "Jaką powierzchnię ma Rosja, największe państwo świata?",
+    "unit": "mln km²",
+    "context": "Wikipedia podaje, że Rosja zajmuje około 17,1 miliona kilometrów kwadratowych."
+  },
+  "russia-time-zones": {
+    "text": "Ile stref czasowych ma Rosja?",
+    "unit": "stref",
+    "context": "Wikipedia podaje, że Rosja ma jedenaście stref czasowych."
+  },
+  "mariana-trench-depth": {
+    "text": "Jak głębokie jest Challenger Deep, najgłębszy znany punkt oceanu?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Challenger Deep ma około 10 935 metrów głębokości."
+  },
+  "gerlach-height": {
+    "text": "Jaką wysokość ma Gerlach, najwyższy szczyt Tatr?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Gerlach ma 2655 metrów wysokości."
+  },
+  "machu-picchu-elevation": {
+    "text": "Na jakiej wysokości nad poziomem morza leży Machu Picchu?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Machu Picchu leży na wysokości około 2430 metrów nad poziomem morza."
+  },
+  "cologne-cathedral-height": {
+    "text": "Jaką wysokość mają wieże katedry w Kolonii?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że południowa wieża katedry w Kolonii ma 157 metrów wysokości."
+  },
+  "burj-al-arab-height": {
+    "text": "Jaką wysokość ma hotel Burdż al-Arab w Dubaju?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że hotel Burdż al-Arab ma 321 metrów wysokości."
+  },
+  "shanghai-tower-height": {
+    "text": "Jaką wysokość ma Shanghai Tower?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Shanghai Tower ma 632 metry wysokości."
+  },
+  "statue-of-david-height": {
+    "text": "Jaką wysokość ma „Dawid” Michała Anioła?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że „Dawid” Michała Anioła ma 5,17 metra wysokości."
+  },
+  "mona-lisa-height": {
+    "text": "Jaką wysokość ma obraz „Mona Lisa”, w centymetrach?",
+    "unit": "cm",
+    "context": "Wikipedia podaje, że „Mona Lisa” ma 77 centymetrów wysokości i 53 centymetry szerokości."
+  },
+  "wieliczka-depth": {
+    "text": "Jak głęboko sięga Kopalnia Soli w Wieliczce na najniższym poziomie?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Kopalnia Soli w Wieliczce sięga głębokości 327 metrów."
+  },
+  "sniardwy-area": {
+    "text": "Jaką powierzchnię ma Śniardwy, największe jezioro w Polsce?",
+    "unit": "km²",
+    "context": "Wikipedia podaje, że jezioro Śniardwy zajmuje około 113,8 kilometra kwadratowego."
+  },
+  "hyperion-height": {
+    "text": "Jaką wysokość ma Hyperion, najwyższe znane żywe drzewo?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że sekwoja Hyperion ma około 115,9 metra wysokości."
+  }
 }

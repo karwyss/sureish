@@ -3,8 +3,8 @@ import type { Difficulty, Question } from "./types";
 
 export type Mix = Record<Difficulty, number>;
 
-export const WEEKDAY_MIX: Mix = { easy: 3, medium: 2, hard: 0 };
-export const SUNDAY_MIX: Mix = { easy: 2, medium: 2, hard: 1 };
+export const WEEKDAY_MIX: Mix = { easy: 4, medium: 1, hard: 0 };
+export const SUNDAY_MIX: Mix = { easy: 3, medium: 1, hard: 1 };
 
 export function mixFor(date: string): Mix {
   return isSunday(date) ? SUNDAY_MIX : WEEKDAY_MIX;

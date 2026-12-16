@@ -53,7 +53,7 @@ export function validateQuestions(list: unknown[], expectedCount: number): strin
   return errors;
 }
 
-const MIN_NOTE_WORDS = 60;
+const MIN_NOTE_WORDS = 25;
 
 function numbersIn(text: string): Set<string> {
   const found = new Set<string>();

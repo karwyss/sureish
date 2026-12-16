@@ -73,7 +73,7 @@ Until `vapidPublicKey` is replaced, the reminder offer is hidden.
 
 `data/questions.json` is the source of truth. Each question needs a source URL that was actually opened, a check date and a `note` of at least 60 words. A question that has not been checked against its source gets `"verified": false`. `npm run validate` lists those. Notes may not state the answer to any other question.
 
-`npm run build` runs `npm run pack` first, which writes `public/data/questions.json` and `public/data/schedule.json`. The pool fills as many full days as it can: 2 easy, 2 medium and 1 hard on weekdays, 1 easy, 2 medium and 2 hard on Sundays.
+`npm run build` runs `npm run pack` first, which writes `public/data/questions.json` and `public/data/schedule.json`. The pool fills as many full days as it can: 4 easy and 1 medium on weekdays, 3 easy, 1 medium and 1 hard on Sundays.
 
 ## Turning ads on
 
@@ -110,7 +110,7 @@ Leagues and push have no protection against abuse beyond size limits. Add a Clou
 
 - Languages: English at the root, Polish under `/pl/`, German under `/de/`. Texts live in `src/i18n/dict.ts`, question translations in `data/i18n/pl.json` and `data/i18n/de.json` (every question needs an entry, the build fails otherwise). Archive detail pages, blog, about, privacy and contact stay English only.
 - Modes: daily puzzle `/sureish/`, practice `/sureish/training/` (10 questions), endless `/sureish/endless/`. Practice and endless never use questions scheduled for today or the next 14 days.
-- The first puzzle is on 2026-12-15 (`launchDate` in `src/config/site.ts`). The pool holds 177 of 300 planned questions, so the schedule covers about 60 days on the current mix.
+- The first puzzle is on 2026-12-15 (`launchDate` in `src/config/site.ts`). The pool holds 199 of 300 planned questions, so the schedule covers about 34 days on the current mix, and easy questions are what runs out first.
 - Ad slots are flags in `src/config/ads.ts` (all off). `showPlaceholders` shows dashed frames. Plans: `docs/ADS.md`, `docs/GROWTH.md`.
 
 ## Party, profile, scoring rules (v3)
