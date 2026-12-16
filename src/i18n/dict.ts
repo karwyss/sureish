@@ -51,6 +51,7 @@ const en = {
   tryEndless: "Play endless mode",
   tryPractice: "Practice round",
   ad: "Advertisement",
+  skip: "Skip to content",
   party: {
     title: "Sureish party: play with friends by invite code",
     description: "Start a private Sureish party, share the invite code and compare daily scores with friends. No account, no global ranking.",
@@ -285,6 +286,7 @@ const pl: Dict = {
   tryEndless: "Tryb bez końca",
   tryPractice: "Runda treningowa",
   ad: "Reklama",
+  skip: "Przejdź do treści",
   party: {
     title: "Sureish party: graj ze znajomymi z kodem zaproszenia",
     description: "Załóż prywatne party w Sureish, wyślij kod zaproszenia i porównuj dzienne wyniki ze znajomymi. Bez konta, bez globalnego rankingu.",
@@ -517,6 +519,7 @@ const de: Dict = {
   tryEndless: "Endlos-Modus",
   tryPractice: "Trainingsrunde",
   ad: "Werbung",
+  skip: "Zum Inhalt springen",
   party: {
     title: "Sureish Party: mit Freunden per Einladungscode spielen",
     description: "Starte eine private Sureish-Party, teile den Einladungscode und vergleiche die Tagesergebnisse mit Freunden. Ohne Konto, ohne globales Ranking.",

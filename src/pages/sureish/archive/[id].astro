@@ -29,7 +29,7 @@ import AdSlot from "../../../components/AdSlot.astro";
     ]),
   ]}
 >
-  <main>
+  <main id="main">
     <p class="meta"><a href="/sureish/archive/">Archive</a> / Puzzle {puzzle.number}, {longDate(puzzle.date)}</p>
     <h1>{q.text}</h1>
     <p class="meta">{difficultyLabel} question. The slider ran from {fmt(q.min)} to {fmt(q.max)} {q.unit}.</p>

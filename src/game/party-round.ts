@@ -91,7 +91,7 @@ export function playRound(root: HTMLElement, opts: RoundOptions, onDone: (result
       const tick = (): void => {
         const left = Math.max(0, end - Date.now());
         clock.textContent = P.secUnit(Math.ceil(left / 1000));
-        fill.style.width = `${(left / (opts.seconds * 1000)) * 100}%`;
+        fill.style.transform = `scaleX(${left / (opts.seconds * 1000)})`;
         if (left <= 0) lock();
       };
       tick();

@@ -46,7 +46,7 @@ const website = {
     {LANGS.filter((l) => alternates[l]).map((l) => <link rel="alternate" hreflang={l} href={new URL(alternates[l] as string, SITE.url).href} />)}
     {alternates.en && <link rel="alternate" hreflang="x-default" href={new URL(alternates.en, SITE.url).href} />}
     {noindex && <meta name="robots" content="noindex" />}
-    <meta name="theme-color" content="#f3eee2" />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
@@ -67,6 +67,7 @@ const website = {
     {jsonLd.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
   </head>
   <body>
+    <a class="skip" href="#main">{D.skip}</a>
     <header class="site-header">
       <div>
         <a class="wordmark" href={langPath(lang, "/")}>Sureish</a>

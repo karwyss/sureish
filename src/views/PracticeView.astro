@@ -24,7 +24,7 @@ const text = {
 const h1 = mode === "endless" ? D.practice.titleEndless : D.practice.titleTraining;
 ---
 <Base title={text.title} description={text.description} path={langPath(lang, path)} lang={lang} alternates={alternatesFor(path)}>
-  <main>
+  <main id="main">
     <h1>{h1}</h1>
     <div id="game" data-mode={mode}>
       <noscript><p>{D.play.noscript}</p></noscript>

@@ -8,7 +8,7 @@ const { lang } = Astro.props;
 const T = DICT[lang].how;
 ---
 <Base title={T.title} description={T.description} path={langPath(lang, "/how-to-play/")} lang={lang} alternates={alternatesFor("/how-to-play/")}>
-  <main>
+  <main id="main">
     <h1>{T.h1}</h1>
     {T.sections.map((s) => (
       <>

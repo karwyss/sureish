@@ -7,9 +7,10 @@ import { alternatesFor } from "../i18n/alt";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const T = DICT[lang].home;
+const R = DICT[lang].rules;
 ---
 <Base title={T.title} description={T.description} path={langPath(lang, "/")} lang={lang} alternates={alternatesFor("/")}>
-  <main>
+  <main id="main">
     <h1>Sureish</h1>
     <p class="lead">{T.lead}</p>
     <p>{T.lead2}</p>
@@ -18,6 +19,17 @@ const T = DICT[lang].home;
         <section class={i === 0 ? "mode main" : "mode"}>
           <h2>{m.name}</h2>
           <p>{m.text}</p>
+          {i === 0 && (
+            <div class="demo" aria-hidden="true">
+              <p class="q">{R.exampleTitle}</p>
+              <div class="slider">
+                <div class="line"></div><div class="ticks"></div>
+                <div class="band" style="left:44%;width:9%"></div>
+                <div class="handle" style="left:44%"></div><div class="handle" style="left:53%"></div>
+              </div>
+              <p class="score"><span>{R.examples[0][0]}</span><b>{R.examples[0][1]}</b></p>
+            </div>
+          )}
           <p><a class={i === 0 ? "btn" : "btn quiet"} href={langPath(lang, m.href)}>{m.cta}</a></p>
         </section>
       ))}

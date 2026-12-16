@@ -8,7 +8,7 @@ const { lang } = Astro.props;
 const P = DICT[lang].profile;
 ---
 <Base title={P.title} description={P.description} path={langPath(lang, "/sureish/profile/")} lang={lang} alternates={alternatesFor("/sureish/profile/")} noindex>
-  <main>
+  <main id="main">
     <h1>{P.h1}</h1>
     <div id="profile"></div>
   </main>

@@ -27,7 +27,7 @@ const { title, description, path, published, heading } = Astro.props;
     ]),
   ]}
 >
-  <main>
+  <main id="main">
     <p class="meta"><a href="/blog/">Blog</a> / {longDate(published)}</p>
     <h1>{heading}</h1>
     <slot />
