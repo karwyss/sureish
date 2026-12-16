@@ -110,7 +110,7 @@ Leagues and push have no protection against abuse beyond size limits. Add a Clou
 
 - Languages: English at the root, Polish under `/pl/`, German under `/de/`. Texts live in `src/i18n/dict.ts`, question translations in `data/i18n/pl.json` and `data/i18n/de.json` (every question needs an entry, the build fails otherwise). Archive detail pages, blog, about, privacy and contact stay English only.
 - Modes: daily puzzle `/sureish/`, practice `/sureish/training/` (10 questions), endless `/sureish/endless/`. Practice and endless never use questions scheduled for today or the next 14 days.
-- The first puzzle is on 2026-12-15 (`launchDate` in `src/config/site.ts`). The pool holds 199 of 300 planned questions, so the schedule covers about 34 days on the current mix, and easy questions are what runs out first.
+- The first puzzle is on 2026-12-15 (`launchDate` in `src/config/site.ts`). The pool holds 209 of 300 planned questions, so the schedule covers about 30 days on the current mix, and easy questions are what runs out first.
 - Ad slots are flags in `src/config/ads.ts` (all off). `showPlaceholders` shows dashed frames. Plans: `docs/ADS.md`, `docs/GROWTH.md`.
 
 ## Party, profile, scoring rules (v3)

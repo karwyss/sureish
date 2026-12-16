@@ -14,35 +14,10 @@
     "unit": "m",
     "context": "Wikipedia podaje, że London Eye ma 135 metrów wysokości."
   },
-  "london-eye-opened": {
-    "text": "W którym roku London Eye otwarto dla publiczności?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że London Eye otwarto dla płacących zwiedzających 9 marca 2000."
-  },
-  "space-needle-height": {
-    "text": "Jaką wysokość ma Space Needle w Seattle?",
-    "unit": "m",
-    "context": "Wikipedia podaje wysokość Space Needle jako 605 stóp, czyli 184 metry."
-  },
-  "atomium-height": {
-    "text": "Jaką wysokość ma Atomium w Brukseli?",
-    "unit": "m",
-    "context": "Wikipedia podaje, że Atomium ma 102 metry wysokości."
-  },
   "christ-redeemer-height": {
     "text": "Jaką wysokość ma pomnik Chrystusa Odkupiciela bez cokołu?",
     "unit": "m",
     "context": "Wikipedia podaje, że pomnik ma 30 metrów wysokości, nie licząc 8-metrowego cokołu."
-  },
-  "tower-bridge-opened": {
-    "text": "W którym roku otwarto Tower Bridge w Londynie?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Tower Bridge otwarto 30 czerwca 1894."
-  },
-  "sydney-harbour-bridge-opened": {
-    "text": "W którym roku otwarto Sydney Harbour Bridge?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Sydney Harbour Bridge otwarto 19 marca 1932."
   },
   "taj-mahal-height": {
     "text": "Jaką wysokość ma Tadź Mahal według infoboksu Wikipedii?",
@@ -104,11 +79,6 @@
     "unit": "m",
     "context": "Wikipedia podaje, że siatka tenisowa pośrodku ma 3 stopy, czyli 0.914 metra."
   },
-  "basketball-invented": {
-    "text": "W którym roku wynaleziono koszykówkę?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że koszykówkę wymyślił w 1891 James Naismith w Springfield w stanie Massachusetts."
-  },
   "a4-paper-height": {
     "text": "Jaką długość ma dłuższy bok kartki A4?",
     "unit": "mm",
@@ -128,31 +98,6 @@
     "text": "Ile waży moneta 2 euro?",
     "unit": "g",
     "context": "Wikipedia podaje, że moneta 2 euro waży 8.5 grama."
-  },
-  "cd-diameter": {
-    "text": "Jaką średnicę ma standardowa płyta CD, w milimetrach?",
-    "unit": "mm",
-    "context": "Wikipedia podaje, że standardowa płyta CD ma średnicę 120 mm."
-  },
-  "cd-audio-minutes": {
-    "text": "Ile minut dźwięku mieści standardowa płyta CD?",
-    "unit": "minuty",
-    "context": "Wikipedia podaje, że standardowa płyta CD mieści zwykle do 74 minut dźwięku."
-  },
-  "cd-released": {
-    "text": "W którym roku wydano pierwsze płyty kompaktowe?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że pierwsze płyty CD wydano w Japonii w październiku 1982."
-  },
-  "dvd-capacity": {
-    "text": "Ile danych mieści jednowarstwowa płyta DVD, w gigabajtach?",
-    "unit": "GB",
-    "context": "Wikipedia podaje, że standardowa jednowarstwowa płyta DVD mieści do 4.7 GB danych."
-  },
-  "dvd-released": {
-    "text": "W którym roku po raz pierwszy wydano płyty DVD?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że DVD po raz pierwszy wydano 1 listopada 1996 w Japonii."
   },
   "aa-battery-voltage": {
     "text": "Jakie jest napięcie nominalne alkalicznej baterii AA?",
@@ -184,40 +129,15 @@
     "unit": "rok",
     "context": "Wikipedia podaje, że Amazon założył w 1994 Jeff Bezos."
   },
-  "windows-95-released": {
-    "text": "W którym roku Windows 95 trafił do sprzedaży?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Windows 95 trafił do sprzedaży detalicznej 24 sierpnia 1995."
-  },
-  "pac-man-released": {
-    "text": "W którym roku Pac-Mana wydano w Japonii?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Pac-Mana wydano w Japonii 22 maja 1980."
-  },
   "ikea-founded": {
     "text": "W którym roku założono IKEA?",
     "unit": "rok",
     "context": "Wikipedia podaje, że IKEA została założona w 1943 przez Ingvara Kamprada."
   },
-  "coca-cola-invented": {
-    "text": "W którym roku wynaleziono Coca-Colę?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Pemberton opracował Coca-Colę w 1886."
-  },
   "harry-potter-published": {
     "text": "W którym roku w Wielkiej Brytanii wydano pierwszą książkę o Harrym Potterze?",
     "unit": "rok",
     "context": "Wikipedia podaje, że pierwszą książkę o Harrym Potterze wydano w Wielkiej Brytanii 26 czerwca 1997."
-  },
-  "super-mario-bros-released": {
-    "text": "W którym roku Super Mario Bros. po raz pierwszy wydano w Japonii?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że grę wydano w Japonii 13 września 1985."
-  },
-  "game-boy-released": {
-    "text": "W którym roku Game Boya wydano w Japonii?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Game Boya wydano w Japonii 21 kwietnia 1989."
   },
   "instagram-launched": {
     "text": "W którym roku uruchomiono Instagram na iPhone'a?",
@@ -259,16 +179,6 @@
     "unit": "°C",
     "context": "Wikipedia podaje, że najniższa zmierzona naturalna temperatura powietrza to -89.2 °C na stacji Wostok 21 lipca 1983."
   },
-  "elizabeth-tower-height": {
-    "text": "Jaką wysokość ma Elizabeth Tower, wieża Big Bena w Londynie?",
-    "unit": "m",
-    "context": "Wikipedia podaje wysokość Elizabeth Tower jako 96.3 metra."
-  },
-  "london-eye-capsules": {
-    "text": "Ile kapsuł pasażerskich ma London Eye?",
-    "unit": "kapsuły",
-    "context": "Wikipedia podaje, że koło London Eye ma 32 zamknięte, klimatyzowane kapsuły."
-  },
   "earth-sun-distance": {
     "text": "Jaka jest średnia odległość Ziemi od Słońca?",
     "unit": "mln km",
@@ -289,11 +199,6 @@
     "unit": "m",
     "context": "K2 ma według wykazów 8,611 m."
   },
-  "denali-height": {
-    "text": "Jak wysoko nad poziomem morza leży szczyt Denali?",
-    "unit": "m",
-    "context": "Denali, zwany też Mount McKinley, ma według wykazów 6,190 m."
-  },
   "kilimanjaro-height": {
     "text": "Jak wysoko nad poziomem morza leży szczyt Kilimandżaro?",
     "unit": "m",
@@ -304,30 +209,10 @@
     "unit": "m",
     "context": "Góra Fuji ma według wykazów 3,776 m."
   },
-  "matterhorn-height": {
-    "text": "Jak wysoko nad poziomem morza leży Matterhorn?",
-    "unit": "m",
-    "context": "Matterhorn ma według wykazów 4,478 m."
-  },
   "eiffel-year": {
     "text": "W którym roku ukończono wieżę Eiffla?",
     "unit": "rok",
     "context": "Operator wieży podaje 31 marca 1889 jako datę ukończenia."
-  },
-  "golden-gate-opened": {
-    "text": "W którym roku otwarto most Golden Gate?",
-    "unit": "rok",
-    "context": "Most otwarto 27 maja 1937."
-  },
-  "panama-canal-opened": {
-    "text": "W którym roku otwarto Kanał Panamski?",
-    "unit": "rok",
-    "context": "Kanał oficjalnie otwarto 15 sierpnia 1914."
-  },
-  "suez-canal-opened": {
-    "text": "W którym roku otwarto Kanał Sueski?",
-    "unit": "rok",
-    "context": "Kanał oficjalnie otwarto 17 listopada 1869."
   },
   "statue-of-liberty-height": {
     "text": "Jaką wysokość ma Statua Wolności od ziemi do czubka pochodni?",
@@ -358,36 +243,6 @@
     "text": "W którym roku wydano pierwszego iPhone'a?",
     "unit": "rok",
     "context": "Pierwszy iPhone trafił do sprzedaży w Stanach Zjednoczonych 29 czerwca 2007."
-  },
-  "wright-flyer": {
-    "text": "W którym roku Wright Flyer odbył pierwszy lot z napędem?",
-    "unit": "rok",
-    "context": "Lot odbył się 17 grudnia 1903."
-  },
-  "empire-state-opened": {
-    "text": "W którym roku otwarto Empire State Building?",
-    "unit": "rok",
-    "context": "Budynek otwarto 1 maja 1931."
-  },
-  "sydney-opera-house-opened": {
-    "text": "W którym roku otwarto Operę w Sydney?",
-    "unit": "rok",
-    "context": "Oficjalnie otworzyła ją królowa Elżbieta II 20 października 1973."
-  },
-  "brooklyn-bridge-opened": {
-    "text": "W którym roku otwarto Most Brookliński?",
-    "unit": "rok",
-    "context": "Most otwarto 24 maja 1883."
-  },
-  "telephone-patent": {
-    "text": "W którym roku Alexander Graham Bell dostał patent na telefon?",
-    "unit": "rok",
-    "context": "Patent USA nr 174,465 przyznano 7 marca 1876."
-  },
-  "great-fire-london": {
-    "text": "W którym roku wybuchł wielki pożar Londynu?",
-    "unit": "rok",
-    "context": "Pożar trwał od 2 do 5 września 1666 według kalendarza juliańskiego."
   },
   "marathon-distance": {
     "text": "Jaką długość ma standardowy maraton?",
@@ -449,95 +304,15 @@
     "unit": "m",
     "context": "Wikipedia podaje wysokość dachu 828 m, razem z iglicą o wysokości 242.6 m."
   },
-  "cn-tower-height": {
-    "text": "Jaką wysokość ma CN Tower w Toronto?",
-    "unit": "m",
-    "context": "Wikipedia opisuje CN Tower jako wieżę komunikacyjną i widokową o wysokości 553.3 metra."
-  },
-  "millau-viaduct-length": {
-    "text": "Jaką długość ma wiadukt Millau, mierząc wzdłuż mostu?",
-    "unit": "m",
-    "context": "Wikipedia podaje całkowitą długość wiaduktu Millau jako 2,460 m."
-  },
-  "channel-tunnel-length": {
-    "text": "Jaką całkowitą długość ma tunel pod kanałem La Manche, w kilometrach?",
-    "unit": "km",
-    "context": "Wikipedia podaje całkowitą długość tunelu pod kanałem La Manche jako 50.46 km."
-  },
-  "washington-monument-height": {
-    "text": "Jaką wysokość ma Pomnik Waszyngtona?",
-    "unit": "m",
-    "context": "Wikipedia podaje, że Pomnik Waszyngtona ma 555 stóp (169 m) wysokości."
-  },
-  "cn-tower-opened": {
-    "text": "W którym roku otwarto CN Tower?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że CN Tower ukończono w 1976, a otwarto 26 czerwca tego roku."
-  },
-  "elbrus-height": {
-    "text": "Jak wysoko nad poziomem morza leży wyższy szczyt Elbrusa?",
-    "unit": "m",
-    "context": "Wikipedia podaje wysokość wyższego, zachodniego szczytu Elbrusa jako 5,642 m."
-  },
-  "zugspitze-height": {
-    "text": "Jak wysoko leży Zugspitze, najwyższy szczyt Niemiec?",
-    "unit": "m",
-    "context": "Wikipedia podaje wysokość Zugspitze jako 2,962 metry nad poziomem morza."
-  },
-  "victoria-falls-height": {
-    "text": "Jaką wysokość mają wodospady Wiktorii?",
-    "unit": "m",
-    "context": "Wikipedia podaje wysokość wodospadów Wiktorii jako 108 metrów."
-  },
   "rubiks-cube-permutations": {
     "text": "Ile osiągalnych układów ma standardowa kostka Rubika 3×3×3?",
     "unit": "układy",
     "context": "Wikipedia podaje liczbę układów standardowej kostki jako 43,252,003,274,489,856,000."
   },
-  "voyager-1-launch": {
-    "text": "W którym roku wystrzelono Voyagera 1?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Voyagera 1 wystrzelono 5 września 1977."
-  },
-  "sputnik-1-launch": {
-    "text": "W którym roku wystrzelono Sputnika 1?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Sputnika 1 wystrzelono 4 października 1957 o 19:28:34 UTC."
-  },
-  "vostok-1-launch": {
-    "text": "W którym roku Wostok 1 zabrał w kosmos pierwszego człowieka?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Wostok 1 wystartował 12 kwietnia 1961 z kosmodromu Bajkonur."
-  },
-  "hubble-launch": {
-    "text": "W którym roku wystrzelono Kosmiczny Teleskop Hubble'a?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Hubble'a wystrzelono 24 kwietnia 1990 na promie Discovery."
-  },
-  "rushmore-finished": {
-    "text": "W którym roku uznano rzeźbienie Mount Rushmore za zakończone?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że prace na Mount Rushmore zakończono 31 października 1941, bo skończyły się pieniądze."
-  },
-  "shinkansen-opened": {
-    "text": "W którym roku otwarto pierwszą linię Shinkansen?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Tōkaidō Shinkansen ruszył 1 października 1964."
-  },
   "everest-first-ascent": {
     "text": "W którym roku miało miejsce pierwsze potwierdzone wejście na Mount Everest?",
     "unit": "rok",
     "context": "Wikipedia datuje pierwsze potwierdzone wejście na Everest na wyprawę z 1953."
-  },
-  "origin-of-species-published": {
-    "text": "W którym roku wydano pierwsze wydanie „O powstawaniu gatunków”?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że pierwsze wydanie „O powstawaniu gatunków” ukazało się 24 listopada 1859."
-  },
-  "colosseum-wall-height": {
-    "text": "Jaką wysokość ma zewnętrzny mur Koloseum w Rzymie?",
-    "unit": "m",
-    "context": "Wikipedia podaje, że zewnętrzny mur Koloseum ma 48 metrów wysokości."
   },
   "human-bones": {
     "text": "Ile kości ma dorosły człowiek?",
@@ -634,11 +409,6 @@
     "unit": "rok",
     "context": "Wikipedia podaje, że Spotify wystartował w październiku 2008 roku."
   },
-  "tetris-created": {
-    "text": "W którym roku powstał Tetris?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Aleksiej Pażytnow stworzył Tetrisa w czerwcu 1984 roku."
-  },
   "euro-cash-introduced": {
     "text": "W którym roku banknoty i monety euro weszły do obiegu?",
     "unit": "rok",
@@ -698,16 +468,6 @@
     "text": "W którym roku Ernő Rubik wynalazł kostkę Rubika?",
     "unit": "rok",
     "context": "Wikipedia podaje, że Ernő Rubik wynalazł swoją kostkę w 1974 roku."
-  },
-  "minecraft-2011": {
-    "text": "W którym roku wyszła pełna wersja Minecrafta?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Minecraft ukazał się w pełnej wersji w listopadzie 2011 roku."
-  },
-  "nintendo-switch-2017": {
-    "text": "W którym roku wyszła konsola Nintendo Switch?",
-    "unit": "rok",
-    "context": "Wikipedia podaje, że Nintendo Switch trafiło do sprzedaży w marcu 2017 roku."
   },
   "notre-dame-fire-2019": {
     "text": "W którym roku wielki pożar zniszczył katedrę Notre-Dame w Paryżu?",
@@ -864,11 +624,6 @@
     "unit": "°F",
     "context": "Wikipedia podaje, że woda wrze w 212 stopniach Fahrenheita przy normalnym ciśnieniu."
   },
-  "fifa-2022-teams": {
-    "text": "Ile drużyn zagrało w piłkarskich mistrzostwach świata 2022 w Katarze?",
-    "unit": "drużyn",
-    "context": "Wikipedia podaje, że w mistrzostwach świata 2022 wzięło udział 32 drużyny."
-  },
   "penalty-spot-distance": {
     "text": "W jakiej odległości od linii bramkowej znajduje się punkt karny w piłce nożnej?",
     "unit": "m",
@@ -993,5 +748,300 @@
     "text": "Jaką wysokość ma Hyperion, najwyższe znane żywe drzewo?",
     "unit": "m",
     "context": "Wikipedia podaje, że sekwoja Hyperion ma około 115,9 metra wysokości."
+  },
+  "chatgpt-2022": {
+    "text": "W którym roku udostępniono publicznie ChatGPT?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że ChatGPT udostępniono 30 listopada 2022 roku."
+  },
+  "starbucks-1971": {
+    "text": "W którym roku otwarto pierwszy Starbucks w Seattle?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że pierwszy Starbucks otwarto w Seattle w 1971 roku."
+  },
+  "lewandowski-born-1988": {
+    "text": "W którym roku urodził się piłkarz Robert Lewandowski?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Robert Lewandowski urodził się w 1988 roku w Warszawie."
+  },
+  "messi-born-1987": {
+    "text": "W którym roku urodził się piłkarz Lionel Messi?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Lionel Messi urodził się w 1987 roku w Rosario."
+  },
+  "beatles-formed-1960": {
+    "text": "W którym roku w Liverpoolu powstał zespół The Beatles?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że The Beatles powstali w Liverpoolu w 1960 roku."
+  },
+  "disneyland-opened-1955": {
+    "text": "W którym roku otwarto pierwsze Disneyland w Kalifornii?",
+    "unit": "rok",
+    "context": "Wikipedia podaje, że Disneyland otwarto w lipcu 1955 roku."
+  },
+  "first-iphone-screen": {
+    "text": "Jak duży był ekran pierwszego iPhone'a, mierzony po przekątnej w calach?",
+    "unit": "cali",
+    "context": "Wikipedia podaje, że pierwszy iPhone miał wyświetlacz o przekątnej 3,5 cala."
+  },
+  "bohemian-rhapsody-length": {
+    "text": "Jak długi jest utwór „Bohemian Rhapsody” zespołu Queen, w minutach?",
+    "unit": "minut",
+    "context": "Wikipedia podaje, że „Bohemian Rhapsody” trwa 5 minut i 55 sekund."
+  },
+  "jordan-nba-titles": {
+    "text": "Ile mistrzostw NBA zdobył Michael Jordan?",
+    "unit": "tytułów",
+    "context": "Wikipedia podaje, że Michael Jordan zdobył sześć mistrzostw NBA."
+  },
+  "hamilton-f1-titles": {
+    "text": "Ile mistrzostw świata Formuły 1 zdobył Lewis Hamilton?",
+    "unit": "tytułów",
+    "context": "Wikipedia podaje, że Lewis Hamilton zdobył siedem mistrzostw świata Formuły 1."
+  },
+  "brazil-world-cups": {
+    "text": "Ile razy Brazylia wygrała piłkarskie mistrzostwa świata mężczyzn?",
+    "unit": "tytułów",
+    "context": "Wikipedia podaje, że Brazylia pięć razy wygrała mistrzostwa świata mężczyzn."
+  },
+  "messi-ballon-dor": {
+    "text": "Ile Złotych Piłek zdobył Lionel Messi?",
+    "unit": "nagród",
+    "context": "Wikipedia podaje, że Lionel Messi zdobył Złotą Piłkę osiem razy."
+  },
+  "phelps-olympic-medals": {
+    "text": "Ile medali olimpijskich zdobył łącznie pływak Michael Phelps?",
+    "unit": "medali",
+    "context": "Wikipedia podaje, że Michael Phelps zdobył 28 medali olimpijskich, w tym 23 złote."
+  },
+  "lewandowski-goals-record": {
+    "text": "Ile goli w Bundeslidze strzelił Lewandowski w sezonie 2020/21, czyli rekord ligi?",
+    "unit": "goli",
+    "context": "Wikipedia podaje, że Robert Lewandowski strzelił 41 goli w jednym sezonie Bundesligi, co jest rekordem."
+  },
+  "lewandowski-five-goals": {
+    "text": "W ilu minutach Lewandowski strzelił pięć goli Wolfsburgowi po wejściu z ławki?",
+    "unit": "minut",
+    "context": "Wikipedia podaje, że Robert Lewandowski strzelił pięć goli w dziewięć minut Wolfsburgowi."
+  },
+  "messi-height": {
+    "text": "Jakiego wzrostu jest piłkarz Lionel Messi, w centymetrach?",
+    "unit": "cm",
+    "context": "Wikipedia podaje, że Lionel Messi ma 170 centymetrów wzrostu."
+  },
+  "ronaldo-height": {
+    "text": "Jakiego wzrostu jest piłkarz Cristiano Ronaldo, w centymetrach?",
+    "unit": "cm",
+    "context": "Wikipedia podaje, że Cristiano Ronaldo ma 187 centymetrów wzrostu."
+  },
+  "lewandowski-height": {
+    "text": "Jakiego wzrostu jest piłkarz Robert Lewandowski, w centymetrach?",
+    "unit": "cm",
+    "context": "Wikipedia podaje, że Robert Lewandowski ma 185 centymetrów wzrostu."
+  },
+  "ekstraklasa-clubs": {
+    "text": "Ile klubów gra w Ekstraklasie, najwyższej lidze piłkarskiej w Polsce?",
+    "unit": "klubów",
+    "context": "Wikipedia podaje, że w Ekstraklasie gra 18 klubów."
+  },
+  "poland-literature-nobels": {
+    "text": "Ile Nagród Nobla w dziedzinie literatury zdobyli polscy pisarze?",
+    "unit": "nagród",
+    "context": "Wikipedia wymienia pięciu polskich laureatów literackiej Nagrody Nobla."
+  },
+  "route-66-length": {
+    "text": "Jak długa była słynna droga Route 66 w Stanach Zjednoczonych, w kilometrach?",
+    "unit": "km",
+    "context": "Wikipedia podaje, że Route 66 miała około 3940 kilometrów długości."
+  },
+  "berlin-wall-length": {
+    "text": "Jak długi był mur berliński wokół Berlina Zachodniego, w kilometrach?",
+    "unit": "km",
+    "context": "Wikipedia podaje, że mur berliński wokół Berlina Zachodniego miał około 155 kilometrów długości."
+  },
+  "drinks-can-volume": {
+    "text": "Ile mililitrów mieści standardowa puszka napoju w Europie?",
+    "unit": "ml",
+    "context": "Wikipedia podaje, że standardowa puszka napoju w Europie ma pojemność 330 mililitrów."
+  },
+  "energy-drink-caffeine": {
+    "text": "Ile miligramów kofeiny jest w puszce Red Bulla o pojemności 250 ml?",
+    "unit": "mg",
+    "context": "Producent podaje, że puszka Red Bulla o pojemności 250 ml zawiera 80 miligramów kofeiny."
+  },
+  "caffeine-daily-limit": {
+    "text": "Jaką dzienną ilość kofeiny Europejski Urząd ds. Bezpieczeństwa Żywności uznaje za bezpieczną dla dorosłych, w miligramach?",
+    "unit": "mg",
+    "context": "Europejski Urząd ds. Bezpieczeństwa Żywności podaje, że do 400 miligramów kofeiny dziennie jest bezpieczne dla zdrowych dorosłych."
+  },
+  "coke-can-sugar": {
+    "text": "Ile gramów cukru jest w puszce Coca-Coli o pojemności 330 ml?",
+    "unit": "g",
+    "context": "Producent podaje około 10,6 grama cukru na 100 ml, czyli około 35 gramów w puszce 330 ml."
+  },
+  "nutella-calories": {
+    "text": "Ile kilokalorii jest w 100 gramach Nutelli?",
+    "unit": "kcal",
+    "context": "Producent podaje 539 kilokalorii w 100 gramach Nutelli."
+  },
+  "who-salt-limit": {
+    "text": "Jaką dzienną ilość soli zaleca dorosłym Światowa Organizacja Zdrowia, w gramach?",
+    "unit": "g",
+    "context": "Światowa Organizacja Zdrowia zaleca dorosłym spożywanie mniej niż 5 gramów soli dziennie."
+  },
+  "who-exercise-minutes": {
+    "text": "Ile minut umiarkowanej aktywności tygodniowo zaleca dorosłym Światowa Organizacja Zdrowia?",
+    "unit": "minut",
+    "context": "Światowa Organizacja Zdrowia zaleca dorosłym co najmniej 150 minut umiarkowanej aktywności fizycznej tygodniowo."
+  },
+  "sleep-hours-adults": {
+    "text": "Jaką minimalną ilość snu na noc zalecają dorosłym eksperci, w godzinach?",
+    "unit": "godzin",
+    "context": "Eksperci od snu zalecają dorosłym co najmniej 7 godzin snu na dobę."
+  },
+  "blood-donation-volume": {
+    "text": "Ile mililitrów krwi pobiera się podczas standardowego oddania krwi w Polsce?",
+    "unit": "ml",
+    "context": "Polskie centra krwiodawstwa pobierają około 450 mililitrów krwi podczas standardowego oddania."
+  },
+  "poland-vat-rate": {
+    "text": "Jaka jest podstawowa stawka VAT w Polsce, w procentach?",
+    "unit": "%",
+    "context": "Wikipedia podaje, że podstawowa stawka VAT w Polsce wynosi 23 procent."
+  },
+  "poland-speed-town": {
+    "text": "Jakie jest ogólne ograniczenie prędkości w obszarze zabudowanym w Polsce, w kilometrach na godzinę?",
+    "unit": "km/h",
+    "context": "Wikipedia podaje, że ogólne ograniczenie prędkości w obszarze zabudowanym w Polsce wynosi 50 kilometrów na godzinę."
+  },
+  "poland-speed-motorway": {
+    "text": "Jakie jest ograniczenie prędkości na autostradach w Polsce, w kilometrach na godzinę?",
+    "unit": "km/h",
+    "context": "Wikipedia podaje, że ograniczenie prędkości na autostradach w Polsce wynosi 140 kilometrów na godzinę."
+  },
+  "poland-speed-expressway": {
+    "text": "Jakie jest ograniczenie prędkości na drogach ekspresowych dwujezdniowych w Polsce, w kilometrach na godzinę?",
+    "unit": "km/h",
+    "context": "Wikipedia podaje, że ograniczenie prędkości na drogach ekspresowych dwujezdniowych w Polsce wynosi 120 kilometrów na godzinę."
+  },
+  "poland-speed-outside-town": {
+    "text": "Jakie jest ograniczenie prędkości poza obszarem zabudowanym na zwykłej drodze w Polsce, w kilometrach na godzinę?",
+    "unit": "km/h",
+    "context": "Wikipedia podaje, że ograniczenie prędkości poza obszarem zabudowanym na zwykłych drogach w Polsce wynosi 90 kilometrów na godzinę."
+  },
+  "poland-drink-drive-limit": {
+    "text": "Jaki jest dopuszczalny poziom alkoholu we krwi kierowców w Polsce, w promilach?",
+    "unit": "‰",
+    "context": "Wikipedia podaje, że dopuszczalny poziom alkoholu we krwi kierowców w Polsce to 0,2 promila."
+  },
+  "mains-voltage-poland": {
+    "text": "Jakie napięcie ma zwykłe gniazdko w Polsce, w woltach?",
+    "unit": "V",
+    "context": "Wikipedia podaje, że napięcie sieciowe w Polsce wynosi 230 woltów."
+  },
+  "mains-frequency-poland": {
+    "text": "Jaką częstotliwość ma prąd w gniazdku w Polsce, w hercach?",
+    "unit": "Hz",
+    "context": "Wikipedia podaje, że częstotliwość sieci w Polsce wynosi 50 herców."
+  },
+  "walking-speed": {
+    "text": "Jaka jest średnia prędkość marszu dorosłego człowieka, w kilometrach na godzinę?",
+    "unit": "km/h",
+    "context": "Wikipedia podaje, że średnia prędkość chodzenia człowieka wynosi około 5 kilometrów na godzinę."
+  },
+  "bolt-top-speed": {
+    "text": "Jaką największą prędkość osiągnął Usain Bolt podczas rekordu świata na 100 metrów, w kilometrach na godzinę?",
+    "unit": "km/h",
+    "context": "Wikipedia podaje, że Usain Bolt osiągnął maksymalną prędkość około 44,7 kilometra na godzinę."
+  },
+  "wifi-frequency": {
+    "text": "Na jakiej częstotliwości działa starsze, najpopularniejsze pasmo Wi-Fi, w gigahercach?",
+    "unit": "GHz",
+    "context": "Wikipedia podaje, że starsze pasmo Wi-Fi działa na częstotliwości 2,4 gigaherca."
+  },
+  "full-hd-width": {
+    "text": "Ile pikseli szerokości ma ekran Full HD?",
+    "unit": "pikseli",
+    "context": "Wikipedia podaje, że ekran Full HD ma 1920 pikseli szerokości i 1080 pikseli wysokości."
+  },
+  "uhd-4k-width": {
+    "text": "Ile pikseli szerokości ma telewizor 4K Ultra HD?",
+    "unit": "pikseli",
+    "context": "Wikipedia podaje, że telewizor 4K Ultra HD ma 3840 pikseli szerokości i 2160 pikseli wysokości."
+  },
+  "cinema-frame-rate": {
+    "text": "Ile klatek na sekundę ma zwykle film kinowy?",
+    "unit": "klatek na sekundę",
+    "context": "Wikipedia podaje, że filmy kinowe tradycyjnie wyświetla się z szybkością 24 klatek na sekundę."
+  },
+  "a3-paper-height": {
+    "text": "Jak długi jest dłuższy bok kartki A3, w milimetrach?",
+    "unit": "mm",
+    "context": "Wikipedia podaje, że kartka A3 ma 420 milimetrów długości i 297 milimetrów szerokości."
+  },
+  "city-bus-length": {
+    "text": "Jak długi jest standardowy autobus miejski, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że standardowy sztywny autobus miejski ma około 12 metrów długości."
+  },
+  "nba-quarter-length": {
+    "text": "Ile minut trwa kwarta w meczu NBA?",
+    "unit": "minut",
+    "context": "Wikipedia podaje, że mecz NBA składa się z czterech kwart po 12 minut."
+  },
+  "tennis-court-width": {
+    "text": "Jak szeroki jest kort tenisowy do gry pojedynczej, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że kort tenisowy do gry pojedynczej ma 8,23 metra szerokości."
+  },
+  "football-pitch-length": {
+    "text": "Jak długie jest boisko piłkarskie zalecane do dużych meczów międzynarodowych, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że boisko zalecane do dużych meczów międzynarodowych ma 105 metrów długości i 68 metrów szerokości."
+  },
+  "handball-court-length": {
+    "text": "Jak długie jest boisko do piłki ręcznej, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że boisko do piłki ręcznej ma 40 metrów długości i 20 metrów szerokości."
+  },
+  "hel-peninsula-length": {
+    "text": "Jak długi jest Półwysep Helski na polskim wybrzeżu, w kilometrach?",
+    "unit": "km",
+    "context": "Wikipedia podaje, że Półwysep Helski ma około 35 kilometrów długości."
+  },
+  "rysy-height": {
+    "text": "Jaką wysokość ma polski wierzchołek Rysów, najwyższego szczytu Polski, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że polski wierzchołek Rysów ma 2499 metrów wysokości."
+  },
+  "giewont-height": {
+    "text": "Jaką wysokość ma Giewont, góra z krzyżem nad Zakopanem, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Giewont ma 1894 metry wysokości."
+  },
+  "morskie-oko-depth": {
+    "text": "Jak głębokie jest jezioro Morskie Oko w Tatrach, w metrach?",
+    "unit": "m",
+    "context": "Wikipedia podaje, że Morskie Oko ma 50,8 metra głębokości."
+  },
+  "pendolino-speed": {
+    "text": "Z jaką prędkością jeżdżą pociągi Pendolino w Polsce w regularnym ruchu, w kilometrach na godzinę?",
+    "unit": "km/h",
+    "context": "Wikipedia podaje, że pociągi Pendolino w Polsce jeżdżą w regularnym ruchu z prędkością do 200 kilometrów na godzinę."
+  },
+  "poland-primary-school-years": {
+    "text": "Ile lat trwa szkoła podstawowa w Polsce?",
+    "unit": "lat",
+    "context": "Wikipedia podaje, że szkoła podstawowa w Polsce trwa osiem lat."
+  },
+  "poland-sejm-seats": {
+    "text": "Ilu posłów liczy Sejm, niższa izba polskiego parlamentu?",
+    "unit": "posłów",
+    "context": "Wikipedia podaje, że Sejm liczy 460 posłów."
+  },
+  "poland-senate-seats": {
+    "text": "Ilu senatorów liczy polski Senat?",
+    "unit": "senatorów",
+    "context": "Wikipedia podaje, że Senat Rzeczypospolitej Polskiej liczy 100 senatorów."
   }
 }
