@@ -55,12 +55,29 @@ function superscript(n: number): string {
   return (n < 0 ? "⁻" : "") + digits;
 }
 
+const START_WIDTH = 0.08;
+/** Clear space kept between the start band and the answer: the near-miss margin plus a little more. */
+const START_GAP = 0.03;
+
+/**
+ * Where the two handles start, as slider positions. Random, but never holding the answer,
+ * so locking in without moving never scores a hit.
+ */
+export function startBand(truth: number, random: () => number = Math.random): [number, number] {
+  for (let i = 0; i < 50; i++) {
+    const l = random() * (1 - START_WIDTH);
+    if (truth < l - START_GAP || truth > l + START_WIDTH + START_GAP) return [l, l + START_WIDTH];
+  }
+  return truth > 0.5 ? [0, START_WIDTH] : [1 - START_WIDTH, 1];
+}
+
 export function formatValue(v: number): string {
   if (v !== 0 && (Math.abs(v) >= 1e12 || Math.abs(v) < 1e-3)) {
     const [mantissa, exponent] = v.toExponential(2).split("e");
     return `${Number(mantissa)} × 10${superscript(Number(exponent))}`;
   }
-  return v.toLocaleString("en-US", { maximumSignificantDigits: 3 });
+  // Thousands get a narrow space, not a comma: in Polish and German "1,550" reads as one and a half.
+  return v.toLocaleString("en-US", { maximumSignificantDigits: 3 }).replace(/,/g, "\u202f");
 }
 
 export function orderOfMagnitude(v: number): [number, number] {

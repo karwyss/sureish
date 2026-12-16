@@ -80,7 +80,7 @@ function run(pool: Question[], date: string): void {
     const fmt = formatterFor(q);
     const readout = el("p", { class: "readout", "aria-live": "polite" });
     const sliderRoot = el("div");
-    const slider = new DualSlider(sliderRoot, rangeOf(q), q.unit, update, [L.lowerBound, L.upperBound]);
+    const slider = new DualSlider(sliderRoot, rangeOf(q), q.unit, update, [L.lowerBound, L.upperBound], valueToPosition(q, q.value));
     function update(): void {
       readout.replaceChildren(
         `${L.sure80} `,

@@ -1,10 +1,10 @@
-import { formatValue, positionToValue, type Range } from "./slider-math";
+import { formatValue, positionToValue, startBand, type Range } from "./slider-math";
 
 const MIN_GAP = 0.01;
 
 export class DualSlider {
-  lower = 0.35;
-  upper = 0.65;
+  lower: number;
+  upper: number;
   private band: HTMLElement;
   private handles: HTMLElement[];
 
@@ -13,8 +13,10 @@ export class DualSlider {
     private range: Range,
     private unit: string,
     private onChange: () => void,
-    labels: [string, string] = ["Lower bound", "Upper bound"],
+    labels: [string, string],
+    truth: number,
   ) {
+    [this.lower, this.upper] = startBand(truth);
     root.className = "slider";
     root.innerHTML = '<div class="line"></div><div class="ticks"></div><div class="band"></div>';
     this.band = root.querySelector(".band") as HTMLElement;

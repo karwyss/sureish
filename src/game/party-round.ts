@@ -1,6 +1,6 @@
 import { DICT, currentLang, type Dict } from "../i18n/dict";
 import { DualSlider } from "./slider";
-import { formatterFor, orderOfMagnitude, rangeOf } from "./slider-math";
+import { formatterFor, orderOfMagnitude, rangeOf, valueToPosition } from "./slider-math";
 import { hitFor, isTooWide, questionPoints } from "./scoring";
 import type { Question } from "./types";
 import { el, iconEl, miniLine } from "./ui";
@@ -42,7 +42,7 @@ export function playRound(root: HTMLElement, opts: RoundOptions, onDone: (result
 
     const readout = el("p", { class: "readout", "aria-live": "polite" });
     const sliderRoot = el("div");
-    const slider = new DualSlider(sliderRoot, rangeOf(q), q.unit, update, [L.lowerBound, L.upperBound]);
+    const slider = new DualSlider(sliderRoot, rangeOf(q), q.unit, update, [L.lowerBound, L.upperBound], valueToPosition(q, q.value));
     const hintBox = el("div", { class: "hint-box" });
     const clock = el("span", { class: "clock" });
     const bar = el("div", { class: "clock-bar", "aria-hidden": "true" }, el("div", { class: "clock-fill" }));

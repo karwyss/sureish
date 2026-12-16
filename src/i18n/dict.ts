@@ -612,9 +612,9 @@ const de: Dict = {
     exampleTitle: "Beispiel: Wie hoch ist der Eiffelturm? (330 m)",
     examples: [
       ["300 bis 350 m", "98 Punkte", "schmal und richtig"],
-      ["100 bis 1.000 m", "67 Punkte", "richtig, aber breit"],
+      ["100 bis 1000 m", "67 Punkte", "richtig, aber breit"],
       ["100 bis 200 m", "17 Punkte", "daneben, die Strafe trifft"],
-      ["10 bis 10.000 m", "0 Punkte", "deckt alles ab"],
+      ["10 bis 10 000 m", "0 Punkte", "deckt alles ab"],
     ],
     note: "Einmal am Tag kannst du einen Hinweis nutzen. Er zeigt die Größenordnung und kostet 20% der Punkte dieser Frage.",
     start: "Verstanden, ich spiele",

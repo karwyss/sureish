@@ -92,7 +92,7 @@ function renderQuestion(date: string, number: number, todays: Question[], day: D
   const readout = el("p", { class: "readout", "aria-live": "polite" });
   const sliderRoot = el("div");
   const hintBox = el("div", { class: "hint-box" });
-  const slider = new DualSlider(sliderRoot, range, q.unit, update, [L.lowerBound, L.upperBound]);
+  const slider = new DualSlider(sliderRoot, range, q.unit, update, [L.lowerBound, L.upperBound], valueToPosition(q, q.value));
 
   function update(): void {
     readout.replaceChildren(

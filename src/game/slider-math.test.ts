@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatterFor, formatValue, orderOfMagnitude, positionToValue, valueToPosition } from "./slider-math";
+import { formatterFor, formatValue, orderOfMagnitude, positionToValue, startBand, valueToPosition } from "./slider-math";
 
 const lin = { min: 0, max: 100, scale: "linear" as const };
 const log = { min: 1, max: 10000, scale: "log" as const };
@@ -29,7 +29,7 @@ describe("slider math", () => {
     expect(formatValue(0.0002)).toBe("2 × 10⁻⁴");
   });
   it("formats with separators", () => {
-    expect(formatValue(1234000)).toBe("1,230,000");
+    expect(formatValue(1234000)).toBe("1\u202f230\u202f000");
   });
 });
 
@@ -42,6 +42,19 @@ describe("whole-number questions", () => {
   });
   it("prints years without a thousands separator", () => {
     expect(formatterFor(year)(1999)).toBe("1999");
-    expect(formatterFor({ min: 0, max: 1e6, scale: "linear", value: 1234 })(12345)).toBe("12,300");
+    expect(formatterFor({ min: 0, max: 1e6, scale: "linear", value: 1234 })(12345)).toBe("12\u202f300");
+  });
+});
+
+describe("startBand", () => {
+  it("never starts on the answer, wherever the answer sits", () => {
+    for (let t = 0; t <= 1; t += 0.01) {
+      for (let k = 0; k < 50; k++) {
+        const [l, u] = startBand(t);
+        expect(t < l - 0.02 || t > u + 0.02).toBe(true);
+        expect(l).toBeGreaterThanOrEqual(0);
+        expect(u).toBeLessThanOrEqual(1);
+      }
+    }
   });
 });
