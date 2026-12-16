@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Sureish",
-  url: "https://PLACEHOLDER-DOMAIN.example",
+  url: "https://sureish.pages.dev",
   launchDate: "2026-12-15",
   ga4Id: "G-PLACEHOLDER",
   adsensePublisherId: "ca-pub-4064529778403003",

@@ -51,7 +51,7 @@ function render(box: HTMLElement): void {
     el("div", { class: "actions" }, save, status),
     el("h2", {}, P.statsTitle),
     el("div", { class: "stats" },
-      stat(P.streak, `${store.streak.count} ${P.days}`),
+      stat(P.streak, P.days(store.streak.count)),
       stat(P.played, String(days)),
       stat(P.best, best ? `${best.points}` : P.none),
       stat(P.rate, cal.n ? `${cal.hits}/${cal.n}` : P.none),

@@ -40,9 +40,9 @@ describe("schedule", () => {
     ...Array.from({ length: 40 }, (_, i) => q(`m${i}`, "medium")),
     ...Array.from({ length: 20 }, (_, i) => q(`h${i}`, "hard")),
   ];
-  it("gives 3 easy and 2 medium on weekdays, and one hard question on Sunday", () => {
-    expect(mixFor("2027-01-04")).toEqual({ easy: 3, medium: 2, hard: 0 });
-    expect(mixFor("2027-01-03")).toEqual({ easy: 2, medium: 2, hard: 1 });
+  it("gives 4 easy and 1 medium on weekdays, and one hard question on Sunday", () => {
+    expect(mixFor("2027-01-04")).toEqual({ easy: 4, medium: 1, hard: 0 });
+    expect(mixFor("2027-01-03")).toEqual({ easy: 3, medium: 1, hard: 1 });
   });
   it("makes 5 unique questions a day", () => {
     const s = buildSchedule(pool, "2027-01-01", 14);

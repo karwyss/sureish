@@ -5,11 +5,11 @@ import { localDateString, puzzleNumber } from "./daily";
 import { practicePool, weightedOrder } from "./pool";
 import { DualSlider } from "./slider";
 import { formatterFor, rangeOf, valueToPosition } from "./slider-math";
-import { hitFor, isTooWide, questionPoints } from "./scoring";
+import { hitFor, questionPoints } from "./scoring";
 import type { AnswerRecord } from "./stats";
 import { loadStore, saveStore } from "./storage";
 import type { Question } from "./types";
-import { adSlot, el, iconEl, miniLine } from "./ui";
+import { adSlot, answerRows, el, iconEl } from "./ui";
 
 type Mode = "training" | "endless";
 
@@ -110,7 +110,6 @@ function run(pool: Question[], date: string): void {
   function reveal(index: number, q: Question, guess: { lower: number; upper: number }): void {
     document.body.dataset.screen = "results";
     const hit = hitFor(q, guess);
-    const fmt = formatterFor(q);
     const points = questionPoints(q, guess);
     const record: AnswerRecord = {
       date,
@@ -142,10 +141,7 @@ function run(pool: Question[], date: string): void {
       head(index),
       ...(mode === "endless" ? [tally()] : []),
       el("h2", { class: "q-text", tabindex: "-1", "data-focus": "" }, q.text),
-      el("div", { class: "row" }, el("span", {}, L.answer(fmt(q.value), q.unit)), el("span", { class: hit ? "verdict-hit" : "verdict-miss" }, iconEl(hit ? "check" : "cross"), hit ? L.inside : isTooWide(q, guess) ? L.tooWide : L.outside)),
-      el("div", { class: "row" }, el("span", {}, L.you(fmt(guess.lower), fmt(guess.upper))), el("span", {}, L.points(points))),
-      miniLine(q, guess.lower, guess.upper, hit),
-      el("p", {}, q.context, " ", el("a", { href: q.source, rel: "noopener noreferrer", target: "_blank" }, L.source)),
+      ...answerRows(L, q, guess, points),
       actions,
       ...(gap ? [gap] : []),
     );

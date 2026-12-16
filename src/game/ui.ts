@@ -1,7 +1,8 @@
 import { AD_HEIGHT, adMode, adUnitHtml, type AdPlacement } from "../config/ads";
 import { DICT, currentLang, type Dict } from "../i18n/dict";
 import { icon, type IconName } from "./icons";
-import { valueToPosition } from "./slider-math";
+import { hitFor, isTooWide } from "./scoring";
+import { formatterFor, valueToPosition } from "./slider-math";
 import type { Question } from "./types";
 
 type Child = Node | string;
@@ -23,6 +24,18 @@ export function miniLine(q: Question, lower: number, upper: number, hit: boolean
   const truth = el("div", { class: "truth" });
   truth.style.left = `${t}%`;
   return el("div", { class: "mini", "aria-hidden": "true" }, el("div", { class: "line" }), band, truth);
+}
+
+/** Answer, verdict, your range, points, the line and the source: the same block after every locked guess. */
+export function answerRows(L: Dict, q: Question, guess: { lower: number; upper: number }, points: number): Node[] {
+  const hit = hitFor(q, guess);
+  const fmt = formatterFor(q);
+  return [
+    el("div", { class: "row" }, el("span", {}, L.answer(fmt(q.value), q.unit)), el("span", { class: hit ? "verdict-hit" : "verdict-miss" }, iconEl(hit ? "check" : "cross"), hit ? L.inside : isTooWide(q, guess) ? L.tooWide : L.outside)),
+    el("div", { class: "row" }, el("span", {}, L.you(fmt(guess.lower), fmt(guess.upper))), el("span", {}, L.points(points))),
+    miniLine(q, guess.lower, guess.upper, hit),
+    el("p", {}, q.context, " ", el("a", { href: q.source, rel: "noopener noreferrer", target: "_blank" }, L.source)),
+  ];
 }
 
 /** Returns a fixed-height box when the placement is live, or a labelled placeholder while previewing. */

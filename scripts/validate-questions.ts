@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { unverified, validateNotes, validateQuestions } from "../src/game/validate";
 
-const EXPECTED = Number(process.env.EXPECTED_QUESTIONS ?? 177);
+const EXPECTED = Number(process.env.EXPECTED_QUESTIONS ?? 209);
 const list = JSON.parse(readFileSync(new URL("../data/questions.json", import.meta.url), "utf8"));
 
 const errors = [...validateQuestions(list, EXPECTED), ...validateNotes(list)];

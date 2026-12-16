@@ -28,15 +28,14 @@ export class DualSlider {
       h.setAttribute("aria-valuemin", String(range.min));
       h.setAttribute("aria-valuemax", String(range.max));
       h.addEventListener("keydown", (e) => this.onKey(e, i));
-      h.addEventListener("pointerdown", (e) => this.startDrag(e, i));
       root.appendChild(h);
       return h;
     });
+    // The nearest handle wins, also on a handle click, so a handle hidden under the other one can still be grabbed.
     root.addEventListener("pointerdown", (e) => {
-      if ((e.target as HTMLElement).classList.contains("handle")) return;
       const t = this.positionFromEvent(e);
       const nearest = Math.abs(t - this.lower) <= Math.abs(t - this.upper) ? 0 : 1;
-      this.set(nearest, t);
+      if (!(e.target as HTMLElement).classList.contains("handle")) this.set(nearest, t);
       this.startDrag(e, nearest);
     });
     this.render();

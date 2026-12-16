@@ -48,9 +48,9 @@ describe("validateQuestions", () => {
 
 describe("validateNotes", () => {
   const words = (n: number) => Array.from({ length: n }, (_, i) => `w${i}`).join(" ");
-  it("wants at least 60 words", () => {
-    expect(validateNotes([{ id: "a", note: words(59), context: "", value: 1 }]).join()).toMatch(/needs 60/);
-    expect(validateNotes([{ id: "a", note: words(60), context: "", value: 1 }])).toEqual([]);
+  it("wants at least 25 words", () => {
+    expect(validateNotes([{ id: "a", note: words(24), context: "", value: 1 }]).join()).toMatch(/needs 25/);
+    expect(validateNotes([{ id: "a", note: words(25), context: "", value: 1 }])).toEqual([]);
   });
   it("flags another question's answer inside a note", () => {
     const list = [

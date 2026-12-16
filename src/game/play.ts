@@ -4,14 +4,14 @@ import { track } from "./analytics";
 import { daysBetween, localDateString, puzzleNumber } from "./daily";
 import { DualSlider } from "./slider";
 import { formatterFor, orderOfMagnitude, rangeOf, valueToPosition } from "./slider-math";
-import { hitFor, isTooWide, questionPoints } from "./scoring";
+import { hitFor, questionPoints } from "./scoring";
 import { averageWidth, bestDay, calibration, playerType, type AnswerRecord } from "./stats";
 import { recordCompletion } from "./streak";
 import { loadStore, saveStore, type DayState, type Store } from "./storage";
 import type { Question } from "./types";
 import { syncAllLeagues } from "./league-client";
 import { installOffer, pushOffer, sendPlayed } from "./pwa";
-import { adSlot, el, iconEl, miniLine, progressDots, rulesCard, rulesSeen } from "./ui";
+import { adSlot, answerRows, el, iconEl, progressDots, rulesCard, rulesSeen } from "./ui";
 
 const lang = currentLang();
 const L: Dict = DICT[lang];
@@ -125,7 +125,7 @@ function renderQuestion(date: string, number: number, todays: Question[], day: D
     if (day.guesses.length === todays.length) finish(date, todays, day);
     saveStore(store);
     if (day.done) renderResults(date, number, todays, day);
-    else renderQuestion(date, number, todays, day);
+    else renderReveal(date, number, todays, day);
     settle();
   });
 
@@ -157,6 +157,27 @@ function renderQuestion(date: string, number: number, todays: Question[], day: D
   );
   root.classList.toggle("has-ad", ad !== null);
   update();
+}
+
+/** Shows the answer to the guess just locked, so every question pays off before the next one. */
+function renderReveal(date: string, number: number, todays: Question[], day: DayState): void {
+  document.body.dataset.screen = "results";
+  const index = day.guesses.length - 1;
+  const q = todays[index];
+  const g = day.guesses[index];
+  const next = el("button", { class: "btn", type: "button" }, L.practice.next);
+  next.addEventListener("click", () => {
+    renderQuestion(date, number, todays, day);
+    settle();
+  });
+  root.replaceChildren(
+    el("div", { class: "q-head" }, el("span", {}, L.puzzle(number)), el("span", {}, L.questionOf(index + 1, todays.length, L.difficulty[q.difficulty]))),
+    progressDots(todays.length, index + 1),
+    el("h2", { class: "q-text", tabindex: "-1", "data-focus": "" }, q.text),
+    ...answerRows(L, q, g, questionPoints(q, g, day.hintQuestionId === q.id)),
+    el("div", { class: "actions sticky" }, next),
+  );
+  root.classList.remove("has-ad");
 }
 
 function finish(date: string, todays: Question[], day: DayState): void {
@@ -195,18 +216,8 @@ function renderResults(date: string, number: number, todays: Question[], day: Da
   const blocks = todays.map((q, i) => {
     const g = day.guesses[i];
     const hit = hitFor(q, g);
-    const fmt = formatterFor(q);
     const points = questionPoints(q, g, day.hintQuestionId === q.id);
-    return el("section", { class: hit ? "result hit" : "result miss" },
-      el("h3", {}, q.text),
-      el("div", { class: "row" },
-        el("span", {}, L.answer(fmt(q.value), q.unit)),
-        el("span", { class: hit ? "verdict-hit" : "verdict-miss" }, iconEl(hit ? "check" : "cross"), hit ? L.inside : isTooWide(q, g) ? L.tooWide : L.outside),
-      ),
-      el("div", { class: "row" }, el("span", {}, L.you(fmt(g.lower), fmt(g.upper))), el("span", {}, L.points(points))),
-      miniLine(q, g.lower, g.upper, hit),
-      el("p", {}, q.context, " ", el("a", { href: q.source, rel: "noopener noreferrer", target: "_blank" }, L.source)),
-    );
+    return el("section", { class: hit ? "result hit" : "result miss" }, el("h3", {}, q.text), ...answerRows(L, q, g, points));
   });
 
   const text = shareText(number, day, todays, date);
